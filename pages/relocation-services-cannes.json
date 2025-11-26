@@ -1,0 +1,278 @@
+{
+  "id": "relocation-services-cannes",
+  "service": "Relocation Services",
+  "serviceSlug": "relocation-services",
+  "location": "Cannes",
+  "locationSlug": "cannes",
+  "serviceNiche": "Luxury Real Estate",
+  "businessName": "Azure & Stone",
+  "seo": {
+    "pageTitle": "Relocation Services Cannes | Luxury Coastal Living | Azure & Stone",
+    "metaDescription": "Expert relocation to Cannes - glamorous French Riviera city. Croisette lifestyle, international schools, complete settlement support. White-glove service for discerning families.",
+    "keywords": ["relocation services Cannes", "move to Cannes", "Cannes expat", "luxury relocation Cannes", "Croisette living"],
+    "localKeywords": ["relocating to Cannes", "moving to Cannes", "Cannes international community", "Cannes Film Festival lifestyle", "La Croisette apartments"],
+    "ogImage": "https://images.unsplash.com/photo-1587579785043-eccb9f70391d?ixlib=rb-4.0.3&w=1200&q=80",
+    "schema": "Service"
+  },
+  "hero": {
+    "headline": "Seamless Relocation to Cannes",
+    "subheadline": "White-glove assistance for your move to the French Riviera's most glamorous city",
+    "backgroundImage": {
+      "url": "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Cannes La Croisette seafront promenade",
+      "caption": "La Croisette - Iconic Cannes waterfront living"
+    },
+    "ctaPrimary": "Schedule Relocation Consultation",
+    "ctaSecondary": "Download Cannes Living Guide"
+  },
+  "introduction": {
+    "heading": "Your Gateway to Cannes Lifestyle",
+    "description": "Cannes epitomizes French Riviera glamour - world-famous for its film festival, the legendary Croisette boulevard lined with palaces and designer boutiques, and a lifestyle that seamlessly blends Mediterranean sophistication with international cosmopolitanism. Azure & Stone's comprehensive relocation services ensure your transition to this extraordinary city is effortless and perfectly aligned with your aspirations.\n\nRelocating to Cannes means embracing a year-round lifestyle of exceptional quality. Beyond the festival's two weeks of global spotlight, Cannes offers refined daily living with pristine beaches, gourmet dining, luxury shopping, and a thriving international community. Whether you're drawn by professional opportunities, lifestyle aspirations, or as a base for business across the Côte d'Azur, our relocation specialists manage every aspect of your move with precision and care.\n\nOur white-glove approach draws on deep local knowledge and extensive experience guiding international families and executives to Cannes. From securing the perfect Croisette apartment or Californie villa to navigating French administration and introducing you to the city's exclusive social scene, we ensure your relocation succeeds in every dimension.",
+    "shortDescription": "Expert relocation services for Cannes, offering comprehensive support from property acquisition to lifestyle integration for discerning individuals and families seeking the ultimate French Riviera experience."
+  },
+  "benefits": {
+    "heading": "Why Choose Azure & Stone for Your Cannes Relocation",
+    "benefitsList": [
+      {
+        "title": "Premium Property Access Across Cannes' Best Addresses",
+        "description": "Whether you dream of a Croisette seafront apartment, a Belle Époque villa in La Californie, or a modern home in Super Cannes with panoramic views, we provide access to Cannes' finest properties. Our exclusive listings and off-market opportunities ensure you secure the ideal residence in your preferred neighborhood.",
+        "icon": "key"
+      },
+      {
+        "title": "International School & Education Coordination",
+        "description": "Cannes area families benefit from proximity to excellent international schools including Mougins School (20 minutes) and International School of Nice (30 minutes). We guide school selection, manage applications, arrange visits, and ensure smooth enrollment for your children's educational continuity.",
+        "icon": "school"
+      },
+      {
+        "title": "Lifestyle & Social Integration",
+        "description": "Cannes' identity revolves around cinema, yachting, gastronomy, and cultural events. We introduce you to the city's yacht clubs, beach clubs, cultural venues, and exclusive social circles. Our connections accelerate your integration into Cannes' sophisticated international community.",
+        "icon": "lifestyle"
+      },
+      {
+        "title": "Complete Administrative & Legal Support",
+        "description": "French residency, visa requirements, tax registration, and banking setup can be complex for international relocators. We coordinate with trusted immigration lawyers, notaires, and financial advisors to ensure all legal and administrative aspects are handled efficiently and correctly.",
+        "icon": "legal"
+      },
+      {
+        "title": "Concierge & Daily Life Services",
+        "description": "From finding English-speaking healthcare providers to securing coveted restaurant reservations, arranging domestic staff, or managing property maintenance, our concierge services ensure your daily life in Cannes is seamless and enjoyable.",
+        "icon": "concierge"
+      },
+      {
+        "title": "Business & Networking Connections",
+        "description": "For professionals relocating to Cannes, we facilitate business networking through introductions to local business communities, coworking spaces, professional associations, and industry contacts. We help you establish your professional presence on the Riviera.",
+        "icon": "network"
+      }
+    ]
+  },
+  "process": {
+    "heading": "Our Comprehensive Relocation Process",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Personalized Consultation & Discovery",
+        "description": "We begin with detailed consultation understanding your lifestyle preferences, professional situation, family needs, and budget. For Cannes, we discuss neighborhoods - from the glamorous Croisette to prestigious hillside areas - and create a customized relocation plan addressing all aspects of your move.",
+        "icon": "consultation",
+        "timeline": "Initial phase"
+      },
+      {
+        "step": 2,
+        "title": "Property Search & Acquisition",
+        "description": "Based on your requirements, we identify properties in Cannes' most desirable locations. We arrange comprehensive viewings, provide market analysis, and guide negotiations whether purchasing or renting. Our goal is securing your ideal Cannes residence with terms that fully satisfy you.",
+        "icon": "search",
+        "timeline": "2-6 months before move"
+      },
+      {
+        "step": 3,
+        "title": "School Placement & Education",
+        "description": "For families with children, we manage the school application process, arrange school tours at nearby international schools, liaise with admissions offices, and ensure your children secure appropriate placements before your arrival.",
+        "icon": "school",
+        "timeline": "4-6 months before move"
+      },
+      {
+        "step": 4,
+        "title": "Immigration & Legal Coordination",
+        "description": "We coordinate with immigration specialists to manage visa applications, residency permits, and all documentation. Our legal network ensures compliance with French requirements and efficient processing of all paperwork.",
+        "icon": "document",
+        "timeline": "3-6 months before move"
+      },
+      {
+        "step": 5,
+        "title": "Pre-Arrival Property Preparation",
+        "description": "Before you arrive, we coordinate property preparation, utility connections, internet installation, any renovations or customization, and can arrange furniture delivery. We ensure your home is move-in ready and welcoming.",
+        "icon": "home-setup",
+        "timeline": "4-8 weeks before move"
+      },
+      {
+        "step": 6,
+        "title": "Arrival & Settlement Support",
+        "description": "Upon arrival, we provide comprehensive Cannes orientation, assist with bank accounts, social security registration, and introduce essential services. We're present during critical first weeks to ensure smooth settlement and address any needs.",
+        "icon": "welcome",
+        "timeline": "First month"
+      },
+      {
+        "step": 7,
+        "title": "Lifestyle Integration & Ongoing Support",
+        "description": "We introduce you to Cannes' expat community, recommend clubs and activities, provide restaurant recommendations, and ensure you quickly build a social network. Our lifestyle concierge remains available for ongoing support.",
+        "icon": "community",
+        "timeline": "Ongoing"
+      }
+    ]
+  },
+  "expertise": {
+    "heading": "Cannes Relocation Specialists",
+    "qualifications": [
+      "Specialized Luxury Relocation Division",
+      "Extensive Cannes Property and Community Knowledge",
+      "Multilingual Team (English, French, Italian, Russian, German, Arabic)",
+      "Member of FNAIM - French National Real Estate Federation"
+    ],
+    "yearsExperience": "15+ years facilitating relocations to Cannes and French Riviera",
+    "clientSatisfaction": "98% client satisfaction rating"
+  },
+  "locationInsights": {
+    "heading": "Why Cannes Attracts International Residents",
+    "description": "Cannes combines glamour, culture, business opportunities, and exceptional Mediterranean lifestyle in a way few cities can match. While the Cannes Film Festival brings two weeks of global attention each May, residents enjoy year-round sophistication - pristine beaches, Michelin-starred dining, luxury shopping along the Croisette, and a vibrant international community.\n\nThe city's neighborhoods each offer distinct character. La Croisette provides the ultimate waterfront lifestyle with Belle Époque palaces and modern luxury apartments overlooking the Mediterranean. La Californie, the exclusive hillside district, offers privacy, spectacular views, and grand villas. Super Cannes, even higher in the hills, provides ultimate tranquility with breathtaking panoramas. Le Suquet, the old town, offers authentic charm with winding streets and traditional character.\n\nCannes attracts international professionals, entrepreneurs, and families seeking a dynamic lifestyle base. The city's infrastructure supports business with modern connectivity, proximity to Nice Airport (30 minutes), and high-speed rail to Paris. For families, excellent international schools are nearby, beaches are pristine, and the safe, cosmopolitan environment provides excellent quality of life.",
+    "highlights": [
+      "Legendary La Croisette boulevard with luxury hotels and boutiques",
+      "Year-round Mediterranean climate with 300+ days of sunshine",
+      "Pristine beaches and crystal-clear waters",
+      "World-class dining including multiple Michelin-starred restaurants",
+      "Cannes Film Festival and year-round cultural events",
+      "Excellent international schools nearby (Mougins School 20 min)",
+      "Strong, diverse international expat community",
+      "30 minutes to Nice Côte d'Azur International Airport",
+      "Prestigious yacht harbor and vibrant yachting community",
+      "High-end shopping from designer boutiques to local markets"
+    ],
+    "averagePropertyPrices": "Rentals: €3,000-12,000+/month depending on location; Purchase: €1M-€20M+ for prime Croisette properties",
+    "marketTrends": "Consistently strong demand for Croisette and Californie properties; investment market robust year-round"
+  },
+  "testimonials": [
+    {
+      "quote": "Azure & Stone made our relocation from Dubai to Cannes effortless. They found us a stunning Croisette apartment, handled all French administration, and introduced us to wonderful people. We're living the dream on the French Riviera thanks to their expertise.",
+      "author": "Yasmin & Omar A.",
+      "location": "Dubai → Cannes",
+      "service": "Luxury Relocation",
+      "rating": 5
+    },
+    {
+      "quote": "As a film industry professional moving to Cannes, I needed local expertise and discretion. Azure & Stone delivered both. Their knowledge of the city and efficient service made my relocation seamless. Highly recommended.",
+      "author": "Marcus L.",
+      "location": "Los Angeles → Cannes",
+      "service": "Executive Relocation",
+      "rating": 5
+    },
+    {
+      "quote": "The team's attention to detail was exceptional. From finding our children's school to recommending the best beaches and restaurants, they made us feel at home immediately. True concierge-level service.",
+      "author": "The Andersson Family",
+      "location": "Stockholm → Cannes",
+      "service": "Family Relocation",
+      "rating": 5
+    }
+  ],
+  "faq": {
+    "heading": "Cannes Relocation Frequently Asked Questions",
+    "questions": [
+      {
+        "question": "What's it like living in Cannes outside of the Film Festival?",
+        "answer": "While the Film Festival creates two weeks of international spotlight and excitement each May, Cannes residents enjoy sophisticated daily living year-round. The city maintains vibrant energy with excellent restaurants, cultural events, yacht clubs, beach clubs, and social activities throughout the year. Many residents actually appreciate the Film Festival as a special annual event but value the authentic, refined lifestyle Cannes offers the other 50 weeks. The international community is present year-round, not just during festivals."
+      },
+      {
+        "question": "Which Cannes neighborhood is best for families?",
+        "answer": "For families, La Californie and Super Cannes offer more space, gardens, and residential calm while remaining close to the city center. These hillside areas provide larger properties, security, and peaceful environments ideal for children. Properties here often feature pools and gardens. La Croix des Gardes is another excellent family option, offering greenery and proximity to schools. While the Croisette is glamorous, families often prefer the hillside neighborhoods for practical family living, though all areas are safe and well-maintained."
+      },
+      {
+        "question": "How accessible are international schools from Cannes?",
+        "answer": "Cannes has excellent access to international schools. Mougins School, one of Europe's finest British international schools, is just 20 minutes away and serves many Cannes families. International School of Nice is 30 minutes. The Lycée Carnot in Cannes offers international sections for students comfortable with French education. We assist with school selection based on your children's ages and educational approach, manage applications, and coordinate logistics including transportation options."
+      },
+      {
+        "question": "Is it practical to live in Cannes without speaking French?",
+        "answer": "Yes, particularly initially. Cannes' large international population means English is widely spoken in shops, restaurants, and services catering to international residents. The expat community is substantial and supportive. However, learning French significantly enhances your experience and integration. We recommend beginning French lessons and can connect you with excellent language schools and private tutors. Most of our clients arrive with limited French and successfully build language skills over their first year while managing daily life comfortably."
+      },
+      {
+        "question": "What about healthcare in Cannes?",
+        "answer": "Cannes offers excellent healthcare with both public and private options. Centre Hospitalier de Cannes provides comprehensive hospital care, and numerous private clinics offer specialized services. Many doctors speak English, and we can recommend English-speaking GPs, pediatricians, specialists, and dentists. The French healthcare system is world-class, and we assist with social security registration and supplementary health insurance enrollment. Princess Grace Hospital in Monaco (45 minutes) also provides premium care with multilingual staff."
+      },
+      {
+        "question": "Can you help with yacht services and marina access?",
+        "answer": "Absolutely. Cannes' yacht harbors (Port Canto, Vieux Port, Port Pierre Canto) are iconic features of city life. We can connect you with yacht services, marina management, and membership clubs. Many of our clients are yachting enthusiasts, and we're experienced in facilitating all aspects of yacht ownership and recreational boating on the Côte d'Azur. Whether you're bringing your yacht or interested in purchasing or chartering, we provide expert guidance and connections."
+      },
+      {
+        "question": "How does Cannes' cost of living compare to other major cities?",
+        "answer": "Cannes is a luxury market, with property costs reflecting its prestige, particularly on the Croisette and in La Californie. However, day-to-day living costs are reasonable by international luxury destination standards. Dining out offers range from casual bistros to haute cuisine, accommodating various budgets. Compared to London, Geneva, or Monaco, many find Cannes offers excellent value for the lifestyle quality provided. We provide detailed cost-of-living analysis during consultation, ensuring realistic expectations based on your lifestyle preferences."
+      },
+      {
+        "question": "What support do you provide after we've moved in?",
+        "answer": "Our relationship continues long after your move-in date. We provide ongoing lifestyle concierge services including restaurant recommendations and reservations, event access, domestic staff coordination, property maintenance management, and general support for any questions or needs that arise. Many clients continue using our services for years, appreciating having local experts to call for any aspect of French Riviera living. We're committed to your long-term success and happiness in Cannes."
+      }
+    ]
+  },
+  "relatedServices": [
+    {
+      "serviceName": "Property Search & Acquisition",
+      "serviceSlug": "property-search",
+      "shortDescription": "Find your ideal property on the Croisette or Cannes hillside"
+    },
+    {
+      "serviceName": "Luxury Rentals",
+      "serviceSlug": "luxury-rentals",
+      "shortDescription": "Exceptional rental apartments and villas in Cannes' best locations"
+    },
+    {
+      "serviceName": "Lifestyle Concierge",
+      "serviceSlug": "lifestyle-concierge",
+      "shortDescription": "Ongoing support for effortless Cannes lifestyle"
+    }
+  ],
+  "gallery": {
+    "heading": "Life in Cannes",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Cannes La Croisette promenade with palm trees",
+        "caption": "The legendary Croisette - heart of Cannes glamour",
+        "category": "location"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1571326023256-d558860f76af?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Luxury yacht in Cannes harbor",
+        "caption": "World-class yachting lifestyle in Cannes",
+        "category": "lifestyle"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Luxury apartment with sea view",
+        "caption": "Sophisticated Cannes waterfront living",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1559555427-559d66174c67?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Cannes beaches with azure water",
+        "caption": "Pristine beaches and Mediterranean lifestyle",
+        "category": "lifestyle"
+      }
+    ]
+  },
+  "callToAction": {
+    "heading": "Begin Your Cannes Lifestyle",
+    "description": "Experience the glamour and sophistication of French Riviera living. Schedule a consultation with our Cannes relocation specialists to discover how we can make your move seamless and your Cannes dream a reality.",
+    "ctaPrimary": "Schedule Relocation Consultation",
+    "ctaSecondary": "Download Cannes Living Guide",
+    "contactInfo": {
+      "phone": "+33 (0)4 93 XX XX XX",
+      "email": "relocation@azurestone.fr",
+      "officeAddress": "Cannes, French Riviera",
+      "availability": "Monday - Sunday, 9:00 - 20:00 CET | Flexible for international time zones"
+    }
+  },
+  "metadata": {
+    "typicalTimeline": "4-6 months for comprehensive relocation planning and execution",
+    "pricingInfo": "Customized packages based on service scope. Complimentary initial consultation. Premium properties include relocation support.",
+    "serviceArea": "Cannes, La Californie, Super Cannes, Le Cannet, Mandelieu, and surrounding areas",
+    "availability": "Available daily with flexible scheduling for international clients",
+    "emergencyAvailable": true,
+    "languagesSpoken": ["English", "French", "Italian", "Russian", "German", "Spanish", "Arabic", "Mandarin"],
+    "targetClient": "International executives, entrepreneurs, film industry professionals, and families seeking prestigious French Riviera lifestyle"
+  }
+}

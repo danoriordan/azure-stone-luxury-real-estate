@@ -1,0 +1,220 @@
+{
+  "id": "lifestyle-concierge-coursegoules",
+  "service": "Lifestyle Concierge",
+  "serviceSlug": "lifestyle-concierge",
+  "location": "Coursegoules",
+  "locationSlug": "coursegoules",
+  "serviceNiche": "Luxury Real Estate",
+  "businessName": "Azure & Stone",
+  "seo": {
+    "pageTitle": "Lifestyle Concierge Coursegoules | Exclusive Services",
+    "metaDescription": "VIP lifestyle concierge in Coursegoules. mountain village, Alpine panoramas. Bespoke luxury experiences on the French Riviera.",
+    "keywords": [
+      "lifestyle concierge",
+      "Coursegoules",
+      "VIP services",
+      "French Riviera luxury"
+    ],
+    "localKeywords": [
+      "Coursegoules concierge",
+      "luxury concierge Coursegoules"
+    ],
+    "ogImage": "https://images.unsplash.com/photo-1562281302-809108fd533c?ixlib=rb-4.0.3&w=1200&q=80",
+    "schema": "Service"
+  },
+  "hero": {
+    "headline": "VIP Lifestyle Concierge in Coursegoules",
+    "subheadline": "Experience mountain village, Alpine panoramas with exclusive concierge excellence",
+    "backgroundImage": {
+      "url": "https://images.unsplash.com/photo-1569263979104-865ab7cd8d13?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Luxury Coursegoules",
+      "caption": "Discover Coursegoules's exceptional lifestyle"
+    },
+    "ctaPrimary": "Explore VIP Services",
+    "ctaSecondary": "Contact Concierge"
+  },
+  "introduction": {
+    "heading": "Your Gateway to Coursegoules's Exclusive World",
+    "description": "Coursegoules is renowned for authentic Provençal character, hiking trails, creating one of the French Riviera's most distinguished addresses. Our lifestyle concierge service provides seamless access to exclusive experiences, privileged connections, and white-glove services that define luxury living in Coursegoules.\n\nFrom securing impossible restaurant reservations to arranging private yacht charters, from sourcing exceptional household staff to coordinating VIP event access—our multilingual team delivers personalized service with the discretion and expertise discerning clients expect.\n\nPositioned 32km, Coursegoules offers mountain village, Alpine panoramas while providing excellent access to the entire French Riviera's world-class amenities.",
+    "shortDescription": "VIP concierge services in Coursegoules providing exclusive access to the finest experiences and seamless luxury Riviera living."
+  },
+  "benefits": {
+    "heading": "Exclusive Services in Coursegoules",
+    "benefitsList": [
+      {
+        "title": "Elite Dining Access",
+        "description": "Guaranteed reservations at Coursegoules's finest restaurants and exclusive venues throughout the Riviera.",
+        "icon": "restaurant"
+      },
+      {
+        "title": "Private Yacht Charters",
+        "description": "Luxury yacht experiences, superyacht access, and premium maritime services.",
+        "icon": "yacht"
+      },
+      {
+        "title": "Premium Household Services",
+        "description": "Exceptional private staff including chefs, housekeepers, security, and estate managers.",
+        "icon": "home"
+      },
+      {
+        "title": "VIP Event Access",
+        "description": "Exclusive entry to galas, premieres, private parties, and prestigious gatherings.",
+        "icon": "ticket"
+      },
+      {
+        "title": "Bespoke Experiences",
+        "description": "Helicopter transfers, private tours, shopping services, and tailored luxury experiences.",
+        "icon": "concierge-bell"
+      }
+    ]
+  },
+  "process": {
+    "heading": "White-Glove Service Process",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Confidential Consultation",
+        "description": "Understand your lifestyle and service expectations.",
+        "icon": "consultation",
+        "timeline": "Private meeting"
+      },
+      {
+        "step": 2,
+        "title": "Bespoke Strategy",
+        "description": "Create personalized service approach.",
+        "icon": "planning",
+        "timeline": "Tailored"
+      },
+      {
+        "step": 3,
+        "title": "Flawless Execution",
+        "description": "Arrange all services with discretion and excellence.",
+        "icon": "execution",
+        "timeline": "Immediate to 48h"
+      },
+      {
+        "step": 4,
+        "title": "Continuous Excellence",
+        "description": "Maintain privileged relationships and service quality.",
+        "icon": "support",
+        "timeline": "Ongoing"
+      }
+    ]
+  },
+  "expertise": {
+    "heading": "Coursegoules Expertise",
+    "qualifications": [
+      "Established elite network",
+      "VIP service experience",
+      "Multilingual concierge team",
+      "Discretion guaranteed"
+    ],
+    "yearsExperience": "10+ years serving high-net-worth clients",
+    "clientSatisfaction": "99% satisfaction among premium clients"
+  },
+  "locationInsights": {
+    "heading": "Why Coursegoules Defines Luxury",
+    "description": "Coursegoules represents the pinnacle of French Riviera living with authentic Provençal character, hiking trails. The area's prestige stems from mountain village, Alpine panoramas, attracting international elite seeking the finest Mediterranean lifestyle.\n\nLocated 32km, Coursegoules provides excellent access to regional attractions while maintaining its distinctive character and exclusive appeal.",
+    "highlights": [
+      "authentic Provençal character, hiking trails",
+      "mountain village, Alpine panoramas",
+      "Elite international community",
+      "World-class amenities",
+      "Privacy and security",
+      "Mediterranean excellence"
+    ]
+  },
+  "testimonials": [
+    {
+      "quote": "The concierge team's connections in Coursegoules are exceptional. Every service arranged exceeds expectations. True VIP treatment with complete discretion.",
+      "author": "Anonymous UHNW Client",
+      "location": "International",
+      "service": "VIP Concierge",
+      "rating": 5
+    }
+  ],
+  "faq": {
+    "heading": "VIP Concierge FAQs",
+    "questions": [
+      {
+        "question": "What makes your service exclusive?",
+        "answer": "Privileged access to Coursegoules's finest establishments, established elite relationships, proven discretion, and white-glove service standards."
+      },
+      {
+        "question": "Fee structure?",
+        "answer": "Premium retainers, bespoke packages, or per-request VIP services. Confidential pricing discussions available."
+      },
+      {
+        "question": "Response time?",
+        "answer": "Priority response within hours. Complex VIP arrangements 24-48 hours. 24/7 availability for retainer clients."
+      },
+      {
+        "question": "Coverage?",
+        "answer": "Coursegoules, entire French Riviera, and international coordination as needed."
+      }
+    ]
+  },
+  "relatedServices": [
+    {
+      "serviceName": "Property Search",
+      "serviceSlug": "property-search",
+      "shortDescription": "Exclusive Coursegoules properties"
+    },
+    {
+      "serviceName": "Property Management",
+      "serviceSlug": "property-management",
+      "shortDescription": "Premium Coursegoules estate care"
+    }
+  ],
+  "gallery": {
+    "heading": "Elite Experiences",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1569263979104-865ab7cd8d13?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Superyacht",
+        "caption": "Luxury yacht access",
+        "category": "lifestyle"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Fine dining",
+        "caption": "Elite dining venues",
+        "category": "lifestyle"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1523496922380-91d5afba98a3?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Yacht",
+        "caption": "VIP maritime experiences",
+        "category": "lifestyle"
+      }
+    ]
+  },
+  "callToAction": {
+    "heading": "Experience Coursegoules with VIP Access",
+    "description": "Contact our exclusive concierge team for privileged access and seamless luxury.",
+    "ctaPrimary": "Contact VIP Concierge",
+    "ctaSecondary": "Schedule Consultation",
+    "contactInfo": {
+      "phone": "+33 (0)4 93 XX XX XX",
+      "email": "vip@azureandstone.com",
+      "officeAddress": "Coursegoules, French Riviera",
+      "availability": "Monday - Saturday, 9:00 - 20:00 (24/7 for premium clients)"
+    }
+  },
+  "metadata": {
+    "typicalTimeline": "Priority response: hours to 48h",
+    "pricingInfo": "Premium packages and retainers",
+    "serviceArea": "Coursegoules and French Riviera",
+    "availability": "Extended hours; 24/7 for retainer clients",
+    "emergencyAvailable": true,
+    "languagesSpoken": [
+      "English",
+      "French",
+      "Italian",
+      "German",
+      "Russian",
+      "Arabic"
+    ],
+    "targetClient": "High-net-worth Coursegoules residents and distinguished visitors"
+  }
+}

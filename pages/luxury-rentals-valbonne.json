@@ -1,0 +1,270 @@
+{
+  "id": "luxury-rentals-valbonne",
+  "service": "Luxury Rentals",
+  "serviceSlug": "luxury-rentals",
+  "location": "Valbonne",
+  "locationSlug": "valbonne",
+  "serviceNiche": "Luxury Real Estate",
+  "businessName": "Azure & Stone",
+
+  "seo": {
+    "pageTitle": "Luxury Villa Rentals in Valbonne | Azure & Stone",
+    "metaDescription": "Exceptional luxury villa and apartment rentals in Valbonne. Seasonal and long-term properties near Sophia Antipolis with concierge service. Perfect for executives.",
+    "keywords": ["luxury rentals Valbonne", "Valbonne villa rental", "Sophia Antipolis accommodation", "Valbonne seasonal rental", "executive housing Valbonne"],
+    "localKeywords": ["Valbonne village rental", "luxury accommodation Valbonne", "Sophia Antipolis executive housing", "Valbonne golf estate rental"],
+    "ogImage": "https://images.unsplash.com/photo-1682377521697-bc598b52b08a?ixlib=rb-4.0.3&w=1920&q=80",
+    "schema": "Service"
+  },
+
+  "hero": {
+    "headline": "Exceptional Luxury Rentals in Valbonne",
+    "subheadline": "Curated villas and estates in Valbonne's most prestigious addresses",
+    "backgroundImage": {
+      "url": "https://images.unsplash.com/photo-1682377521697-bc598b52b08a?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Luxury villa rental in Valbonne with pool",
+      "caption": "Exclusive Valbonne villa with Mediterranean gardens"
+    },
+    "ctaPrimary": "View Available Rentals",
+    "ctaSecondary": "Request Property Recommendations"
+  },
+
+  "introduction": {
+    "heading": "Your Gateway to Valbonne's Finest Rental Properties",
+    "description": "Discover the perfect balance of authentic Provençal village charm and modern luxury in Valbonne through our carefully curated rental portfolio. From elegant village apartments to magnificent contemporary villas in prestigious golf estates, we provide access to exceptional temporary residences in this sought-after location.\n\nValbonne offers a unique lifestyle combining medieval village authenticity with proximity to Sophia Antipolis technology park, making it ideal for both leisure stays and long-term executive accommodation. Our rental properties feature the finest amenities, impeccable presentation, and locations that showcase the best of Valbonne living.\n\nWhether you're relocating for work at Sophia Antipolis, seeking a seasonal Mediterranean retreat, or exploring Valbonne before purchasing, our bespoke rental service ensures a seamless experience with comprehensive concierge support throughout your stay.",
+    "shortDescription": "Curated luxury villa and apartment rentals in Valbonne's finest locations with comprehensive concierge service and local expertise."
+  },
+
+  "benefits": {
+    "heading": "The Azure & Stone Valbonne Rental Experience",
+    "benefitsList": [
+      {
+        "title": "Exceptional Valbonne Properties",
+        "description": "Every property has been personally vetted for quality, location, and presentation. From medieval village charm to contemporary golf estate luxury, we only represent residences meeting our exacting standards.",
+        "icon": "diamond"
+      },
+      {
+        "title": "Prime Valbonne Locations",
+        "description": "Our portfolio includes properties in the historic village center, prestigious golf domains, and peaceful countryside estates - all showcasing the best of Valbonne's diverse appeal.",
+        "icon": "location"
+      },
+      {
+        "title": "Sophia Antipolis Proximity",
+        "description": "Perfect for technology professionals and executives, many properties are within minutes of Europe's premier technology park while maintaining resort-like tranquility.",
+        "icon": "briefcase"
+      },
+      {
+        "title": "Concierge Services Included",
+        "description": "Access to our lifestyle concierge team for restaurant reservations, housekeeping, private chefs, grocery delivery, and any service enhancing your Valbonne experience.",
+        "icon": "concierge-bell"
+      },
+      {
+        "title": "Flexible Rental Terms",
+        "description": "From short-term seasonal rentals to long-term executive accommodation (6+ months), we offer flexible arrangements tailored to your needs with transparent pricing.",
+        "icon": "calendar"
+      }
+    ]
+  },
+
+  "process": {
+    "heading": "How Our Valbonne Rental Service Works",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Discuss Your Valbonne Requirements",
+        "description": "Share your plans - dates, number of guests, preferred locations (village center, golf estates, countryside), and specific requirements. Whether for Sophia Antipolis work assignment or leisure stay, we'll identify perfect options.",
+        "icon": "chat",
+        "timeline": "Initial conversation"
+      },
+      {
+        "step": 2,
+        "title": "Curated Property Selection",
+        "description": "We present carefully selected Valbonne properties matching your criteria, complete with detailed descriptions, professional photography, virtual tours, and honest assessments of each property's character.",
+        "icon": "portfolio",
+        "timeline": "Within 24-48 hours"
+      },
+      {
+        "step": 3,
+        "title": "Property Viewing",
+        "description": "If you're in the area, we arrange private viewings of shortlisted properties. For international guests, we offer detailed virtual tours and video walkthroughs of Valbonne rentals.",
+        "icon": "video",
+        "timeline": "As needed"
+      },
+      {
+        "step": 4,
+        "title": "Reservation & Contract",
+        "description": "Once you've selected your Valbonne property, we prepare the rental agreement, coordinate secure payments, and ensure all documentation is properly executed.",
+        "icon": "document-sign",
+        "timeline": "1-3 days"
+      },
+      {
+        "step": 5,
+        "title": "Pre-Arrival Preparation",
+        "description": "We coordinate property preparation, arrange welcome provisions if requested, confirm check-in logistics, and provide comprehensive property and Valbonne area information.",
+        "icon": "checklist",
+        "timeline": "Week before arrival"
+      },
+      {
+        "step": 6,
+        "title": "Arrival & Concierge Support",
+        "description": "Personal property handover ensuring you're comfortable with all systems. Throughout your Valbonne stay, our concierge team is available for any requests or assistance needed.",
+        "icon": "key-handover",
+        "timeline": "During your stay"
+      }
+    ]
+  },
+
+  "expertise": {
+    "heading": "Valbonne Rental Specialists",
+    "qualifications": [
+      "Licensed French Real Estate Agency",
+      "Specialist Valbonne & Sophia Antipolis Division",
+      "Corporate Relocation Partners",
+      "Multilingual Client Services Team"
+    ],
+    "yearsExperience": "15+ years managing Valbonne luxury rentals",
+    "propertiesSold": "400+ successful Valbonne rental placements annually",
+    "clientSatisfaction": "98% guest satisfaction rating"
+  },
+
+  "locationInsights": {
+    "heading": "Discover Valbonne's Unique Character",
+    "description": "Valbonne offers a rare combination of authentic Provençal village life and proximity to modern amenities. The medieval village center, with its 16th-century arcaded square and weekly Friday market, creates timeless ambiance perfect for morning coffee at local cafés.\n\nThe surrounding area features prestigious golf estates including Terre Blanche Resort and Royal Mougins Golf Resort, offering world-class amenities. Technology professionals appreciate the 10-minute proximity to Sophia Antipolis, while families value excellent international schools like Mougins School.\n\nValbonne rental properties range from charming village apartments with original features to contemporary villas on expansive estates with pools and Mediterranean gardens. The area maintains its authentic character while providing modern luxury living.",
+    "highlights": [
+      "Medieval village center with vibrant weekly market",
+      "10 minutes to Sophia Antipolis technology park",
+      "World-class golf courses nearby (Terre Blanche, Royal Mougins)",
+      "International schools including Mougins School",
+      "20 minutes to Cannes beaches, 25 minutes to Nice Airport",
+      "Michelin-starred dining and gourmet restaurants",
+      "Safe, family-friendly environment with international community",
+      "Hiking and cycling in protected countryside"
+    ],
+    "averagePropertyPrices": "€2,500 - €15,000 per week (seasonal) | €4,000 - €12,000 per month (long-term)",
+    "marketTrends": "High demand from Sophia Antipolis executives for long-term rentals. Seasonal demand peaks July-August and December-January."
+  },
+
+  "testimonials": [
+    {
+      "quote": "Azure & Stone found us the perfect villa for our 6-month Sophia Antipolis assignment. The property was immaculate, the location ideal for work and family, and the concierge service made settling in effortless.",
+      "author": "Michael & Sarah T.",
+      "location": "San Francisco, USA",
+      "service": "Luxury Rentals",
+      "rating": 5
+    },
+    {
+      "quote": "We wanted to experience Valbonne village life before purchasing property. The village apartment they recommended was perfect - authentic charm with modern comfort. We're now buying in the area!",
+      "author": "James & Emma R.",
+      "location": "London, UK",
+      "service": "Luxury Rentals",
+      "rating": 5
+    },
+    {
+      "quote": "Outstanding service from initial inquiry through checkout. The golf estate villa exceeded expectations, and having concierge support for restaurant bookings and daily needs made our month in Valbonne truly special.",
+      "author": "Anonymous Client",
+      "location": "Geneva, Switzerland",
+      "service": "Luxury Rentals",
+      "rating": 5
+    }
+  ],
+
+  "faq": {
+    "heading": "Valbonne Luxury Rental FAQs",
+    "questions": [
+      {
+        "question": "What is the minimum rental period in Valbonne?",
+        "answer": "For seasonal vacation rentals, most properties have a one-week minimum during high season (July-August) and some accept shorter stays during quieter periods. For long-term rentals, we typically arrange 3-12 month terms, ideal for Sophia Antipolis executives and families on assignment. We can also accommodate special requests for extended seasonal stays."
+      },
+      {
+        "question": "Are Valbonne rentals suitable for families with children?",
+        "answer": "Absolutely. Valbonne is exceptionally family-friendly with safe neighborhoods, international schools (Mougins School is 5 minutes away), parks, and a welcoming international community. Many of our rental properties feature pools, gardens, and family-oriented amenities. The village offers a peaceful environment while remaining close to beaches and activities."
+      },
+      {
+        "question": "How close are Valbonne rentals to Sophia Antipolis?",
+        "answer": "Most Valbonne properties are 5-15 minutes from Sophia Antipolis technology park, making it ideal for professionals working there. We specialize in finding executive accommodation that balances proximity to work with resort-like living quality. Many tech professionals choose Valbonne specifically for this combination of convenience and lifestyle."
+      },
+      {
+        "question": "What is included in rental prices?",
+        "answer": "Rental rates typically include the property, linens, towels, basic utilities, and property management. Additional costs may include tourist tax, end-of-stay cleaning, security deposit (refundable), and any specific concierge services requested. Some properties include additional amenities like housekeeping or garden maintenance - these are specified in each listing. We provide complete cost breakdowns upfront."
+      },
+      {
+        "question": "Can you arrange long-term corporate housing for Sophia Antipolis assignments?",
+        "answer": "Yes, this is one of our specialties. We work extensively with corporations relocating executives to Sophia Antipolis, providing fully furnished properties with flexible lease terms, comprehensive move-in coordination, and ongoing support. We can handle everything from school placement assistance to spouse employment resources."
+      },
+      {
+        "question": "What concierge services are available during our Valbonne stay?",
+        "answer": "Our concierge can arrange private chefs, housekeeping, grocery delivery, restaurant reservations, golf tee times, spa appointments, childcare, airport transfers, car rental, and virtually any service enhancing your stay. Many guests use our concierge to discover hidden local gems - authentic restaurants, artisan markets, and scenic countryside routes."
+      }
+    ]
+  },
+
+  "relatedServices": [
+    {
+      "serviceName": "Property Search & Acquisition",
+      "serviceSlug": "property-search",
+      "shortDescription": "Fell in love with Valbonne during your rental? We can help you find your perfect property to purchase"
+    },
+    {
+      "serviceName": "Relocation Services",
+      "serviceSlug": "relocation-services",
+      "shortDescription": "Comprehensive relocation support for Sophia Antipolis executives and families moving to Valbonne"
+    },
+    {
+      "serviceName": "Lifestyle Concierge",
+      "serviceSlug": "lifestyle-concierge",
+      "shortDescription": "Bespoke lifestyle services connecting you to the finest Valbonne experiences and amenities"
+    }
+  ],
+
+  "gallery": {
+    "heading": "Featured Valbonne Rental Properties",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1682377521697-bc598b52b08a?ixlib=rb-4.0.3&w=1920&q=80",
+        "alt": "Luxury villa rental in Valbonne with pool",
+        "caption": "Contemporary Valbonne villa with infinity pool and gardens",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1521783593447-5702b9bfd267?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Valbonne medieval village square",
+        "caption": "The charming arcaded square in Valbonne's historic center",
+        "category": "location"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1758612853656-def5033bccb5?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Luxury villa interior Valbonne",
+        "caption": "Elegant villa interior with Provençal sophistication",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1762195804027-04a19d9d3ab6?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Golf course view near Valbonne",
+        "caption": "Prestigious golf estate living near Valbonne",
+        "category": "lifestyle"
+      }
+    ]
+  },
+
+  "callToAction": {
+    "heading": "Find Your Perfect Valbonne Rental",
+    "description": "Explore our curated collection of luxury villas and apartments in Valbonne. Contact our rental specialists to discover properties available for your dates.",
+    "ctaPrimary": "View Available Properties",
+    "ctaSecondary": "Speak with Valbonne Specialist",
+    "contactInfo": {
+      "phone": "+33 (0)4 93 XX XX XX",
+      "email": "rentals@azureandstone.com",
+      "officeAddress": "Valbonne, French Riviera",
+      "availability": "Monday - Sunday, 9:00 - 20:00 CET (24/7 emergency support during stays)"
+    }
+  },
+
+  "metadata": {
+    "typicalTimeline": "Bookings confirmed within 24-48 hours of agreement",
+    "pricingInfo": "Seasonal rentals: €2,500-€15,000/week. Long-term: €4,000-€12,000/month. Sophia Antipolis executive housing available with corporate rates.",
+    "serviceArea": "Valbonne village, golf estates, Sophia Antipolis area, and surrounding countryside",
+    "availability": "Properties available year-round. Office hours Monday-Sunday 9:00-20:00 with 24/7 emergency support during guest stays",
+    "emergencyAvailable": true,
+    "languagesSpoken": ["English", "French", "Italian", "Russian", "German", "Spanish"],
+    "targetClient": "Sophia Antipolis executives, families on assignment, seasonal residents, golf enthusiasts, buyers exploring before purchase"
+  }
+}

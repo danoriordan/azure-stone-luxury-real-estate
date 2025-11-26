@@ -1,0 +1,150 @@
+{
+  "id": "property-valuation-la-croix-des-gardes",
+  "service": "Property Valuation",
+  "serviceSlug": "property-valuation",
+  "location": "La Croix des Gardes",
+  "locationSlug": "la-croix-des-gardes",
+  "serviceNiche": "Luxury Real Estate",
+  "businessName": "Azure & Stone",
+  "seo": {
+    "pageTitle": "Property Valuation La Croix des Gardes | Cannes Assessment",
+    "metaDescription": "Professional property valuation in La Croix des Gardes, Cannes. Expert assessment of classic villas and properties in Cannes' leafiest suburb.",
+    "keywords": ["La Croix des Gardes valuation", "Cannes property appraisal", "villa valuation Cannes"],
+    "localKeywords": ["La Croix des Gardes property valuation", "real estate assessment Cannes"],
+    "ogImage": "https://images.unsplash.com/photo-1717167398882?ixlib=rb-4.0.3&w=1200&q=80",
+    "schema": "Service"
+  },
+  "hero": {
+    "headline": "La Croix des Gardes Property Valuation",
+    "subheadline": "Expert assessment in Cannes' peaceful forest suburb",
+    "backgroundImage": {
+      "url": "https://images.unsplash.com/photo-1717167398882?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Classic villa in La Croix des Gardes",
+      "caption": "Professional valuation in La Croix des Gardes"
+    },
+    "ctaPrimary": "Request Valuation",
+    "ctaSecondary": "View Market Data"
+  },
+  "introduction": {
+    "heading": "Expert Valuation in La Croix des Gardes",
+    "description": "La Croix des Gardes represents Cannes' leafiest and most tranquil residential suburb, featuring classic Provençal villas, protected forest parkland, and proximity to La Croisette beaches. Azure & Stone provides professional property valuations understanding this unique market's appeal - combining peaceful green living with central Cannes accessibility.\n\nOur valuations account for La Croix des Gardes' distinctive characteristics: protected forest setting limiting future development, classic villa architecture and charm, balance of tranquility and beach proximity, and the premium buyers pay for this peaceful yet accessible location. Whether valuing a classic villa, garden property, or quality apartment, we deliver accurate market analysis.",
+    "shortDescription": "Professional property valuation in La Croix des Gardes providing expert assessment of Cannes' peaceful forest suburb."
+  },
+  "benefits": {
+    "heading": "La Croix des Gardes Valuation Expertise",
+    "benefitsList": [
+      {
+        "title": "Forest Suburb Specialists",
+        "description": "We understand La Croix des Gardes' unique appeal - protected greenspace, classic architecture, and tranquility with beach proximity. This knowledge ensures accurate valuation of properties in this distinctive Cannes neighborhood.",
+        "icon": "tree"
+      },
+      {
+        "title": "Classic Villa Assessment",
+        "description": "Many La Croix des Gardes properties are classic Provençal villas requiring understanding of traditional architecture, garden value, and renovation quality. We assess these properties with appropriate expertise.",
+        "icon": "home-classic"
+      },
+      {
+        "title": "Location Premium Analysis",
+        "description": "La Croix des Gardes offers peace and greenery 5-10 minutes from Croisette beaches. We accurately assess this location's value proposition and market positioning versus other Cannes neighborhoods.",
+        "icon": "location-premium"
+      },
+      {
+        "title": "Comprehensive Market Data",
+        "description": "We maintain detailed La Croix des Gardes transaction records and understand pricing trends in this specific market segment, ensuring accurate comparable analysis.",
+        "icon": "database"
+      }
+    ]
+  },
+  "locationInsights": {
+    "heading": "La Croix des Gardes Market Characteristics",
+    "description": "La Croix des Gardes occupies hills west of central Cannes, dominated by a protected 80-hectare forest park ensuring preserved green character. This creates unique appeal - buyers seeking tranquil, garden-oriented living while remaining close to Cannes beaches, restaurants, and amenities. Properties typically feature larger gardens than possible in central Cannes, classic Provençal architecture, mature landscaping, and peaceful settings. The market attracts families, retirees, and buyers prioritizing quality of life over urban excitement. Property values reflect green setting, proximity to beaches (5-10 minutes), classic architecture, and limited future development due to forest protection. Pricing ranges €2M-€8M for villas depending on size and condition, €800K-€3M for quality apartments.",
+    "highlights": [
+      "Protected 80-hectare forest park preserving green character",
+      "Classic Provençal villas with substantial gardens",
+      "5-10 minutes to La Croisette beaches",
+      "Tranquil setting appealing to families",
+      "Mix of villas and quality apartments",
+      "Limited development preserves character"
+    ],
+    "averagePropertyPrices": "€2M - €6M for villas; €900K-€2.5M for apartments",
+    "marketTrends": "Steady demand from buyers seeking peaceful Cannes living; classic villas in good condition highly sought"
+  },
+  "testimonials": [
+    {
+      "quote": "Azure & Stone understood exactly what makes La Croix des Gardes special. Their valuation properly reflected our villa's garden and peaceful location while accounting for beach proximity.",
+      "author": "Marc & Sophie L.",
+      "location": "La Croix des Gardes",
+      "service": "Property Valuation",
+      "rating": 5
+    }
+  ],
+  "faq": {
+    "heading": "La Croix des Gardes Valuation Questions",
+    "questions": [
+      {
+        "question": "How does La Croix des Gardes compare to other Cannes neighborhoods?",
+        "answer": "La Croix des Gardes offers different value proposition than waterfront or hillside Cannes. While Croisette commands highest prices for waterfront position and Super Cannes for panoramic views, La Croix des Gardes appeals to buyers seeking greenery, tranquility, and garden space while remaining close to beaches and amenities. Properties here typically cost 20-30% less than equivalent-sized waterfront properties but offer larger gardens and peaceful settings. Different buyer profiles are attracted - La Croix des Gardes appeals to families and those prioritizing quality of life."
+      },
+      {
+        "question": "Does the protected forest affect property values?",
+        "answer": "Yes, positively. The protected forest park ensures La Croix des Gardes will maintain its green, peaceful character without future dense development. This protection increases property values as it guarantees the neighborhood's distinctive appeal will be preserved. Buyers pay premium for this assurance of maintained character and green surroundings."
+      }
+    ]
+  },
+  "relatedServices": [
+    {
+      "serviceName": "Property Sales & Marketing",
+      "serviceSlug": "property-sales",
+      "shortDescription": "Expert marketing for La Croix des Gardes properties"
+    },
+    {
+      "serviceName": "Property Search & Acquisition",
+      "serviceSlug": "property-search",
+      "shortDescription": "Find your perfect property in La Croix des Gardes"
+    }
+  ],
+  "gallery": {
+    "heading": "La Croix des Gardes Properties",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1717167398882?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Classic Provençal villa La Croix des Gardes",
+        "caption": "Traditional villa with garden in forest setting",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Villa with pool and garden",
+        "caption": "Garden living in La Croix des Gardes",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Green setting La Croix des Gardes",
+        "caption": "Protected forest parkland character",
+        "category": "location"
+      }
+    ]
+  },
+  "callToAction": {
+    "heading": "Request La Croix des Gardes Valuation",
+    "description": "Expert assessment of properties in Cannes' peaceful forest suburb combining tranquility with beach proximity.",
+    "ctaPrimary": "Request Valuation",
+    "ctaSecondary": "Schedule Consultation",
+    "contactInfo": {
+      "phone": "+33 (0)4 93 XX XX XX",
+      "email": "valuation@azureandstone.com",
+      "officeAddress": "Cannes, French Riviera",
+      "availability": "Monday - Friday, 9:00 - 18:00 CET"
+    }
+  },
+  "metadata": {
+    "typicalTimeline": "5-7 business days",
+    "pricingInfo": "Valuation fees from €1,000-€2,500",
+    "serviceArea": "La Croix des Gardes and western Cannes",
+    "availability": "Monday-Friday 9:00-18:00",
+    "emergencyAvailable": false,
+    "languagesSpoken": ["English", "French", "Italian", "German"],
+    "targetClient": "La Croix des Gardes property owners and buyers seeking peaceful Cannes living"
+  }
+}

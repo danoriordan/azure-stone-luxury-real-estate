@@ -1,0 +1,58 @@
+{
+  "name": "astone-search",
+  "version": "1.0.0",
+  "description": "**One-Shot Service Website Builder**: From service niche to deployed website with hundreds of local SEO pages in one automated workflow.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "db:start": "docker start azure-stone-postgres || docker run --name azure-stone-postgres -e POSTGRES_PASSWORD=localdev123 -e POSTGRES_DB=azure_stone_db -p 5432:5432 -d postgres:15",
+    "db:stop": "docker stop azure-stone-postgres",
+    "db:reset": "docker exec -i azure-stone-postgres psql -U postgres -d azure_stone_db -c 'DROP SCHEMA public CASCADE; CREATE SCHEMA public;'",
+    "db:studio": "npx prisma studio",
+    "db:generate": "npx prisma generate",
+    "db:check": "docker exec azure-stone-postgres psql -U postgres -d azure_stone_db -c '\\dt'"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/IncomeStreamSurfer/claude-code-agents-wizard-v2.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/IncomeStreamSurfer/claude-code-agents-wizard-v2/issues"
+  },
+  "homepage": "https://github.com/IncomeStreamSurfer/claude-code-agents-wizard-v2#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@prisma/client": "^7.0.1",
+    "@types/node": "^24.10.1",
+    "@types/pg": "^8.15.6",
+    "@types/uuid": "^10.0.0",
+    "dotenv": "^17.2.3",
+    "prisma": "^7.0.1",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@prisma/adapter-pg": "^7.0.1",
+    "@tailwindcss/postcss": "^4.1.17",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "autoprefixer": "^10.4.22",
+    "next": "^16.0.4",
+    "next-seo": "^7.0.1",
+    "pg": "^8.16.3",
+    "postcss": "^8.5.6",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "tailwindcss": "^4.1.17",
+    "uuid": "^13.0.0"
+  }
+}

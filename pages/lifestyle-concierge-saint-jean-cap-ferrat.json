@@ -1,0 +1,220 @@
+{
+  "id": "lifestyle-concierge-saint-jean-cap-ferrat",
+  "service": "Lifestyle Concierge",
+  "serviceSlug": "lifestyle-concierge",
+  "location": "Saint-Jean-Cap-Ferrat",
+  "locationSlug": "saint-jean-cap-ferrat",
+  "serviceNiche": "Luxury Real Estate",
+  "businessName": "Azure & Stone",
+  "seo": {
+    "pageTitle": "Lifestyle Concierge Saint-Jean-Cap-Ferrat | Exclusive Services",
+    "metaDescription": "VIP lifestyle concierge in Saint-Jean-Cap-Ferrat. ultra-exclusive peninsula. Bespoke luxury experiences on the French Riviera.",
+    "keywords": [
+      "lifestyle concierge",
+      "Saint-Jean-Cap-Ferrat",
+      "VIP services",
+      "French Riviera luxury"
+    ],
+    "localKeywords": [
+      "Saint-Jean-Cap-Ferrat concierge",
+      "luxury concierge Saint-Jean-Cap-Ferrat"
+    ],
+    "ogImage": "https://images.unsplash.com/photo-1562281302-809108fd533c?ixlib=rb-4.0.3&w=1200&q=80",
+    "schema": "Service"
+  },
+  "hero": {
+    "headline": "VIP Lifestyle Concierge in Saint-Jean-Cap-Ferrat",
+    "subheadline": "Experience ultra-exclusive peninsula with exclusive concierge excellence",
+    "backgroundImage": {
+      "url": "https://images.unsplash.com/photo-1569263979104-865ab7cd8d13?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Luxury Saint-Jean-Cap-Ferrat",
+      "caption": "Discover Saint-Jean-Cap-Ferrat's exceptional lifestyle"
+    },
+    "ctaPrimary": "Explore VIP Services",
+    "ctaSecondary": "Contact Concierge"
+  },
+  "introduction": {
+    "heading": "Your Gateway to Saint-Jean-Cap-Ferrat's Exclusive World",
+    "description": "Saint-Jean-Cap-Ferrat is renowned for Rothschild Villa, billionaire estates, ultimate privacy, creating one of the French Riviera's most distinguished addresses. This prestigious destination attracts the world's most discerning residents and visitors. Our lifestyle concierge service provides seamless access to exclusive experiences, privileged connections, and white-glove services that define luxury living in Saint-Jean-Cap-Ferrat.\n\nFrom securing impossible restaurant reservations to arranging private yacht charters, from sourcing exceptional household staff to coordinating VIP event access—our multilingual team delivers personalized service with the discretion and expertise discerning clients expect.\n\nPositioned 37km, Saint-Jean-Cap-Ferrat offers ultra-exclusive peninsula while providing excellent access to the entire French Riviera's world-class amenities.",
+    "shortDescription": "VIP concierge services in Saint-Jean-Cap-Ferrat providing exclusive access to the finest experiences and seamless luxury Riviera living."
+  },
+  "benefits": {
+    "heading": "Exclusive Services in Saint-Jean-Cap-Ferrat",
+    "benefitsList": [
+      {
+        "title": "Elite Dining Access",
+        "description": "Guaranteed reservations at Saint-Jean-Cap-Ferrat's finest restaurants and exclusive venues throughout the Riviera.",
+        "icon": "restaurant"
+      },
+      {
+        "title": "Private Yacht Charters",
+        "description": "Luxury yacht experiences, superyacht access, and premium maritime services.",
+        "icon": "yacht"
+      },
+      {
+        "title": "Premium Household Services",
+        "description": "Exceptional private staff including chefs, housekeepers, security, and estate managers.",
+        "icon": "home"
+      },
+      {
+        "title": "VIP Event Access",
+        "description": "Exclusive entry to galas, premieres, private parties, and prestigious gatherings.",
+        "icon": "ticket"
+      },
+      {
+        "title": "Bespoke Experiences",
+        "description": "Helicopter transfers, private tours, shopping services, and tailored luxury experiences.",
+        "icon": "concierge-bell"
+      }
+    ]
+  },
+  "process": {
+    "heading": "White-Glove Service Process",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Confidential Consultation",
+        "description": "Understand your lifestyle and service expectations.",
+        "icon": "consultation",
+        "timeline": "Private meeting"
+      },
+      {
+        "step": 2,
+        "title": "Bespoke Strategy",
+        "description": "Create personalized service approach.",
+        "icon": "planning",
+        "timeline": "Tailored"
+      },
+      {
+        "step": 3,
+        "title": "Flawless Execution",
+        "description": "Arrange all services with discretion and excellence.",
+        "icon": "execution",
+        "timeline": "Immediate to 48h"
+      },
+      {
+        "step": 4,
+        "title": "Continuous Excellence",
+        "description": "Maintain privileged relationships and service quality.",
+        "icon": "support",
+        "timeline": "Ongoing"
+      }
+    ]
+  },
+  "expertise": {
+    "heading": "Saint-Jean-Cap-Ferrat Expertise",
+    "qualifications": [
+      "Established elite network",
+      "VIP service experience",
+      "Multilingual concierge team",
+      "Discretion guaranteed"
+    ],
+    "yearsExperience": "10+ years serving high-net-worth clients",
+    "clientSatisfaction": "99% satisfaction among premium clients"
+  },
+  "locationInsights": {
+    "heading": "Why Saint-Jean-Cap-Ferrat Defines Luxury",
+    "description": "Saint-Jean-Cap-Ferrat represents the pinnacle of French Riviera living with Rothschild Villa, billionaire estates, ultimate privacy. The area's prestige stems from ultra-exclusive peninsula, attracting international elite seeking the finest Mediterranean lifestyle.\n\nLocated 37km, Saint-Jean-Cap-Ferrat provides excellent access to regional attractions while maintaining its distinctive character and exclusive appeal.",
+    "highlights": [
+      "Rothschild Villa, billionaire estates, ultimate privacy",
+      "ultra-exclusive peninsula",
+      "Elite international community",
+      "World-class amenities",
+      "Privacy and security",
+      "Mediterranean excellence"
+    ]
+  },
+  "testimonials": [
+    {
+      "quote": "The concierge team's connections in Saint-Jean-Cap-Ferrat are exceptional. Every service arranged exceeds expectations. True VIP treatment with complete discretion.",
+      "author": "Anonymous UHNW Client",
+      "location": "International",
+      "service": "VIP Concierge",
+      "rating": 5
+    }
+  ],
+  "faq": {
+    "heading": "VIP Concierge FAQs",
+    "questions": [
+      {
+        "question": "What makes your service exclusive?",
+        "answer": "Privileged access to Saint-Jean-Cap-Ferrat's finest establishments, established elite relationships, proven discretion, and white-glove service standards."
+      },
+      {
+        "question": "Fee structure?",
+        "answer": "Premium retainers, bespoke packages, or per-request VIP services. Confidential pricing discussions available."
+      },
+      {
+        "question": "Response time?",
+        "answer": "Priority response within hours. Complex VIP arrangements 24-48 hours. 24/7 availability for retainer clients."
+      },
+      {
+        "question": "Coverage?",
+        "answer": "Saint-Jean-Cap-Ferrat, entire French Riviera, and international coordination as needed."
+      }
+    ]
+  },
+  "relatedServices": [
+    {
+      "serviceName": "Property Search",
+      "serviceSlug": "property-search",
+      "shortDescription": "Exclusive Saint-Jean-Cap-Ferrat properties"
+    },
+    {
+      "serviceName": "Property Management",
+      "serviceSlug": "property-management",
+      "shortDescription": "Premium Saint-Jean-Cap-Ferrat estate care"
+    }
+  ],
+  "gallery": {
+    "heading": "Elite Experiences",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1569263979104-865ab7cd8d13?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Superyacht",
+        "caption": "Luxury yacht access",
+        "category": "lifestyle"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Fine dining",
+        "caption": "Elite dining venues",
+        "category": "lifestyle"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1523496922380-91d5afba98a3?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Yacht",
+        "caption": "VIP maritime experiences",
+        "category": "lifestyle"
+      }
+    ]
+  },
+  "callToAction": {
+    "heading": "Experience Saint-Jean-Cap-Ferrat with VIP Access",
+    "description": "Contact our exclusive concierge team for privileged access and seamless luxury.",
+    "ctaPrimary": "Contact VIP Concierge",
+    "ctaSecondary": "Schedule Consultation",
+    "contactInfo": {
+      "phone": "+33 (0)4 93 XX XX XX",
+      "email": "vip@azureandstone.com",
+      "officeAddress": "Saint-Jean-Cap-Ferrat, French Riviera",
+      "availability": "Monday - Saturday, 9:00 - 20:00 (24/7 for premium clients)"
+    }
+  },
+  "metadata": {
+    "typicalTimeline": "Priority response: hours to 48h",
+    "pricingInfo": "Premium packages and retainers",
+    "serviceArea": "Saint-Jean-Cap-Ferrat and French Riviera",
+    "availability": "Extended hours; 24/7 for retainer clients",
+    "emergencyAvailable": true,
+    "languagesSpoken": [
+      "English",
+      "French",
+      "Italian",
+      "German",
+      "Russian",
+      "Arabic"
+    ],
+    "targetClient": "High-net-worth Saint-Jean-Cap-Ferrat residents and distinguished visitors"
+  }
+}

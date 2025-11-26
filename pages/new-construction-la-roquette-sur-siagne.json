@@ -1,0 +1,249 @@
+{
+  "id": "new-construction-la-roquette-sur-siagne",
+  "service": "New Construction Consultation",
+  "serviceSlug": "new-construction",
+  "location": "La Roquette-sur-Siagne",
+  "locationSlug": "la-roquette-sur-siagne",
+  "serviceNiche": "Luxury Real Estate",
+  "businessName": "Azure & Stone",
+  "seo": {
+    "pageTitle": "New Construction La Roquette-sur-Siagne | Modern Luxury Developments",
+    "metaDescription": "Expert new construction consultation in La Roquette-sur-Siagne. Access quality developments, modern villas, and custom homes. Azure & Stone guidance throughout.",
+    "keywords": [
+      "new construction La Roquette-sur-Siagne",
+      "modern homes",
+      "new development",
+      "custom villas",
+      "luxury building"
+    ],
+    "localKeywords": [
+      "new build La Roquette-sur-Siagne",
+      "La Roquette-sur-Siagne development",
+      "modern villas La Roquette-sur-Siagne",
+      "construction La Roquette-sur-Siagne"
+    ],
+    "ogImage": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c",
+    "schema": "Service"
+  },
+  "hero": {
+    "headline": "New Construction Consultation in La Roquette-sur-Siagne",
+    "subheadline": "Expert guidance on developments in this small hilltop village with medieval character and panoramic views",
+    "backgroundImage": {
+      "url": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Modern development in La Roquette-sur-Siagne",
+      "caption": "Contemporary new construction in La Roquette-sur-Siagne"
+    },
+    "ctaPrimary": "View Developments",
+    "ctaSecondary": "Schedule Tour"
+  },
+  "introduction": {
+    "heading": "New Construction in La Roquette-sur-Siagne",
+    "description": "La Roquette-sur-Siagne, a small hilltop village with medieval character and panoramic views, offers new construction opportunities for buyers seeking modern French Riviera homes. Azure & Stone provides access to quality developments, customization guidance, and comprehensive construction oversight.\n\nOur consultation service connects you with reputable developers in La Roquette-sur-Siagne, navigates French construction contracts, and ensures your home is built to specifications. From selection through handover, we provide expert support.\n\nNew developments feature contemporary design, energy-efficient construction, modern amenities, and smart home technology. Whether for residence or investment, we guide you to the right opportunity in La Roquette-sur-Siagne.",
+    "shortDescription": "Expert consultation on new construction in La Roquette-sur-Siagne, providing development access, customization guidance, and construction oversight."
+  },
+  "benefits": {
+    "heading": "Azure & Stone Advantage in La Roquette-sur-Siagne",
+    "benefitsList": [
+      {
+        "title": "Development Access",
+        "description": "Early access to La Roquette-sur-Siagne developments through established developer relationships.",
+        "icon": "access"
+      },
+      {
+        "title": "Customization Support",
+        "description": "Guidance on floor plans, finishes, and technology integration for your ideal home.",
+        "icon": "customize"
+      },
+      {
+        "title": "Contract Expertise",
+        "description": "Expert VEFA contract review and negotiation ensuring comprehensive buyer protection.",
+        "icon": "legal"
+      },
+      {
+        "title": "Quality Oversight",
+        "description": "Regular construction monitoring and specification verification throughout the building process.",
+        "icon": "quality"
+      },
+      {
+        "title": "Market Knowledge",
+        "description": "Deep understanding of La Roquette-sur-Siagne market conditions and value considerations.",
+        "icon": "expertise"
+      }
+    ]
+  },
+  "process": {
+    "heading": "Our Consultation Process",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Consultation",
+        "description": "Understand your requirements for La Roquette-sur-Siagne living.",
+        "icon": "consultation",
+        "timeline": "1-2 hours"
+      },
+      {
+        "step": 2,
+        "title": "Selection",
+        "description": "Present developments in La Roquette-sur-Siagne with site tours.",
+        "icon": "selection",
+        "timeline": "1-3 days"
+      },
+      {
+        "step": 3,
+        "title": "Customization",
+        "description": "Work with developers to customize specifications.",
+        "icon": "design",
+        "timeline": "3-6 weeks"
+      },
+      {
+        "step": 4,
+        "title": "Contracting",
+        "description": "Negotiate favorable VEFA contract terms.",
+        "icon": "contract",
+        "timeline": "2-3 weeks"
+      },
+      {
+        "step": 5,
+        "title": "Monitoring",
+        "description": "Oversight throughout construction period.",
+        "icon": "monitor",
+        "timeline": "18-30 months"
+      },
+      {
+        "step": 6,
+        "title": "Handover",
+        "description": "Pre-delivery inspection and coordinated handover.",
+        "icon": "keys",
+        "timeline": "Final weeks"
+      }
+    ]
+  },
+  "expertise": {
+    "heading": "Trusted Expertise in La Roquette-sur-Siagne",
+    "qualifications": [
+      "15+ years French Riviera new construction experience",
+      "Established relationships with La Roquette-sur-Siagne developers",
+      "Expert knowledge of French construction contracts",
+      "Network of architects and specialists",
+      "Multilingual international client service"
+    ],
+    "yearsExperience": "15+ years specializing in French Riviera construction",
+    "propertiesSold": "200+ new construction properties delivered",
+    "clientSatisfaction": "98% satisfaction rating"
+  },
+  "locationInsights": {
+    "heading": "La Roquette-sur-Siagne: Market Insights",
+    "description": "La Roquette-sur-Siagne, known for small hilltop village with medieval character and panoramic views, offers new construction combining modern specifications with French Riviera character. Developments feature Medieval village, Panoramic views and attract buyers seeking quality homes in authentic settings.\n\nNew construction emphasizes open layouts, energy efficiency, modern amenities, and outdoor living spaces.",
+    "highlights": [
+      "Medieval village",
+      "Panoramic views",
+      "Quiet setting",
+      "Authenticity"
+    ],
+    "averagePropertyPrices": "€900K - €3M for new construction",
+    "marketTrends": "Growing interest in La Roquette-sur-Siagne for modern homes with character."
+  },
+  "testimonials": [
+    {
+      "quote": "Azure & Stone made our La Roquette-sur-Siagne new construction experience seamless and professional.",
+      "author": "Satisfied Client",
+      "location": "International",
+      "service": "New Construction Consultation",
+      "rating": 5
+    }
+  ],
+  "faq": {
+    "heading": "Frequently Asked Questions",
+    "questions": [
+      {
+        "question": "Why choose new construction in La Roquette-sur-Siagne?",
+        "answer": "Modern specifications, energy efficiency, customization, reduced maintenance, latest technology, and reduced notaire fees in La Roquette-sur-Siagne."
+      },
+      {
+        "question": "Construction timeline?",
+        "answer": "Typically 18-30 months from reservation to completion."
+      },
+      {
+        "question": "VEFA contract protections?",
+        "answer": "Staged payments, completion guarantees, deposit protection, comprehensive warranties."
+      },
+      {
+        "question": "International buyers?",
+        "answer": "Yes, no restrictions. We provide comprehensive international buyer support."
+      }
+    ]
+  },
+  "relatedServices": [
+    {
+      "serviceName": "Property Search & Acquisition",
+      "serviceSlug": "property-search",
+      "shortDescription": "Property search in La Roquette-sur-Siagne"
+    },
+    {
+      "serviceName": "Investment Advisory",
+      "serviceSlug": "investment-advisory",
+      "shortDescription": "Investment analysis for La Roquette-sur-Siagne"
+    },
+    {
+      "serviceName": "Property Management",
+      "serviceSlug": "property-management",
+      "shortDescription": "Management for La Roquette-sur-Siagne properties"
+    }
+  ],
+  "gallery": {
+    "heading": "La Roquette-sur-Siagne New Construction",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Villa La Roquette-sur-Siagne",
+        "caption": "Modern architecture",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1670589953903-b4e2f17a70a9?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Pool villa",
+        "caption": "Outdoor living",
+        "category": "lifestyle"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1628012209120-d9db7abf7eab?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Contemporary home",
+        "caption": "Contemporary design",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1581784878214-8d5596b98a01?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Interior",
+        "caption": "Modern interiors",
+        "category": "property"
+      }
+    ]
+  },
+  "callToAction": {
+    "heading": "Discover La Roquette-sur-Siagne Developments",
+    "description": "Explore new construction opportunities in La Roquette-sur-Siagne. Schedule a consultation today.",
+    "ctaPrimary": "Schedule Consultation",
+    "ctaSecondary": "Download Guide",
+    "contactInfo": {
+      "phone": "+33 (0)4 93 XX XX XX",
+      "email": "newconstruction@azureandstone.com",
+      "officeAddress": "French Riviera",
+      "availability": "Monday - Saturday, 9:00 - 18:00 CET"
+    }
+  },
+  "metadata": {
+    "typicalTimeline": "18-30 months from reservation to completion",
+    "pricingInfo": "La Roquette-sur-Siagne new construction: €4,000-€7,500/sqm. Projects €900K - €3M.",
+    "serviceArea": "La Roquette-sur-Siagne and surrounding areas",
+    "availability": "Monday - Saturday, tours by appointment",
+    "emergencyAvailable": false,
+    "languagesSpoken": [
+      "English",
+      "French",
+      "Italian",
+      "German",
+      "Russian"
+    ],
+    "targetClient": "Buyers seeking modern homes in La Roquette-sur-Siagne"
+  }
+}

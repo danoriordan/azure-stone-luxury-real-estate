@@ -1,0 +1,249 @@
+{
+  "id": "new-construction-roquefort-les-pins",
+  "service": "New Construction Consultation",
+  "serviceSlug": "new-construction",
+  "location": "Roquefort-les-Pins",
+  "locationSlug": "roquefort-les-pins",
+  "serviceNiche": "Luxury Real Estate",
+  "businessName": "Azure & Stone",
+  "seo": {
+    "pageTitle": "New Construction Roquefort-les-Pins | Modern Villas & Developments",
+    "metaDescription": "Expert new construction consultation in Roquefort-les-Pins. Access premium developments, modern villas, and custom homes. Comprehensive guidance from Azure & Stone.",
+    "keywords": [
+      "new construction Roquefort-les-Pins",
+      "modern villas",
+      "new development",
+      "custom homes",
+      "luxury construction"
+    ],
+    "localKeywords": [
+      "new build Roquefort-les-Pins",
+      "Roquefort-les-Pins development",
+      "modern homes Roquefort-les-Pins",
+      "construction Roquefort-les-Pins"
+    ],
+    "ogImage": "https://images.unsplash.com/photo-1628012209120-d9db7abf7eab",
+    "schema": "Service"
+  },
+  "hero": {
+    "headline": "New Construction Consultation in Roquefort-les-Pins",
+    "subheadline": "Expert guidance on premium developments in this residential village surrounded by pine forests with golf courses and equestrian facilities",
+    "backgroundImage": {
+      "url": "https://images.unsplash.com/photo-1628012209120-d9db7abf7eab?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Modern villa in Roquefort-les-Pins",
+      "caption": "Contemporary new construction in Roquefort-les-Pins"
+    },
+    "ctaPrimary": "Explore Developments",
+    "ctaSecondary": "Schedule Tour"
+  },
+  "introduction": {
+    "heading": "New Construction Opportunities in Roquefort-les-Pins",
+    "description": "Roquefort-les-Pins, known as a residential village surrounded by pine forests with golf courses and equestrian facilities, offers excellent new construction opportunities for buyers seeking modern French Riviera living. Azure & Stone provides exclusive access to premium developments, comprehensive customization guidance, and expert support throughout the building process.\n\nOur new construction consultation service in Roquefort-les-Pins connects you with quality developers, navigates French construction contracts, and ensures your villa is built to exact specifications. From initial concept through final handover, we provide the expertise and oversight that delivers exceptional results.\n\nNew developments in Roquefort-les-Pins feature contemporary architecture, energy-efficient construction, smart home technology, and modern amenities that today's luxury buyers expect. Whether you're seeking a family home, investment property, or vacation retreat, we guide you to the perfect new construction opportunity.",
+    "shortDescription": "Expert consultation on new construction in Roquefort-les-Pins, providing access to modern developments, customization guidance, and comprehensive construction oversight."
+  },
+  "benefits": {
+    "heading": "Why Choose Azure & Stone for Roquefort-les-Pins New Construction",
+    "benefitsList": [
+      {
+        "title": "Early Access to Developments",
+        "description": "Our relationships with Roquefort-les-Pins developers provide early notification of new projects and priority selection before public marketing.",
+        "icon": "early-access"
+      },
+      {
+        "title": "Customization Expertise",
+        "description": "Guide you through floor plan modifications, finishes selection, and smart home integration to create your perfect villa.",
+        "icon": "customize"
+      },
+      {
+        "title": "French Contract Navigation",
+        "description": "Expert review of VEFA contracts, negotiation of favorable terms, and comprehensive buyer protection throughout construction.",
+        "icon": "legal"
+      },
+      {
+        "title": "Quality Construction Oversight",
+        "description": "Regular inspections, milestone verification, and issue resolution ensure your villa meets all contracted specifications.",
+        "icon": "quality"
+      },
+      {
+        "title": "Roquefort-les-Pins Market Knowledge",
+        "description": "Deep understanding of Roquefort-les-Pins market dynamics, pricing, and value considerations guides your investment decisions.",
+        "icon": "expertise"
+      }
+    ]
+  },
+  "process": {
+    "heading": "Our New Construction Process",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Initial Consultation",
+        "description": "Understand your requirements for Roquefort-les-Pins living—lifestyle, preferences, budget, and timeline.",
+        "icon": "consultation",
+        "timeline": "1-2 hours"
+      },
+      {
+        "step": 2,
+        "title": "Development Selection",
+        "description": "Present curated new construction opportunities in Roquefort-les-Pins with site tours and detailed analysis.",
+        "icon": "selection",
+        "timeline": "1-3 days"
+      },
+      {
+        "step": 3,
+        "title": "Customization Planning",
+        "description": "Work with developers to customize floor plans, finishes, and specifications to your requirements.",
+        "icon": "design",
+        "timeline": "3-6 weeks"
+      },
+      {
+        "step": 4,
+        "title": "Contract Negotiation",
+        "description": "Negotiate VEFA contracts with favorable terms, payment schedules, and comprehensive protections.",
+        "icon": "contract",
+        "timeline": "2-3 weeks"
+      },
+      {
+        "step": 5,
+        "title": "Construction Monitoring",
+        "description": "Regular oversight ensures quality construction and specification compliance throughout the building process.",
+        "icon": "monitor",
+        "timeline": "18-30 months"
+      },
+      {
+        "step": 6,
+        "title": "Delivery & Handover",
+        "description": "Thorough pre-delivery inspection and coordinated handover ensure perfect condition.",
+        "icon": "keys",
+        "timeline": "Final weeks"
+      }
+    ]
+  },
+  "expertise": {
+    "heading": "Trusted Roquefort-les-Pins New Construction Expertise",
+    "qualifications": [
+      "15+ years French Riviera new construction experience",
+      "Established relationships with Roquefort-les-Pins developers",
+      "Expert knowledge of French VEFA contracts and buyer protections",
+      "Network of architects and construction specialists",
+      "Multilingual team serving international clients"
+    ],
+    "yearsExperience": "15+ years specializing in French Riviera new construction",
+    "propertiesSold": "200+ new construction properties delivered",
+    "clientSatisfaction": "98% client satisfaction rating"
+  },
+  "locationInsights": {
+    "heading": "Roquefort-les-Pins: New Construction Market Insights",
+    "description": "Roquefort-les-Pins combines residential village surrounded by pine forests with golf courses and equestrian facilities, creating an attractive environment for new luxury construction. Current developments emphasize modern architecture, energy efficiency, and amenities including Pine forests, Golf courses. The area attracts buyers seeking quality construction with authentic French Riviera character.\n\nNew construction in Roquefort-les-Pins typically features open-concept layouts, smart home integration, outdoor living spaces, and sustainable building practices meeting France's environmental standards.",
+    "highlights": [
+      "Pine forests",
+      "Golf courses",
+      "Equestrian center",
+      "Nature"
+    ],
+    "averagePropertyPrices": "€1.8M - €5.5M for new construction",
+    "marketTrends": "Growing demand for modern properties in Roquefort-les-Pins. Well-located developments achieve strong pre-sales."
+  },
+  "testimonials": [
+    {
+      "quote": "Azure & Stone's expertise made our new construction experience in Roquefort-les-Pins seamless. They handled every complexity professionally.",
+      "author": "International Client",
+      "location": "Europe",
+      "service": "New Construction Consultation",
+      "rating": 5
+    }
+  ],
+  "faq": {
+    "heading": "Frequently Asked Questions",
+    "questions": [
+      {
+        "question": "What are the benefits of new construction in Roquefort-les-Pins?",
+        "answer": "New construction in Roquefort-les-Pins offers modern specifications, energy efficiency, customization options, reduced maintenance, latest technology, and favorable tax treatment with reduced notaire fees."
+      },
+      {
+        "question": "How long does new construction take?",
+        "answer": "Typically 18-30 months from reservation to completion. We provide realistic timelines and monitor progress throughout."
+      },
+      {
+        "question": "What protections do VEFA contracts provide?",
+        "answer": "Staged payments, completion guarantees, bank guarantees protecting deposits, 10-year structural warranty, 2-year equipment warranty, and 1-year finishing warranty."
+      },
+      {
+        "question": "Can international buyers purchase new construction?",
+        "answer": "Yes, with no restrictions. We guide international clients through financing, legal requirements, and tax considerations."
+      }
+    ]
+  },
+  "relatedServices": [
+    {
+      "serviceName": "Property Search & Acquisition",
+      "serviceSlug": "property-search",
+      "shortDescription": "Comprehensive search including resale properties in Roquefort-les-Pins"
+    },
+    {
+      "serviceName": "Investment Advisory",
+      "serviceSlug": "investment-advisory",
+      "shortDescription": "Investment analysis for Roquefort-les-Pins properties"
+    },
+    {
+      "serviceName": "Property Management",
+      "serviceSlug": "property-management",
+      "shortDescription": "Professional management for your Roquefort-les-Pins home"
+    }
+  ],
+  "gallery": {
+    "heading": "New Construction in Roquefort-les-Pins",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1628012209120-d9db7abf7eab?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Modern villa Roquefort-les-Pins",
+        "caption": "Contemporary architecture",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1670589953903-b4e2f17a70a9?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Villa with pool",
+        "caption": "Outdoor living spaces",
+        "category": "lifestyle"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Luxury villa",
+        "caption": "Premium specifications",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1581784878214-8d5596b98a01?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Modern interior",
+        "caption": "Contemporary interiors",
+        "category": "property"
+      }
+    ]
+  },
+  "callToAction": {
+    "heading": "Discover Roquefort-les-Pins New Construction",
+    "description": "Explore new developments in Roquefort-les-Pins. Schedule a consultation to discuss current projects and opportunities.",
+    "ctaPrimary": "Schedule Consultation",
+    "ctaSecondary": "Download Guide",
+    "contactInfo": {
+      "phone": "+33 (0)4 93 XX XX XX",
+      "email": "newconstruction@azureandstone.com",
+      "officeAddress": "French Riviera",
+      "availability": "Monday - Saturday, 9:00 - 18:00 CET"
+    }
+  },
+  "metadata": {
+    "typicalTimeline": "18-30 months from reservation to completion",
+    "pricingInfo": "New construction in Roquefort-les-Pins: €6,000-€10,000 per square meter. Projects typically €1.8M - €5.5M.",
+    "serviceArea": "Roquefort-les-Pins and surrounding areas",
+    "availability": "Monday - Saturday, tours by appointment",
+    "emergencyAvailable": false,
+    "languagesSpoken": [
+      "English",
+      "French",
+      "Italian",
+      "German",
+      "Russian"
+    ],
+    "targetClient": "Buyers seeking modern luxury homes in Roquefort-les-Pins, families, investors, lifestyle seekers"
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "id": "off-market-properties-super-cannes",
+  "service": "Off-Market Properties",
+  "serviceSlug": "off-market-properties",
+  "location": "Super Cannes",
+  "locationSlug": "super-cannes",
+  "serviceNiche": "Luxury Real Estate",
+  "businessName": "Azure & Stone",
+  "seo": {
+    "pageTitle": "Off-Market Properties in Super Cannes | Panoramic Vista Estates | Azure & Stone",
+    "metaDescription": "Exclusive access to unlisted contemporary villas and estates in Super Cannes with 360° panoramic Mediterranean views. Ultra-private luxury properties never publicly listed.",
+    "keywords": ["off-market Super Cannes", "exclusive panoramic villas", "private contemporary estates", "unlisted luxury homes Super Cannes"],
+    "localKeywords": ["off-market Super Cannes properties", "exclusive Super Cannes villas", "private panoramic estates", "unlisted Super Cannes homes"],
+    "ogImage": "https://images.unsplash.com/photo-1763467941420-a971deda1779",
+    "schema": "Service"
+  },
+  "hero": {
+    "headline": "Exclusive Off-Market Properties in Super Cannes",
+    "subheadline": "Access contemporary villas with 360° panoramic views - Cannes' ultimate hillside privacy",
+    "backgroundImage": {
+      "url": "https://images.unsplash.com/photo-1763467941420-a971deda1779",
+      "alt": "Modern hillside villas in Super Cannes",
+      "caption": "Exclusive off-market contemporary estates in Super Cannes"
+    },
+    "ctaPrimary": "Request Private Access",
+    "ctaSecondary": "Schedule Confidential Consultation"
+  },
+  "introduction": {
+    "heading": "Access Super Cannes' Most Exclusive Unlisted Estates",
+    "description": "Super Cannes represents Cannes' ultimate expression of contemporary luxury living, featuring modern villas perched high in the hills with breathtaking 360-degree panoramic views encompassing the Mediterranean, Cannes, the Lérins Islands, and the Estérel mountains. This exclusive hillside enclave attracts discerning buyers seeking privacy, spectacular vistas, and cutting-edge modern design.\n\nAzure & Stone's connections within Super Cannes' exclusive property market provide qualified buyers with access to extraordinary unlisted contemporary estates. Through relationships with property owners, architects, and estate managers, we unlock properties available only through private channels. From architect-designed masterpieces with infinity pools and smart home technology to renovated villas with terraced gardens and entertainment spaces - these properties represent Super Cannes at its finest.\n\nOur off-market service in Super Cannes connects discerning buyers with opportunities invisible to the public market. Whether you seek a modern architectural statement, a family villa with panoramic terraces, or an investment property with exceptional views, our discreet network provides access to Super Cannes' most prestigious unlisted addresses.",
+    "shortDescription": "Exclusive access to unlisted contemporary villas and estates in Super Cannes with panoramic Mediterranean views. Modern luxury properties available only privately."
+  },
+  "benefits": {
+    "heading": "The Advantage of Off-Market Access in Super Cannes",
+    "benefitsList": [
+      {
+        "title": "360° Panoramic View Properties",
+        "description": "Super Cannes' elevated position provides extraordinary views. Properties with the finest panoramas rarely reach public market, making off-market access essential for securing these exceptional positions.",
+        "icon": "binoculars"
+      },
+      {
+        "title": "Contemporary Architectural Estates",
+        "description": "Many Super Cannes properties are custom-designed by renowned architects featuring cutting-edge design, premium materials, and innovative features. Owners of these exceptional homes prefer private sales when circumstances change.",
+        "icon": "building"
+      },
+      {
+        "title": "Ultimate Privacy and Security",
+        "description": "Super Cannes residents value discretion and security. Off-market transactions protect buyer and seller identities while maintaining the privacy essential in this exclusive community.",
+        "icon": "shield"
+      },
+      {
+        "title": "Early Access to Opportunities",
+        "description": "Learn about exceptional Super Cannes properties weeks or months before potential public listing. Many properties are sold exclusively off-market, never appearing publicly.",
+        "icon": "clock"
+      },
+      {
+        "title": "Reduced Competition",
+        "description": "Without public exposure, you face minimal buyer competition. This often results in superior negotiating positions and more favorable terms than competitive public scenarios.",
+        "icon": "users"
+      },
+      {
+        "title": "Smart Home & Premium Features",
+        "description": "Super Cannes properties often feature sophisticated automation, security systems, wine cellars, home cinemas, and spa facilities. Off-market access provides first opportunity on homes with exceptional amenities.",
+        "icon": "home-automation"
+      }
+    ]
+  },
+  "process": {
+    "heading": "Our Confidential Off-Market Process in Super Cannes",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Private Consultation",
+        "description": "We meet confidentially to understand your Super Cannes requirements: architectural style, view preferences, property features, budget, and timeline. This establishes the foundation for our exclusive search.",
+        "icon": "handshake",
+        "timeline": "90-minute private meeting"
+      },
+      {
+        "step": 2,
+        "title": "Network Intelligence",
+        "description": "Leveraging relationships with Super Cannes property owners, architects, estate managers, and fellow specialists, we discreetly identify unlisted properties matching your profile.",
+        "icon": "network",
+        "timeline": "Ongoing market intelligence"
+      },
+      {
+        "step": 3,
+        "title": "Exclusive Property Presentation",
+        "description": "When suitable opportunities emerge, you receive comprehensive details under confidentiality: property specifications, views, features, pricing, and our expert assessment.",
+        "icon": "presentation",
+        "timeline": "As opportunities arise"
+      },
+      {
+        "step": 4,
+        "title": "Private Viewings",
+        "description": "We arrange discreet viewings allowing unhurried exploration without competing buyers. These private tours showcase properties' exceptional features and panoramic positions.",
+        "icon": "key",
+        "timeline": "Flexibly scheduled"
+      },
+      {
+        "step": 5,
+        "title": "Negotiation Management",
+        "description": "We handle all negotiations with discretion, leveraging our Super Cannes market expertise to secure favorable terms while satisfying seller expectations.",
+        "icon": "balance",
+        "timeline": "2-4 weeks"
+      },
+      {
+        "step": 6,
+        "title": "Transaction Completion",
+        "description": "We coordinate the entire process with trusted professionals, maintaining confidentiality throughout while ensuring proper due diligence and smooth completion.",
+        "icon": "check-circle",
+        "timeline": "2-3 months"
+      }
+    ]
+  },
+  "expertise": {
+    "heading": "Why Azure & Stone for Off-Market Super Cannes Properties",
+    "qualifications": [
+      "Established relationships within Super Cannes community",
+      "Connections with architects and custom home builders",
+      "Experience with high-value contemporary property transactions",
+      "Trusted by international buyers seeking privacy",
+      "Member of luxury property networks"
+    ],
+    "yearsExperience": "15+ years facilitating Super Cannes transactions",
+    "propertiesSold": "40+ off-market Super Cannes properties transacted",
+    "clientSatisfaction": "100% discretion maintained"
+  },
+  "locationInsights": {
+    "heading": "Super Cannes' Exclusive Property Landscape",
+    "description": "Super Cannes occupies Cannes' highest hillside positions, offering breathtaking 360-degree panoramic views that extend from the Mediterranean to the Alps. This exclusive enclave features contemporary villas, modern estates, and architect-designed properties that showcase cutting-edge design while maximizing the spectacular natural setting.\n\nThe neighborhood attracts international buyers seeking privacy, security, modern luxury, and unparalleled views. Properties feature infinity pools appearing to merge with the Mediterranean, multi-level terraced gardens, extensive outdoor entertaining areas, smart home technology, and premium finishes throughout. Architectural styles emphasize glass, clean lines, and integration with the landscape to showcase the extraordinary panoramas.\n\nSuper Cannes properties occasionally appear on the public market, but the finest estates - those with the best positions, exceptional design, and premium features - often sell privately through discreet channels. Owners include international executives, entrepreneurs, and families who value privacy and prefer confidential transactions. Off-market access is advantageous and often essential for securing Super Cannes' most exceptional properties.",
+    "highlights": [
+      "360° panoramic Mediterranean and mountain views",
+      "Contemporary architect-designed villas",
+      "Infinity pools and terraced gardens",
+      "Smart home technology and premium features",
+      "Privacy and security in exclusive community",
+      "Minutes from Cannes beaches and amenities"
+    ],
+    "averagePropertyPrices": "€4M - €18M+ for premium Super Cannes properties",
+    "marketTrends": "Strong demand for contemporary properties with exceptional views. Off-market opportunities provide access to finest estates."
+  },
+  "testimonials": [
+    {
+      "quote": "We wanted a modern villa in Super Cannes with exceptional views, and Azure & Stone delivered perfectly. They found an architect-designed property with 360° panoramas that was never publicly listed. The privacy throughout was impeccable.",
+      "author": "Mr. & Mrs. T.",
+      "location": "London, UK",
+      "service": "Off-Market Properties",
+      "rating": 5
+    },
+    {
+      "quote": "The team's Super Cannes connections are remarkable. They presented a contemporary estate with every amenity we desired. The off-market approach provided privacy and eliminated competition - exactly what we needed.",
+      "author": "Anonymous Executive",
+      "location": "Monaco",
+      "service": "Off-Market Properties",
+      "rating": 5
+    }
+  ],
+  "faq": {
+    "heading": "Super Cannes Off-Market Questions",
+    "questions": [
+      {
+        "question": "Why are Super Cannes properties sold off-market?",
+        "answer": "Super Cannes residents value privacy and security. Public listings expose property details, security features, and personal information. Off-market sales protect seller identity and maintain discretion. Additionally, many owners are testing the market or would consider exceptional offers without public commitment. The sophisticated, privacy-conscious nature of Super Cannes residents makes off-market transactions the preferred approach."
+      },
+      {
+        "question": "What types of properties are available off-market in Super Cannes?",
+        "answer": "Super Cannes off-market opportunities include contemporary villas with panoramic views, architect-designed estates with cutting-edge features, renovated properties with modern amenities, and family homes with terraced gardens and pools. Common characteristics include exceptional view positions, modern design, premium finishes, smart home technology, and sophisticated amenities like wine cellars, home cinemas, and spa facilities."
+      },
+      {
+        "question": "How long does it take to find an off-market property in Super Cannes?",
+        "answer": "Timeline varies based on your specific requirements. Some clients find suitable properties within weeks; others prefer waiting months for the perfect opportunity. Super Cannes has limited inventory, particularly for properties with the finest views and features. We maintain active searches and immediately alert you when opportunities arise. Patience often rewards buyers with exceptional properties."
+      }
+    ]
+  },
+  "relatedServices": [
+    {
+      "serviceName": "Property Search & Acquisition",
+      "serviceSlug": "property-search",
+      "shortDescription": "Comprehensive Cannes property search including Super Cannes and hillside neighborhoods"
+    },
+    {
+      "serviceName": "New Construction Consultation",
+      "serviceSlug": "new-construction",
+      "shortDescription": "Expert guidance on custom villa construction in Super Cannes"
+    }
+  ],
+  "gallery": {
+    "heading": "Exclusive Super Cannes Properties",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1763467941420-a971deda1779",
+        "alt": "Modern hillside villas in Super Cannes",
+        "caption": "Contemporary Super Cannes estates with panoramic views",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1715896026371-2180b29136d7",
+        "alt": "Luxury pool overlooking Mediterranean",
+        "caption": "Infinity pool with breathtaking Super Cannes views",
+        "category": "lifestyle"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1673403731025-2f1ac0c042f5",
+        "alt": "Terrace with ocean panorama",
+        "caption": "360° panoramic views from Super Cannes terraces",
+        "category": "lifestyle"
+      }
+    ]
+  },
+  "callToAction": {
+    "heading": "Access Super Cannes' Exclusive Property Market",
+    "description": "Discover exceptional contemporary estates in Super Cannes with panoramic Mediterranean views. Schedule a confidential consultation to discuss current off-market opportunities.",
+    "ctaPrimary": "Request Confidential Access",
+    "ctaSecondary": "Register for Private Alerts",
+    "contactInfo": {
+      "phone": "+33 (0)4 93 XX XX XX",
+      "email": "confidential@azureandstone.com",
+      "officeAddress": "Cannes, French Riviera",
+      "availability": "By appointment only"
+    }
+  },
+  "metadata": {
+    "typicalTimeline": "Ongoing search - opportunities emerge based on owner circumstances",
+    "pricingInfo": "Commission discussed during private consultation. Properties typically €4M+",
+    "serviceArea": "Super Cannes exclusively",
+    "availability": "Available for qualified buyers",
+    "emergencyAvailable": false,
+    "languagesSpoken": ["English", "French", "Italian", "German", "Russian"],
+    "targetClient": "High-net-worth individuals and families seeking contemporary Super Cannes villas with exceptional views and privacy"
+  }
+}

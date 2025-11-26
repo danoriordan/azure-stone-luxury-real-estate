@@ -1,0 +1,163 @@
+{
+  "id": "property-valuation-saint-paul-de-vence",
+  "service": "Property Valuation",
+  "serviceSlug": "property-valuation",
+  "location": "Saint-Paul-de-Vence",
+  "locationSlug": "saint-paul-de-vence",
+  "serviceNiche": "Luxury Real Estate",
+  "businessName": "Azure & Stone",
+  "seo": {
+    "pageTitle": "Property Valuation Saint-Paul-de-Vence | Expert Assessment",
+    "metaDescription": "Professional property valuation in Saint-Paul-de-Vence. Legendary artists' village with Fondation Maeght, art galleries, and medieval ramparts. Accurate market analysis by Azure & Stone.",
+    "keywords": [
+      "property valuation Saint-Paul-de-Vence",
+      "Saint-Paul-de-Vence real estate valuation",
+      "market analysis"
+    ],
+    "localKeywords": [
+      "Saint-Paul-de-Vence property valuation",
+      "real estate assessment Saint-Paul-de-Vence"
+    ],
+    "ogImage": "https://images.unsplash.com/photo-1661884238187?ixlib=rb-4.0.3&w=1200&q=80",
+    "schema": "Service"
+  },
+  "hero": {
+    "headline": "Property Valuation Saint-Paul-de-Vence",
+    "subheadline": "Expert market analysis and professional assessment",
+    "backgroundImage": {
+      "url": "https://images.unsplash.com/photo-1650575588466?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Property in Saint-Paul-de-Vence",
+      "caption": "Professional valuation in Saint-Paul-de-Vence"
+    },
+    "ctaPrimary": "Request Valuation",
+    "ctaSecondary": "Market Insights"
+  },
+  "introduction": {
+    "heading": "Professional Property Valuation in Saint-Paul-de-Vence",
+    "description": "Legendary artists' village with Fondation Maeght, art galleries, and medieval ramparts. Azure & Stone provides expert property valuation services in Saint-Paul-de-Vence, combining comprehensive local market knowledge with professional assessment methodology. Whether preparing to sell, considering a purchase, or requiring valuation for financial or estate planning purposes, our service delivers accurate, defensible valuations based on thorough market analysis and property inspection. We understand Saint-Paul-de-Vence's unique characteristics and ensure our valuations reflect current market conditions and location-specific value drivers.",
+    "shortDescription": "Expert property valuation in Saint-Paul-de-Vence with accurate market analysis and professional assessment."
+  },
+  "benefits": {
+    "heading": "Professional Valuation Services",
+    "benefitsList": [
+      {
+        "title": "Saint-Paul-de-Vence Market Knowledge",
+        "description": "Deep understanding of Saint-Paul-de-Vence's property market, value drivers, and pricing trends ensuring accurate valuations.",
+        "icon": "market-expert"
+      },
+      {
+        "title": "Comprehensive Analysis",
+        "description": "Rigorous comparable sales analysis, market trend assessment, and professional property inspection.",
+        "icon": "analysis-comprehensive"
+      },
+      {
+        "title": "Detailed Reporting",
+        "description": "Clear, professional valuation reports suitable for sale, purchase, financing, or estate planning purposes.",
+        "icon": "report-detailed"
+      },
+      {
+        "title": "Accurate Assessment",
+        "description": "Professional methodology ensuring defensible, accurate property valuations reflecting true market value.",
+        "icon": "assessment-accurate"
+      }
+    ]
+  },
+  "locationInsights": {
+    "heading": "Saint-Paul-de-Vence Property Market",
+    "description": "Legendary artists' village with Fondation Maeght, art galleries, and medieval ramparts Property values in Saint-Paul-de-Vence reflect local characteristics, amenities, and market demand. Our valuations account for location-specific factors ensuring accurate assessment.",
+    "highlights": [
+      "Fondation Maeght",
+      "Art galleries",
+      "Historic prestige"
+    ],
+    "averagePropertyPrices": "€2M - €15M+",
+    "marketTrends": "Market reflects local characteristics and buyer demand patterns"
+  },
+  "testimonials": [
+    {
+      "quote": "Professional valuation service with excellent Saint-Paul-de-Vence market knowledge. Clear reporting and accurate assessment.",
+      "author": "Property Owner",
+      "location": "Saint-Paul-de-Vence",
+      "service": "Property Valuation",
+      "rating": 5
+    }
+  ],
+  "faq": {
+    "heading": "Valuation Questions",
+    "questions": [
+      {
+        "question": "How long does valuation take?",
+        "answer": "Standard valuations typically take 5-7 business days including market research, property inspection, analysis, and comprehensive report preparation."
+      },
+      {
+        "question": "What's included in the report?",
+        "answer": "Comprehensive reports include property assessment, comparable sales analysis, market overview, methodology explanation, and professional valuation opinion with documentation."
+      },
+      {
+        "question": "What does valuation cost?",
+        "answer": "Fees typically range €800-€2,500 depending on property type and complexity. Clear quotes provided during consultation."
+      }
+    ]
+  },
+  "relatedServices": [
+    {
+      "serviceName": "Property Sales & Marketing",
+      "serviceSlug": "property-sales",
+      "shortDescription": "Expert marketing for Saint-Paul-de-Vence properties"
+    },
+    {
+      "serviceName": "Investment Advisory",
+      "serviceSlug": "investment-advisory",
+      "shortDescription": "Strategic property investment guidance"
+    }
+  ],
+  "gallery": {
+    "heading": "Property Valuation",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1661884238187?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Property valuation services",
+        "caption": "Professional property assessment",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Luxury property",
+        "caption": "Expert valuation services",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1448630360428-65456885c650?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Market analysis",
+        "caption": "Comprehensive market analysis",
+        "category": "property"
+      }
+    ]
+  },
+  "callToAction": {
+    "heading": "Request Saint-Paul-de-Vence Valuation",
+    "description": "Professional property valuation services in Saint-Paul-de-Vence for informed decision-making.",
+    "ctaPrimary": "Request Valuation",
+    "ctaSecondary": "Schedule Consultation",
+    "contactInfo": {
+      "phone": "+33 (0)4 93 XX XX XX",
+      "email": "valuation@azureandstone.com",
+      "officeAddress": "French Riviera",
+      "availability": "Monday - Friday, 9:00 - 18:00 CET"
+    }
+  },
+  "metadata": {
+    "typicalTimeline": "5-7 business days",
+    "pricingInfo": "Fees from €800-€2,500",
+    "serviceArea": "Saint-Paul-de-Vence and surrounding areas",
+    "availability": "Monday-Friday 9:00-18:00",
+    "emergencyAvailable": false,
+    "languagesSpoken": [
+      "English",
+      "French",
+      "Italian",
+      "German"
+    ],
+    "targetClient": "Saint-Paul-de-Vence property owners, buyers, and investors"
+  }
+}

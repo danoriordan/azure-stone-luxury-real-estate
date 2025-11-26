@@ -1,0 +1,250 @@
+{
+  "id": "luxury-rentals-super-cannes",
+  "service": "Luxury Rentals",
+  "serviceSlug": "luxury-rentals",
+  "location": "Super Cannes",
+  "locationSlug": "super-cannes",
+  "serviceNiche": "Luxury Real Estate",
+  "businessName": "Azure & Stone",
+  "seo": {
+    "pageTitle": "Luxury Villa Rentals in Super Cannes | Azure & Stone",
+    "metaDescription": "Contemporary luxury villa rentals in Super Cannes with 360° panoramic views. Ultimate privacy in Cannes' highest hillside neighborhood with modern architecture.",
+    "keywords": ["luxury rentals Super Cannes", "Super Cannes villa rental", "panoramic view rental Cannes", "modern villa Super Cannes", "exclusive hillside rental"],
+    "localKeywords": ["Super Cannes property rental", "360 view villa Cannes", "contemporary estate Super Cannes", "luxury hillside rental"],
+    "ogImage": "https://images.unsplash.com/photo-1715191904112-4a5d9c3089fa?ixlib=rb-4.0.3&w=1920&q=80",
+    "schema": "Service"
+  },
+  "hero": {
+    "headline": "Exceptional Luxury Rentals in Super Cannes",
+    "subheadline": "Contemporary estates with breathtaking 360° panoramic views",
+    "backgroundImage": {
+      "url": "https://images.unsplash.com/photo-1715191904112-4a5d9c3089fa?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Modern luxury villa in Super Cannes with panoramic views",
+      "caption": "Spectacular Super Cannes estate with Mediterranean panoramas"
+    },
+    "ctaPrimary": "View Available Rentals",
+    "ctaSecondary": "Request Property Recommendations"
+  },
+  "introduction": {
+    "heading": "Experience Cannes' Most Spectacular Views",
+    "description": "Super Cannes represents the pinnacle of hillside luxury living on the French Riviera. Positioned on the highest slopes above Cannes, this exclusive neighborhood offers breathtaking 360-degree panoramic views stretching from the Mediterranean Sea to the Alps, creating an unparalleled backdrop for luxury living.\n\nOur Super Cannes rental portfolio features stunning contemporary villas and modern architectural masterpieces, each designed to maximize the extraordinary vistas and natural setting. Properties here combine cutting-edge design, premium amenities, and complete privacy in a forest setting that feels worlds away from the Riviera bustle, yet remains just minutes from Cannes beaches and city center.\n\nPerfect for guests seeking modern luxury, spectacular views, and absolute tranquility while maintaining easy access to Cannes' attractions, Super Cannes offers a unique French Riviera experience. Our bespoke rental service ensures every aspect of your stay reflects the neighborhood's exceptional standards.",
+    "shortDescription": "Contemporary luxury villa rentals in Super Cannes featuring 360° panoramic views, modern architecture, and ultimate hillside privacy."
+  },
+  "benefits": {
+    "heading": "The Super Cannes Rental Experience",
+    "benefitsList": [
+      {
+        "title": "Breathtaking Panoramic Views",
+        "description": "Every Super Cannes property offers spectacular 360-degree views encompassing the Mediterranean, Cannes Bay, Lérins Islands, Estérel mountains, and on clear days, the Alps. These are the Riviera's most impressive vistas.",
+        "icon": "mountain"
+      },
+      {
+        "title": "Contemporary Architecture",
+        "description": "Super Cannes features cutting-edge modern villas with floor-to-ceiling windows, infinity pools, and innovative design maximizing views and natural light. These are architectural statements combining form and function beautifully.",
+        "icon": "building"
+      },
+      {
+        "title": "Ultimate Privacy & Forest Setting",
+        "description": "Properties nestled in protected forest provide complete seclusion and tranquility. The hillside location and natural surroundings create a peaceful sanctuary while remaining close to Cannes energy.",
+        "icon": "trees"
+      },
+      {
+        "title": "Premium Modern Amenities",
+        "description": "State-of-the-art home automation, cinema rooms, spa facilities, fitness centers, infinity pools, and premium finishes throughout. Super Cannes properties showcase the finest in modern luxury living.",
+        "icon": "sparkles"
+      },
+      {
+        "title": "Exclusive Concierge Service",
+        "description": "Dedicated concierge support for all requests from property management to yacht charters, ensuring your Super Cannes experience is seamless and extraordinary.",
+        "icon": "concierge-bell"
+      }
+    ]
+  },
+  "process": {
+    "heading": "Securing Your Super Cannes Villa",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Share Your Vision",
+        "description": "Discuss your requirements for modern luxury, view preferences, and specific amenities. We'll identify Super Cannes properties perfectly matching your expectations.",
+        "icon": "chat",
+        "timeline": "Initial conversation"
+      },
+      {
+        "step": 2,
+        "title": "Curated Modern Properties",
+        "description": "Access to Super Cannes' finest contemporary villas with detailed virtual tours showcasing architecture, views, and premium amenities.",
+        "icon": "portfolio",
+        "timeline": "Within 24-48 hours"
+      },
+      {
+        "step": 3,
+        "title": "Private Viewings",
+        "description": "Experience these spectacular properties in person or through comprehensive video tours highlighting the extraordinary views and modern design.",
+        "icon": "video",
+        "timeline": "As needed"
+      },
+      {
+        "step": 4,
+        "title": "Secure Reservation",
+        "description": "Professional rental agreements with transparent pricing and secure payment processing for complete peace of mind.",
+        "icon": "document-sign",
+        "timeline": "1-3 days"
+      },
+      {
+        "step": 5,
+        "title": "Pre-Arrival Preparation",
+        "description": "Complete property preparation including technology briefing, welcome provisions, and comprehensive information ensuring you're ready to enjoy every amenity.",
+        "icon": "checklist",
+        "timeline": "Week before arrival"
+      },
+      {
+        "step": 6,
+        "title": "Technology Handover & Support",
+        "description": "Personal property introduction covering all smart home systems and modern amenities, plus 24/7 support throughout your Super Cannes stay.",
+        "icon": "key-handover",
+        "timeline": "During your stay"
+      }
+    ]
+  },
+  "expertise": {
+    "heading": "Super Cannes Specialists",
+    "qualifications": [
+      "Licensed French Real Estate Agency",
+      "Modern Luxury Property Specialists",
+      "Technology Integration Experts",
+      "24/7 Property Support Team"
+    ],
+    "yearsExperience": "12+ years managing Super Cannes luxury rentals",
+    "propertiesSold": "200+ successful Super Cannes placements",
+    "clientSatisfaction": "98% guest satisfaction rating"
+  },
+  "locationInsights": {
+    "heading": "Discover Super Cannes' Unique Appeal",
+    "description": "Super Cannes occupies the highest hillside slopes above Cannes, offering an exclusive sanctuary of modern luxury and natural beauty. The neighborhood developed more recently than La Californie, attracting those seeking contemporary architecture and the Riviera's most spectacular views rather than historic estates.\n\nProperties here are predominantly cutting-edge modern villas designed by renowned architects to maximize the extraordinary panoramic vistas. Floor-to-ceiling windows, infinity pools that appear to merge with the Mediterranean horizon, and innovative use of glass and natural materials define the Super Cannes aesthetic.\n\nThe forest setting provides natural privacy and tranquility, with properties nestled among pines and Mediterranean vegetation. Despite the peaceful hillside location, Cannes beaches, restaurants, and city center are just 10 minutes by car. Super Cannes offers the perfect balance: breathtaking views, modern luxury, complete privacy, and easy access to Riviera lifestyle.",
+    "highlights": [
+      "360-degree panoramic views - sea to Alps",
+      "Contemporary architectural masterpieces",
+      "Protected forest setting with natural privacy",
+      "10 minutes to Cannes beaches and city center",
+      "State-of-the-art modern villas and amenities",
+      "Peaceful hillside sanctuary",
+      "Spectacular sunsets over the Mediterranean",
+      "Exclusive residential community"
+    ],
+    "averagePropertyPrices": "€5,000 - €35,000 per week depending on property size and season",
+    "marketTrends": "High demand for modern properties with exceptional views. Summer and Film Festival periods book early. Growing appeal among technology executives and modern luxury enthusiasts."
+  },
+  "testimonials": [
+    {
+      "quote": "The Super Cannes villa was absolutely spectacular. The views were even more breathtaking than photos suggested, the modern design was stunning, and every amenity was perfect. We didn't want to leave!",
+      "author": "Thomas & Sophia L.",
+      "location": "Geneva, Switzerland",
+      "service": "Luxury Rentals",
+      "rating": 5
+    },
+    {
+      "quote": "As someone who appreciates contemporary architecture, the Super Cannes property Azure & Stone found was perfect. The smart home technology, infinity pool, and panoramic views created an unforgettable experience.",
+      "author": "Anonymous Client",
+      "location": "Dubai, UAE",
+      "service": "Luxury Rentals",
+      "rating": 5
+    }
+  ],
+  "faq": {
+    "heading": "Super Cannes Rental FAQs",
+    "questions": [
+      {
+        "question": "What makes Super Cannes different from other Cannes neighborhoods?",
+        "answer": "Super Cannes is characterized by contemporary architecture, the highest elevation above Cannes (thus the most spectacular 360° views), and a more modern aesthetic compared to historic La Californie. Properties here are predominantly cutting-edge villas designed to maximize panoramic vistas. The forest setting provides natural privacy and tranquility. It appeals to guests seeking modern luxury and breathtaking views rather than Belle Époque historic charm."
+      },
+      {
+        "question": "Are Super Cannes properties difficult to access?",
+        "answer": "No. While Super Cannes is on hillside slopes, roads are well-maintained and properties are easily accessible by car. The drive to/from Cannes center takes approximately 10 minutes. Most properties have ample parking and some include garages. The slightly winding roads are part of the scenic charm and views. We provide detailed access instructions and GPS coordinates for easy navigation."
+      },
+      {
+        "question": "Do all Super Cannes properties have pools?",
+        "answer": "Nearly all Super Cannes rental properties feature pools, with many having spectacular infinity pools that appear to merge with the sea views. The Mediterranean climate and hillside setting make pools essential amenities. Properties typically also include pool heating, lighting, and beautiful surrounding terraces perfect for enjoying the panoramic vistas. Pool safety features are standard for families with children."
+      },
+      {
+        "question": "What modern amenities are typical in Super Cannes villas?",
+        "answer": "Super Cannes properties typically feature smart home automation, premium sound systems, home cinemas, state-of-the-art kitchens with professional appliances, spa facilities (sauna, hammam, massage rooms), fitness centers, wine cellars, and advanced security systems. Many include electric vehicle charging stations. The focus is on cutting-edge technology and modern luxury amenities."
+      },
+      {
+        "question": "Is Super Cannes suitable for families with children?",
+        "answer": "Yes, very much so. Despite the modern luxury aesthetic, Super Cannes is family-friendly with safe, secure properties featuring pools, gardens, and ample space. The peaceful neighborhood is quiet and residential. Properties often include entertainment facilities like cinema rooms and game rooms. International schools are easily accessible, and families appreciate the combination of privacy, safety, and proximity to beaches and activities."
+      },
+      {
+        "question": "What is the best time of year for Super Cannes views?",
+        "answer": "Views are spectacular year-round, but each season offers something special. Summer provides crystal-clear Mediterranean visibility and spectacular sunsets. Autumn offers dramatic light and fewer crowds. Winter can provide the rare sight of snow-capped Alps in the distance. Spring showcases blooming Mediterranean vegetation. Clear days after rain (mistral conditions) often provide the most extraordinary visibility stretching for miles."
+      }
+    ]
+  },
+  "relatedServices": [
+    {
+      "serviceName": "Property Search & Acquisition",
+      "serviceSlug": "property-search",
+      "shortDescription": "Captivated by Super Cannes views? We can help you find your perfect modern villa to purchase"
+    },
+    {
+      "serviceName": "New Construction Consultation",
+      "serviceSlug": "new-construction",
+      "shortDescription": "Expert guidance on building your dream contemporary villa in Super Cannes with panoramic views"
+    },
+    {
+      "serviceName": "Lifestyle Concierge",
+      "serviceSlug": "lifestyle-concierge",
+      "shortDescription": "Comprehensive concierge services ensuring your Super Cannes experience exceeds expectations"
+    }
+  ],
+  "gallery": {
+    "heading": "Super Cannes Contemporary Villas",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1715191904112-4a5d9c3089fa?ixlib=rb-4.0.3&w=1920&q=80",
+        "alt": "Modern luxury villa Super Cannes panoramic views",
+        "caption": "Contemporary Super Cannes estate with 360° vistas",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1682377521524-14869f775f1c?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Super Cannes infinity pool with sea views",
+        "caption": "Infinity pool appearing to merge with Mediterranean horizon",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1758794580187-fe31bac5eaae?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Modern villa interior Super Cannes",
+        "caption": "Sleek contemporary design with floor-to-ceiling windows",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1761828122922-5a839ada5b76?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Panoramic view from Super Cannes",
+        "caption": "Breathtaking Mediterranean panorama from Super Cannes hillside",
+        "category": "location"
+      }
+    ]
+  },
+  "callToAction": {
+    "heading": "Experience Super Cannes Spectacular Views",
+    "description": "Explore our collection of contemporary luxury villas in Super Cannes. Contact our specialists to discover properties with the Riviera's most breathtaking panoramas.",
+    "ctaPrimary": "View Available Properties",
+    "ctaSecondary": "Speak with Super Cannes Specialist",
+    "contactInfo": {
+      "phone": "+33 (0)4 93 XX XX XX",
+      "email": "rentals@azureandstone.com",
+      "officeAddress": "Cannes, French Riviera",
+      "availability": "Monday - Sunday, 9:00 - 20:00 CET (24/7 emergency support during stays)"
+    }
+  },
+  "metadata": {
+    "typicalTimeline": "Bookings confirmed within 24-48 hours of agreement",
+    "pricingInfo": "Contemporary villas: €5,000-€35,000/week. Premium properties with exceptional views and amenities command higher rates.",
+    "serviceArea": "Super Cannes hillside area and select La Californie modern properties",
+    "availability": "Properties available year-round. Office hours Monday-Sunday 9:00-20:00 with 24/7 emergency support during guest stays",
+    "emergencyAvailable": true,
+    "languagesSpoken": ["English", "French", "Italian", "Russian", "German", "Spanish"],
+    "targetClient": "Modern luxury enthusiasts, architecture appreciators, guests seeking spectacular views, families, technology executives"
+  }
+}

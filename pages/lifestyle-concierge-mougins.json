@@ -1,0 +1,245 @@
+{
+  "id": "lifestyle-concierge-mougins",
+  "service": "Lifestyle Concierge",
+  "serviceSlug": "lifestyle-concierge",
+  "location": "Mougins",
+  "locationSlug": "mougins",
+  "serviceNiche": "Luxury Real Estate",
+  "businessName": "Azure & Stone",
+  "seo": {
+    "pageTitle": "Lifestyle Concierge Mougins | Gourmet & Golf Services",
+    "metaDescription": "Exclusive lifestyle concierge in Mougins. Michelin-star reservations, golf course access, art gallery tours, bespoke services in the gastronomic capital of Provence.",
+    "keywords": ["Mougins concierge", "gastronomic services", "golf concierge", "luxury lifestyle Mougins"],
+    "localKeywords": ["concierge Mougins", "Mougins restaurant reservations", "golf services Mougins", "art concierge Provence"],
+    "ogImage": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&w=1200&q=80",
+    "schema": "Service"
+  },
+  "hero": {
+    "headline": "Bespoke Lifestyle Concierge in Mougins",
+    "subheadline": "Experience the art of fine living in Provence's gastronomic and artistic capital",
+    "backgroundImage": {
+      "url": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Fine dining experience in Mougins",
+      "caption": "Mougins Michelin-starred dining excellence"
+    },
+    "ctaPrimary": "Explore Gourmet Services",
+    "ctaSecondary": "Contact Mougins Concierge"
+  },
+  "introduction": {
+    "heading": "Your Gateway to Mougins' Gastronomic & Cultural Excellence",
+    "description": "Mougins stands as the gastronomic capital of the French Riviera, home to more Michelin-starred restaurants per capita than almost anywhere in France. This hillside village, beloved by Picasso and countless artists, combines culinary excellence with world-class golf, vibrant art galleries, and quintessential Provençal charm. Navigating this sophisticated world requires insider knowledge—our lifestyle concierge provides exactly that.\n\nWhether you're a Mougins resident seeking ongoing support, a golfer wanting seamless course access, or a food enthusiast pursuing the perfect gastronomic journey, our dedicated team ensures every experience exceeds expectations. From securing coveted tables at L'Amandier and Paloma to arranging private cooking classes with renowned chefs, from coordinating tee times at Royal Mougins to organizing private art tours—we handle every detail with expertise and discretion.\n\nWith deep connections throughout Mougins' restaurant scene, golf community, and cultural institutions, we don't just book services—we curate memorable experiences that capture the essence of what makes Mougins special.",
+    "shortDescription": "Bespoke lifestyle concierge in Mougins specializing in gastronomic experiences, golf services, art tours, and seamless luxury living in Provence's cultural gem."
+  },
+  "benefits": {
+    "heading": "The Mougins Concierge Experience",
+    "benefitsList": [
+      {
+        "title": "Michelin-Star Restaurant Access",
+        "description": "Guaranteed reservations at Mougins' celebrated restaurants including L'Amandier, Paloma, Le Mas Candille, and La Place de Mougins. The finest tables in Provence's gastronomic capital, reserved exclusively for you.",
+        "icon": "restaurant"
+      },
+      {
+        "title": "Golf Course Privileges",
+        "description": "Tee time arrangements at Royal Mougins, Cannes-Mougins, and surrounding championship courses. Access member-only facilities, private lessons with pros, and tournament coordination.",
+        "icon": "golf"
+      },
+      {
+        "title": "Private Culinary Experiences",
+        "description": "Arrange private cooking classes with celebrated chefs, wine tastings with sommeliers, market tours, truffle hunting experiences, and exclusive dining events. Immerse yourself in Provençal gastronomy.",
+        "icon": "chef"
+      },
+      {
+        "title": "Art & Cultural Tours",
+        "description": "Private gallery viewings, artist studio visits, museum tours celebrating Mougins' artistic heritage from Picasso to contemporary creators. Experience the village's vibrant cultural scene as an insider.",
+        "icon": "art"
+      },
+      {
+        "title": "Household & Personal Services",
+        "description": "Connect with exceptional private chefs specializing in Provençal cuisine, housekeepers, gardeners, and property maintenance professionals. All thoroughly vetted and trusted by the Mougins community.",
+        "icon": "home"
+      },
+      {
+        "title": "Lifestyle Coordination",
+        "description": "Spa reservations, personal trainers, shopping assistance, event tickets, transportation—whatever enhances your Mougins lifestyle, we coordinate it seamlessly with discretion and efficiency.",
+        "icon": "concierge-bell"
+      }
+    ]
+  },
+  "process": {
+    "heading": "How Our Mougins Concierge Works",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Personalized Consultation",
+        "description": "We begin by understanding your lifestyle, culinary preferences, golf aspirations, and any specific needs. Whether you're a gastronomy enthusiast, avid golfer, art collector, or simply seeking seamless daily support, we create a tailored service approach.",
+        "icon": "consultation",
+        "timeline": "Initial meeting"
+      },
+      {
+        "step": 2,
+        "title": "Curated Recommendations",
+        "description": "Based on your profile, we provide insider recommendations for restaurants, cultural experiences, golf opportunities, and local services. Our suggestions come from years of Mougins expertise and established relationships.",
+        "icon": "recommendation",
+        "timeline": "Ongoing"
+      },
+      {
+        "step": 3,
+        "title": "Seamless Arrangements",
+        "description": "Simply contact us with any request. We handle all bookings, confirmations, special arrangements, and coordination. From restaurant reservations to golf tee times to household staff sourcing, every detail is managed professionally.",
+        "icon": "execution",
+        "timeline": "24-48 hour response"
+      },
+      {
+        "step": 4,
+        "title": "Ongoing Support",
+        "description": "We maintain relationships with all service providers and venues, ensuring consistent quality and privileged access. Your satisfaction drives continuous improvement in our offerings and connections.",
+        "icon": "support",
+        "timeline": "Continuous"
+      }
+    ]
+  },
+  "expertise": {
+    "heading": "Mougins Expertise & Connections",
+    "qualifications": [
+      "Established relationships with all Mougins Michelin-starred restaurants",
+      "Preferred status at Royal Mougins and area golf courses",
+      "Connections with local artists and gallery owners",
+      "Multilingual team serving international residents"
+    ],
+    "yearsExperience": "12+ years serving Mougins' discerning community",
+    "clientSatisfaction": "98% client satisfaction in gastronomic services"
+  },
+  "locationInsights": {
+    "heading": "Mougins: Where Gastronomy Meets Provençal Art",
+    "description": "Mougins occupies a special place on the French Riviera—a hilltop village where world-class gastronomy, artistic heritage, and Provençal authenticity converge. The village boasts an extraordinary concentration of Michelin-starred restaurants, earning its reputation as the gastronomic capital of the Côte d'Azur. Renowned chefs have chosen Mougins for its proximity to exceptional local produce, inspiring setting, and sophisticated clientele.\n\nPicasso lived and worked in Mougins for the final decades of his life, establishing an artistic legacy that continues today through numerous galleries and the annual Les Étoiles de Mougins photography festival. The medieval village center, with its circular layout and stone buildings, provides a charming backdrop for art exhibitions and cultural events throughout the year.\n\nGolf enthusiasts appreciate Mougins' proximity to several championship courses including Royal Mougins Golf Resort and Cannes-Mougins Golf Club. The combination of culinary excellence, cultural richness, golf amenities, and proximity to Cannes (8km) makes Mougins one of the Riviera's most sought-after addresses for discerning residents.",
+    "highlights": [
+      "5+ Michelin-starred restaurants including L'Amandier and Paloma",
+      "Picasso's final home and artistic legacy",
+      "Les Étoiles de Mougins - prestigious photography festival",
+      "Royal Mougins Golf Resort - championship course",
+      "Medieval village center with art galleries and boutiques",
+      "Weekly artisan market showcasing Provençal products",
+      "8km to Cannes, 10km to Valbonne",
+      "Outstanding local wine caves and gourmet shops"
+    ]
+  },
+  "testimonials": [
+    {
+      "quote": "The concierge secured us a table at Paloma on 48 hours notice—something we'd been told was impossible. Their restaurant connections in Mougins are exceptional. Every recommendation has been outstanding.",
+      "author": "David & Emma W.",
+      "location": "Geneva, Switzerland",
+      "service": "Lifestyle Concierge - Gastronomic",
+      "rating": 5
+    },
+    {
+      "quote": "As avid golfers who relocated to Mougins, the concierge arranged our membership at Royal Mougins and coordinates all our tee times. They've made integrating into the golf community seamless.",
+      "author": "Michael R.",
+      "location": "London, UK",
+      "service": "Golf Concierge Services",
+      "rating": 5
+    },
+    {
+      "quote": "From private cooking classes to truffle hunting to wine tastings, the culinary experiences arranged for us have been highlights of our Mougins visits. True expertise and passion for gastronomy.",
+      "author": "Anonymous Client",
+      "location": "New York, USA",
+      "service": "Culinary Experiences",
+      "rating": 5
+    }
+  ],
+  "faq": {
+    "heading": "Mougins Concierge FAQs",
+    "questions": [
+      {
+        "question": "How difficult is it to get reservations at Mougins' Michelin-starred restaurants?",
+        "answer": "Mougins' top restaurants can be extremely difficult to book, especially during high season and weekends. Our established relationships with these establishments give clients significant advantages. We typically secure reservations that would be unavailable to the public, often on short notice. The earlier you contact us, the better, but we've successfully arranged same-week bookings when tables become available."
+      },
+      {
+        "question": "Can you arrange private culinary experiences beyond restaurant reservations?",
+        "answer": "Absolutely. We organize private cooking classes with celebrated chefs, market tours with culinary experts, wine tastings at exceptional caves, truffle hunting expeditions, olive oil mill visits, cheese maker tours, and private dining experiences. Our culinary concierge services showcase the depth of Mougins' gastronomic culture."
+      },
+      {
+        "question": "Do you assist with golf course access and memberships?",
+        "answer": "Yes. We facilitate tee time bookings at Royal Mougins, Cannes-Mougins, and surrounding courses. For those seeking membership, we can provide introductions and guide you through the application process. We also arrange private lessons with club professionals and coordinate tournament participation."
+      },
+      {
+        "question": "Can you help us discover Mougins' art scene?",
+        "answer": "Definitely. We arrange private gallery tours, artist studio visits, consultations with art dealers, and access to special exhibitions and vernissages. Mougins has a vibrant contemporary art scene alongside its Picasso heritage, and we're connected throughout this community."
+      },
+      {
+        "question": "What's the pricing structure for concierge services?",
+        "answer": "We offer flexible arrangements: annual retainers for comprehensive ongoing support, seasonal packages for regular visitors, or pay-per-request for occasional needs. Pricing depends on service level and request complexity. Contact us for a personalized proposal with transparent pricing."
+      },
+      {
+        "question": "Do you serve only Mougins or the broader area?",
+        "answer": "While our expertise centers on Mougins, our services extend throughout the French Riviera. We regularly coordinate experiences in Cannes, Antibes, Valbonne, and beyond. Living in Mougins provides ideal access to the entire region, and we facilitate that exploration."
+      }
+    ]
+  },
+  "relatedServices": [
+    {
+      "serviceName": "Property Search & Acquisition",
+      "serviceSlug": "property-search",
+      "shortDescription": "Find your perfect Mougins property from golf estates to village houses"
+    },
+    {
+      "serviceName": "Relocation Services",
+      "serviceSlug": "relocation-services",
+      "shortDescription": "Comprehensive support for relocating to Mougins and the French Riviera"
+    },
+    {
+      "serviceName": "Property Management",
+      "serviceSlug": "property-management",
+      "shortDescription": "Professional estate management for Mougins properties"
+    }
+  ],
+  "gallery": {
+    "heading": "Mougins Lifestyle & Experiences",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Fine dining in Mougins",
+        "caption": "Michelin-starred gastronomic excellence",
+        "category": "lifestyle"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1559329007-40df8a9345d8?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Elegant restaurant interior",
+        "caption": "Mougins' celebrated dining establishments",
+        "category": "lifestyle"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1663530761401-15eefb544889?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Gourmet cuisine presentation",
+        "caption": "Culinary artistry in the gastronomic capital",
+        "category": "lifestyle"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1623800330578-2cd67efaec75?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Fine dining setting",
+        "caption": "Experience Mougins' world-renowned restaurants",
+        "category": "lifestyle"
+      }
+    ]
+  },
+  "callToAction": {
+    "heading": "Discover Mougins' Gastronomic Excellence",
+    "description": "Experience the finest culinary, cultural, and lifestyle offerings in Provence's most celebrated village. Contact our Mougins concierge specialists today.",
+    "ctaPrimary": "Contact Mougins Concierge",
+    "ctaSecondary": "Explore Gastronomic Services",
+    "contactInfo": {
+      "phone": "+33 (0)4 93 XX XX XX",
+      "email": "mougins@azureandstone.com",
+      "officeAddress": "Mougins Village, French Riviera",
+      "availability": "Monday - Saturday, 9:00 - 20:00 CET"
+    }
+  },
+  "metadata": {
+    "typicalTimeline": "48 hours for restaurant reservations; 1 week recommended for private experiences",
+    "pricingInfo": "Annual retainers, seasonal packages, or pay-per-request. Customized pricing available.",
+    "serviceArea": "Mougins, Valbonne, Cannes, and entire French Riviera",
+    "availability": "Monday-Saturday 9:00-20:00; extended hours for special events",
+    "emergencyAvailable": true,
+    "languagesSpoken": ["English", "French", "Italian", "German", "Russian"],
+    "targetClient": "Mougins residents, gastronomy enthusiasts, golf aficionados, art collectors, and discerning individuals seeking exceptional Provençal experiences"
+  }
+}

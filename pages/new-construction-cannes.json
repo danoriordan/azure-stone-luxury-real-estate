@@ -1,0 +1,277 @@
+{
+  "id": "new-construction-cannes",
+  "service": "New Construction Consultation",
+  "serviceSlug": "new-construction",
+  "location": "Cannes",
+  "locationSlug": "cannes",
+  "serviceNiche": "Luxury Real Estate",
+  "businessName": "Azure & Stone",
+
+  "seo": {
+    "pageTitle": "New Construction Cannes | Luxury Seafront Developments",
+    "metaDescription": "Premier new construction consultation in Cannes. Access exclusive seafront developments, modern apartments on La Croisette, and contemporary villas with sea views. Azure & Stone expertise.",
+    "keywords": ["new construction Cannes", "Croisette development", "seafront apartments", "modern villa Cannes", "luxury new build"],
+    "localKeywords": ["new build Cannes", "Cannes development", "Croisette new construction", "waterfront Cannes", "luxury apartments Cannes"],
+    "ogImage": "https://images.unsplash.com/photo-1602002418816-5c0aeef426aa",
+    "schema": "Service"
+  },
+
+  "hero": {
+    "headline": "New Construction Consultation in Cannes",
+    "subheadline": "Exclusive access to prestigious seafront developments and contemporary luxury residences",
+    "backgroundImage": {
+      "url": "https://images.unsplash.com/photo-1602002418816-5c0aeef426aa?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Luxury new construction waterfront development in Cannes",
+      "caption": "Contemporary seafront residence on the French Riviera"
+    },
+    "ctaPrimary": "Explore Cannes Developments",
+    "ctaSecondary": "Schedule Waterfront Tour"
+  },
+
+  "introduction": {
+    "heading": "Cannes: World-Class New Construction on the Mediterranean",
+    "description": "Cannes represents the epitome of French Riviera glamour—home to the legendary Film Festival, palatial hotels lining La Croisette, and some of Europe's most prestigious real estate. New construction in Cannes commands premium pricing reflecting this global reputation, offering discerning buyers the opportunity to own cutting-edge luxury residences in one of the world's most coveted locations.\n\nAzure & Stone provides exclusive access to Cannes' most exceptional new developments. From contemporary seafront apartments with direct beach access to modern villas in Californie and Super Cannes with panoramic Mediterranean views, we connect international buyers with projects that epitomize modern luxury living. Our established relationships with Cannes' leading developers ensure early notification of new projects, priority plot selection, and negotiating leverage unavailable to individual buyers.\n\nNew construction in Cannes emphasizes architectural distinction, exceptional quality specifications, and locations that capture the essence of Riviera living. Whether you're seeking a pied-à-terre for Film Festival season, a primary residence with year-round Mediterranean lifestyle, or an investment property with strong rental potential, our consultation service guides you through every complexity of the Cannes market. This is your gateway to owning a piece of one of the world's most iconic destinations.",
+    "shortDescription": "Expert consultation on luxury new construction in Cannes, specializing in seafront developments, Croisette apartments, and contemporary villas with Mediterranean views in the heart of French Riviera glamour."
+  },
+
+  "benefits": {
+    "heading": "Why Choose Azure & Stone for Cannes New Construction",
+    "benefitsList": [
+      {
+        "title": "Privileged Access to Seafront Developments",
+        "description": "Waterfront new construction in Cannes is exceptionally rare given limited available land. Our developer relationships provide early access to the few premium seafront projects—from La Croisette penthouses to Californie estates—offering priority selection before public marketing begins.",
+        "icon": "waves"
+      },
+      {
+        "title": "Film Festival Investment Expertise",
+        "description": "Cannes' annual Film Festival drives exceptional short-term rental income potential. We analyze new developments for optimal rental yields, advise on property management partnerships, and forecast revenue based on location, specifications, and market positioning—maximizing your investment return.",
+        "icon": "film"
+      },
+      {
+        "title": "Croisette & Californie Market Intelligence",
+        "description": "The Croisette and Californie represent Cannes' most prestigious addresses with distinct market dynamics. Our decades of experience analyzing sales data, pricing trends, and buyer preferences ensures you pay fair market value while understanding long-term appreciation potential for your specific development.",
+        "icon": "chart-line"
+      },
+      {
+        "title": "International Buyer Tax Optimization",
+        "description": "New construction in Cannes involves complex French tax considerations—VAT recovery options, reduced notaire fees, wealth tax implications, and residency planning. Our network of international tax advisors structures your acquisition optimally based on your citizenship, residency status, and long-term objectives.",
+        "icon": "tax"
+      },
+      {
+        "title": "Concierge & Lifestyle Integration",
+        "description": "Cannes lifestyle extends beyond property ownership—private beaches, Michelin dining, yacht clubs, and cultural events define the experience. We facilitate introductions to premium services, restaurant reservations, club memberships, and cultural access that transform your Cannes residence into a true lifestyle gateway.",
+        "icon": "concierge"
+      }
+    ]
+  },
+
+  "process": {
+    "heading": "Our Cannes New Construction Consultation Process",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Investment Objectives & Lifestyle Assessment",
+        "description": "We begin by understanding your priorities: primary residence or investment property? Film Festival attendance frequency? Beach access importance versus hillside views and privacy? Rental income objectives? Your answers shape whether we focus on Croisette apartments, Californie villas, or Super Cannes estates—each offering distinct lifestyle and investment characteristics.",
+        "icon": "target",
+        "timeline": "1-2 hours"
+      },
+      {
+        "step": 2,
+        "title": "Exclusive Development Portfolio Presentation",
+        "description": "We present curated new construction opportunities including pre-launch projects not yet marketed. Virtual or in-person tours showcase locations, architectural designs, amenities, and surrounding neighborhoods. We provide transparent assessments of pricing competitiveness, developer reputation, and realistic completion timelines based on our Cannes market expertise.",
+        "icon": "portfolio",
+        "timeline": "2-5 days"
+      },
+      {
+        "step": 3,
+        "title": "Plot/Unit Selection Strategy",
+        "description": "In seafront developments, early buyers secure units with optimal views, orientation, and floor level. We analyze available inventory for Mediterranean vistas, privacy, sun exposure, and proximity to development amenities. Strategic timing and early access provide significant competitive advantages in Cannes' competitive luxury market.",
+        "icon": "selection",
+        "timeline": "1-2 weeks"
+      },
+      {
+        "step": 4,
+        "title": "Specification & Finishes Customization",
+        "description": "Personalize your Cannes residence with premium finishes, kitchen and bathroom specifications, flooring selections, lighting design, and smart home systems. We guide you through developer upgrade packages, advise on value-adding customizations versus over-improvements, and ensure all modifications are properly contracted with transparent pricing.",
+        "icon": "customize",
+        "timeline": "3-6 weeks"
+      },
+      {
+        "step": 5,
+        "title": "Investment Analysis & Contract Negotiation",
+        "description": "For investment buyers, we provide detailed financial modeling—acquisition costs, projected rental income, operating expenses, tax implications, and appreciation forecasts. Contract negotiations address pricing, payment schedules, completion guarantees, penalty clauses, and warranty terms. Our legal partners ensure comprehensive buyer protection throughout.",
+        "icon": "negotiate",
+        "timeline": "2-4 weeks"
+      },
+      {
+        "step": 6,
+        "title": "Construction Monitoring & Rental Preparation",
+        "description": "Throughout construction, we conduct site inspections, verify quality compliance, and coordinate with developers on your behalf. As completion approaches, we facilitate property management partnerships, rental marketing strategies, and occupancy planning—ensuring your Cannes property generates optimal returns from day one.",
+        "icon": "monitoring",
+        "timeline": "18-30 months"
+      }
+    ]
+  },
+
+  "expertise": {
+    "heading": "Unparalleled Cannes New Construction Expertise",
+    "qualifications": [
+      "25+ years Cannes luxury real estate experience",
+      "Exclusive partnerships with premier Cannes developers",
+      "Deep knowledge of Croisette, Californie, and Super Cannes markets",
+      "Established network of architects, builders, and luxury contractors",
+      "Expert rental investment analysis and property management coordination"
+    ],
+    "yearsExperience": "25+ years specializing in Cannes luxury properties",
+    "propertiesSold": "90+ new construction properties delivered in Cannes",
+    "clientSatisfaction": "97% client satisfaction for new construction projects"
+  },
+
+  "locationInsights": {
+    "heading": "Cannes New Construction: Where Glamour Meets Modern Luxury",
+    "description": "Cannes occupies a unique position in global luxury real estate—a destination synonymous with cinematic glamour, Mediterranean lifestyle, and architectural prestige. New construction opportunities remain limited given scarce land availability, making quality developments exceptionally valuable. Current projects emphasize contemporary design maximizing Mediterranean light, premium specifications rivaling five-star hotels, and locations capturing Cannes' essence.\n\nLa Croisette apartments represent the pinnacle—direct beach access, proximity to designer boutiques and Michelin restaurants, and immersion in Cannes' vibrant energy. New Croisette developments command €20,000-€40,000+ per square meter, reflecting the boulevard's iconic status. Californie hillside villas offer panoramic sea views, Belle Époque neighborhood character, and privacy while remaining minutes from downtown—pricing ranges €12,000-€25,000 per square meter. Super Cannes, even higher in the hills, provides ultimate tranquility, dramatic vistas, and modern architectural freedom at €10,000-€18,000 per square meter.\n\nCannes new construction frequently incorporates resort-style amenities: concierge services, fitness centers, spas, underground parking, and private gardens or pools. Smart home technology is standard, energy efficiency meets stringent French regulations, and security systems provide peace of mind. The city's year-round appeal—mild winters, summer beach season, Film Festival, and international business events—ensures strong rental demand for well-positioned new properties. Savvy investors achieve rental yields of 3-5% while enjoying capital appreciation in one of Europe's most prestigious markets.",
+    "highlights": [
+      "Legendary La Croisette boulevard and beaches",
+      "Annual Film Festival driving global recognition",
+      "Palais des Festivals and international convention center",
+      "Michelin-starred restaurants and designer shopping",
+      "Year-round Mediterranean climate (300+ days of sunshine)",
+      "Private beaches and exclusive yacht harbor",
+      "30km to Nice Côte d'Azur Airport",
+      "Strong short-term rental market for premium properties"
+    ],
+    "averagePropertyPrices": "€3M - €25M+ for new construction, premium for Croisette location",
+    "marketTrends": "Extremely limited new supply driving premium pricing. Strong international demand from buyers seeking Film Festival access and Mediterranean lifestyle. New developments often sell 70%+ during pre-construction phase."
+  },
+
+  "testimonials": [
+    {
+      "quote": "Azure & Stone secured us a spectacular penthouse in a new Croisette development before it was publicly marketed. The investment analysis proved accurate—we achieve excellent rental income during Film Festival while enjoying our personal use the rest of the year. Perfect outcome.",
+      "author": "Robert & Cecilia T.",
+      "location": "New York, USA",
+      "service": "New Construction Consultation",
+      "rating": 5
+    },
+    {
+      "quote": "As international buyers unfamiliar with French construction contracts, Azure & Stone's expertise was essential. They negotiated favorable payment terms, monitored construction quality, and coordinated everything with our legal and tax advisors. We moved into a perfect Californie villa.",
+      "author": "Anonymous Client",
+      "location": "Dubai, UAE",
+      "service": "New Construction Consultation",
+      "rating": 5
+    },
+    {
+      "quote": "The rental investment guidance was invaluable. Azure & Stone connected us with the perfect property manager, helped price our apartment competitively, and our Cannes property now generates exceptional returns while appreciating steadily. Excellent investment advice.",
+      "author": "Henrik S.",
+      "location": "Stockholm, Sweden",
+      "service": "New Construction Consultation",
+      "rating": 5
+    }
+  ],
+
+  "faq": {
+    "heading": "Cannes New Construction: Frequently Asked Questions",
+    "questions": [
+      {
+        "question": "Why is new construction in Cannes more expensive than other French Riviera locations?",
+        "answer": "Cannes commands premium pricing reflecting multiple factors: global brand recognition from Film Festival and celebrity associations, extremely limited land availability constraining new supply, waterfront location on the Mediterranean, year-round demand from international buyers and investors, strong rental income potential from tourism and business events, and superior infrastructure including international airport proximity. Croisette properties particularly command premiums given the boulevard's iconic status—there are simply few opportunities to own new construction on one of Europe's most famous streets. While expensive, Cannes properties demonstrate consistent value appreciation and rental yields that justify the investment for buyers seeking prestige and performance."
+      },
+      {
+        "question": "How does Film Festival impact new construction investment returns in Cannes?",
+        "answer": "Film Festival (held annually in May) represents Cannes' peak rental period when luxury properties command extraordinary rates—often €10,000-€50,000+ per week depending on location, size, and specifications. Well-positioned new construction apartments can generate 15-25% of annual rental income during this single two-week period. Beyond Festival, Cannes benefits from year-round tourism, business conferences at Palais des Festivals, seasonal residents, and weekend visitors from throughout Europe. Quality new construction with modern amenities, prime locations, and professional management typically achieves 3-5% gross rental yields annually, while also appreciating in capital value. We analyze each development's rental potential and connect buyers with specialized property managers experienced in maximizing Cannes rental income."
+      },
+      {
+        "question": "What are the key differences between Croisette, Californie, and Super Cannes for new construction?",
+        "answer": "Each area offers distinct characteristics: La Croisette provides ultimate convenience—walk to beaches, restaurants, shopping, and cultural events. New apartments here emphasize contemporary luxury with hotel-style amenities. Pricing is highest (€20,000-€40,000/sqm) but rental potential is strongest. Ideal for those wanting immersion in Cannes lifestyle. Californie, the hillside neighborhood above downtown, offers Belle Époque character, panoramic sea views, villa-style properties with gardens, and residential tranquility while remaining 5-10 minutes from action. Pricing €12,000-€25,000/sqm. Appeals to families and those balancing privacy with accessibility. Super Cannes, higher still, provides maximum privacy, dramatic 180-degree views, modern architectural possibilities, and estate-sized plots. Pricing €10,000-€18,000/sqm. Suited to those prioritizing space, views, and seclusion. We guide buyers toward the optimal area based on lifestyle priorities and investment objectives."
+      },
+      {
+        "question": "What should international buyers know about purchasing new construction in Cannes?",
+        "answer": "International buyers should consider: no restrictions on foreign property ownership in France, though financing may require larger deposits for non-residents; French VEFA contracts providing staged payments and buyer protections but requiring expert review; reduced notaire fees for new construction (2-3% vs 7-8% resale) making new builds relatively more attractive; potential VAT recovery if establishing primary residence; wealth tax implications for high-value properties; French succession laws affecting estate planning; property management necessity if not residing full-time; and currency exchange exposure over 18-30 month construction period. We coordinate comprehensive international buyer support—legal advisors, tax specialists, mortgage brokers, and property managers—ensuring all considerations are addressed. Many international buyers establish French residency to optimize tax treatment, and we can advise on visa options available through significant property investment."
+      },
+      {
+        "question": "How long does the new construction process typically take in Cannes?",
+        "answer": "Timeline varies significantly by project type and scale: luxury apartment developments typically require 24-36 months from purchase to completion, custom villas on individual plots may take 30-42 months including permitting and design phases, renovations of historic buildings (common in Californie) can extend 36-48 months due to preservation requirements. Cannes' permitting process is thorough given architectural standards and coastal location considerations. French construction also faces weather delays, skilled labor availability issues, and material sourcing challenges. VEFA contracts specify completion dates with penalty clauses, but buyers should plan flexible timelines. We provide realistic expectations based on our experience with specific developers and project complexities. Our construction monitoring service keeps projects on track and addresses delays promptly."
+      },
+      {
+        "question": "Does Azure & Stone provide ongoing support after construction completion?",
+        "answer": "Absolutely. Our relationship extends well beyond purchase completion: we coordinate final inspections and snagging, facilitate handover and systems training, connect you with property management services if needed, introduce rental management specialists for investment properties, provide ongoing local support and problem resolution, assist with any warranty claims or construction defects, advise on property maintenance and upgrades, and remain your trusted Cannes real estate advisor for future transactions. Many clients return to us years later for additional purchases, renovations, or rental optimization advice. We view client relationships as long-term partnerships—your satisfaction and success define our reputation. This commitment to ongoing support distinguishes us from transactional agents and ensures you maximize enjoyment and returns from your Cannes property."
+      }
+    ]
+  },
+
+  "relatedServices": [
+    {
+      "serviceName": "Property Search & Acquisition",
+      "serviceSlug": "property-search",
+      "shortDescription": "Comprehensive property search including resale apartments and villas throughout Cannes"
+    },
+    {
+      "serviceName": "Investment Advisory",
+      "serviceSlug": "investment-advisory",
+      "shortDescription": "Detailed rental yield analysis and investment modeling for Cannes new construction"
+    },
+    {
+      "serviceName": "Property Management",
+      "serviceSlug": "property-management",
+      "shortDescription": "Professional property and rental management maximizing your Cannes investment returns"
+    }
+  ],
+
+  "gallery": {
+    "heading": "Cannes New Construction Showcase",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1602002418816-5c0aeef426aa?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Luxury waterfront development in Cannes",
+        "caption": "Contemporary seafront residence with Mediterranean views",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1628012209120-d9db7abf7eab?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Modern villa architecture Cannes",
+        "caption": "Architectural excellence in Californie neighborhood",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "La Croisette promenade Cannes",
+        "caption": "The legendary Croisette boulevard and beaches",
+        "category": "location"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1600585154526-990dced4db0d?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Villa pool and gardens Cannes",
+        "caption": "Infinity pool with panoramic Mediterranean views",
+        "category": "lifestyle"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1564078516393-cf04bd966897?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Luxury interior design",
+        "caption": "Premium interiors with sophisticated finishes",
+        "category": "property"
+      }
+    ]
+  },
+
+  "callToAction": {
+    "heading": "Discover Cannes' Finest New Construction",
+    "description": "Explore exclusive new developments on La Croisette, in Californie, and throughout Cannes. Schedule a private consultation to access pre-launch opportunities and early-bird pricing.",
+    "ctaPrimary": "Schedule Private Consultation",
+    "ctaSecondary": "Download Cannes Investment Guide",
+    "contactInfo": {
+      "phone": "+33 (0)4 93 XX XX XX",
+      "email": "cannes@azureandstone.com",
+      "officeAddress": "Cannes, French Riviera",
+      "availability": "Monday - Sunday, 9:00 - 19:00 CET"
+    }
+  },
+
+  "metadata": {
+    "typicalTimeline": "24-36 months from reservation to completion for luxury developments",
+    "pricingInfo": "Cannes new construction ranges €10,000-€40,000/sqm. Croisette premium pricing. Properties typically €3M-€25M+. Reduced notaire fees (2-3%) versus resale.",
+    "serviceArea": "Cannes, La Croisette, Californie, Super Cannes, Le Cannet",
+    "availability": "Monday - Sunday, flexible scheduling for international clients",
+    "emergencyAvailable": false,
+    "languagesSpoken": ["English", "French", "Italian", "Russian", "German", "Spanish", "Arabic"],
+    "targetClient": "International investors, Film Festival attendees, luxury lifestyle seekers, families seeking Mediterranean living, rental income investors"
+  }
+}

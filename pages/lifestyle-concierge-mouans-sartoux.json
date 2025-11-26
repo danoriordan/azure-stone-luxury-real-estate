@@ -1,0 +1,217 @@
+{
+  "id": "lifestyle-concierge-mouans-sartoux",
+  "service": "Lifestyle Concierge",
+  "serviceSlug": "lifestyle-concierge",
+  "location": "Mouans-Sartoux",
+  "locationSlug": "mouans-sartoux",
+  "serviceNiche": "Luxury Real Estate",
+  "businessName": "Azure & Stone",
+  "seo": {
+    "pageTitle": "Lifestyle Concierge Mouans-Sartoux | Bespoke Services",
+    "metaDescription": "Exclusive lifestyle concierge in Mouans-Sartoux. organic farming, family-friendly. Seamless luxury French Riviera living.",
+    "keywords": [
+      "lifestyle concierge",
+      "Mouans-Sartoux",
+      "French Riviera services"
+    ],
+    "localKeywords": [
+      "concierge Mouans-Sartoux",
+      "luxury services Mouans-Sartoux"
+    ],
+    "ogImage": "https://images.unsplash.com/photo-1562281302-809108fd533c?ixlib=rb-4.0.3&w=1200&q=80",
+    "schema": "Service"
+  },
+  "hero": {
+    "headline": "Lifestyle Concierge Services in Mouans-Sartoux",
+    "subheadline": "Discover organic farming, family-friendly with expert concierge support",
+    "backgroundImage": {
+      "url": "https://images.unsplash.com/photo-1569263979104-865ab7cd8d13?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Mouans-Sartoux luxury lifestyle",
+      "caption": "Experience Mouans-Sartoux elegantly"
+    },
+    "ctaPrimary": "Explore Services",
+    "ctaSecondary": "Contact Team"
+  },
+  "introduction": {
+    "heading": "Elevate Your Mouans-Sartoux Experience",
+    "description": "Mouans-Sartoux is distinguished by sustainable living, parks, local markets, offering a unique French Riviera lifestyle. Our concierge service provides seamless access to exceptional experiences, trusted local services, and exclusive opportunities that make living in or visiting Mouans-Sartoux truly special.\n\nWhether you need restaurant reservations, household staff, property care coordination, or bespoke experiences—our multilingual team delivers personalized service with local expertise and international standards. We handle every detail so you can focus on enjoying all that Mouans-Sartoux and the broader Riviera offer.\n\nPositioned 10km, Mouans-Sartoux provides excellent access to coastal attractions while maintaining its character defined by organic farming, family-friendly.",
+    "shortDescription": "Bespoke concierge services in Mouans-Sartoux providing exclusive lifestyle support and seamless French Riviera experiences."
+  },
+  "benefits": {
+    "heading": "Concierge Services for Mouans-Sartoux",
+    "benefitsList": [
+      {
+        "title": "Dining Reservations",
+        "description": "Secure tables at exceptional restaurants in Mouans-Sartoux and throughout the French Riviera.",
+        "icon": "restaurant"
+      },
+      {
+        "title": "Yacht & Transportation",
+        "description": "Arrange private yachts, chauffeurs, helicopter transfers, and luxury vehicles.",
+        "icon": "yacht"
+      },
+      {
+        "title": "Household Services",
+        "description": "Connect with trusted chefs, housekeepers, gardeners, and maintenance professionals.",
+        "icon": "home"
+      },
+      {
+        "title": "Events & Culture",
+        "description": "Access to regional events, private gatherings, and cultural activities.",
+        "icon": "ticket"
+      },
+      {
+        "title": "Bespoke Experiences",
+        "description": "Golf, spa, wine tours, shopping, and personalized activities arranged seamlessly.",
+        "icon": "concierge-bell"
+      }
+    ]
+  },
+  "process": {
+    "heading": "Our Service Approach",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Consultation",
+        "description": "Understand your needs and preferences.",
+        "icon": "consultation",
+        "timeline": "Initial discussion"
+      },
+      {
+        "step": 2,
+        "title": "Planning",
+        "description": "Create tailored service strategy.",
+        "icon": "planning",
+        "timeline": "Customized"
+      },
+      {
+        "step": 3,
+        "title": "Execution",
+        "description": "Handle all arrangements professionally.",
+        "icon": "execution",
+        "timeline": "24-48 hours"
+      },
+      {
+        "step": 4,
+        "title": "Support",
+        "description": "Maintain ongoing service excellence.",
+        "icon": "support",
+        "timeline": "Continuous"
+      }
+    ]
+  },
+  "expertise": {
+    "heading": "Local Knowledge & Experience",
+    "qualifications": [
+      "French Riviera expertise",
+      "Multilingual team",
+      "Established network",
+      "Client-focused service"
+    ],
+    "yearsExperience": "10+ years serving discerning clients",
+    "clientSatisfaction": "98% satisfaction"
+  },
+  "locationInsights": {
+    "heading": "Mouans-Sartoux's Unique Appeal",
+    "description": "Mouans-Sartoux offers a distinctive lifestyle characterized by sustainable living, parks, local markets. The area combines organic farming, family-friendly, creating an authentic French Riviera experience. Located 10km, residents enjoy excellent regional access while appreciating local character.",
+    "highlights": [
+      "sustainable living, parks, local markets",
+      "organic farming, family-friendly",
+      "Riviera accessibility",
+      "Mediterranean lifestyle",
+      "Cultural richness"
+    ]
+  },
+  "testimonials": [
+    {
+      "quote": "Exceptional service in Mouans-Sartoux. The team handles every request with professionalism and local expertise. Highly recommended.",
+      "author": "Client",
+      "location": "International",
+      "service": "Lifestyle Concierge",
+      "rating": 5
+    }
+  ],
+  "faq": {
+    "heading": "Service FAQs",
+    "questions": [
+      {
+        "question": "What can you arrange?",
+        "answer": "Restaurants, yachts, staff, events, transportation, golf, spa, tours, shopping—any service enhancing your Mouans-Sartoux lifestyle."
+      },
+      {
+        "question": "Pricing structure?",
+        "answer": "Flexible: annual retainers, monthly packages, or per-request. Contact for personalized proposal."
+      },
+      {
+        "question": "Response time?",
+        "answer": "Simple requests: hours. Complex: 24-48 hours. Urgent needs prioritized."
+      },
+      {
+        "question": "Coverage area?",
+        "answer": "Mouans-Sartoux and entire French Riviera including Cannes, Monaco, Nice, Antibes."
+      }
+    ]
+  },
+  "relatedServices": [
+    {
+      "serviceName": "Property Search",
+      "serviceSlug": "property-search",
+      "shortDescription": "Mouans-Sartoux property search"
+    },
+    {
+      "serviceName": "Property Management",
+      "serviceSlug": "property-management",
+      "shortDescription": "Mouans-Sartoux estate care"
+    }
+  ],
+  "gallery": {
+    "heading": "Lifestyle Services",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1569263979104-865ab7cd8d13?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Yacht",
+        "caption": "Maritime experiences",
+        "category": "lifestyle"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Dining",
+        "caption": "Fine dining access",
+        "category": "lifestyle"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1559329007-40df8a9345d8?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Restaurant",
+        "caption": "Culinary excellence",
+        "category": "lifestyle"
+      }
+    ]
+  },
+  "callToAction": {
+    "heading": "Experience Mouans-Sartoux with Expert Support",
+    "description": "Contact our concierge team for seamless luxury living.",
+    "ctaPrimary": "Contact Concierge",
+    "ctaSecondary": "Learn More",
+    "contactInfo": {
+      "phone": "+33 (0)4 93 XX XX XX",
+      "email": "concierge@azureandstone.com",
+      "officeAddress": "Mouans-Sartoux, French Riviera",
+      "availability": "Monday - Saturday, 9:00 - 20:00"
+    }
+  },
+  "metadata": {
+    "typicalTimeline": "24-48 hours",
+    "pricingInfo": "Flexible packages",
+    "serviceArea": "Mouans-Sartoux and French Riviera",
+    "availability": "Monday-Saturday 9:00-20:00",
+    "emergencyAvailable": true,
+    "languagesSpoken": [
+      "English",
+      "French",
+      "Italian",
+      "German",
+      "Russian"
+    ],
+    "targetClient": "Mouans-Sartoux residents and visitors"
+  }
+}

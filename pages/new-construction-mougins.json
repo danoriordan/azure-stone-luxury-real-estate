@@ -1,0 +1,277 @@
+{
+  "id": "new-construction-mougins",
+  "service": "New Construction Consultation",
+  "serviceSlug": "new-construction",
+  "location": "Mougins",
+  "locationSlug": "mougins",
+  "serviceNiche": "Luxury Real Estate",
+  "businessName": "Azure & Stone",
+
+  "seo": {
+    "pageTitle": "New Construction Mougins | Luxury Golf Estate Developments",
+    "metaDescription": "Premier new construction consultation in Mougins. Access exclusive golf estate developments, contemporary architecture, and custom luxury villas. Expert guidance from Azure & Stone.",
+    "keywords": ["new construction Mougins", "luxury development", "golf villas", "modern homes Mougins", "custom construction"],
+    "localKeywords": ["new build Mougins", "Mougins development", "golf estate construction", "luxury villa Mougins", "new homes Royal Mougins"],
+    "ogImage": "https://images.unsplash.com/photo-1680874261352-ed1ee3d1cf01",
+    "schema": "Service"
+  },
+
+  "hero": {
+    "headline": "New Construction Consultation in Mougins",
+    "subheadline": "Exclusive access to prestigious golf estate developments and contemporary luxury villas",
+    "backgroundImage": {
+      "url": "https://images.unsplash.com/photo-1680874261352-ed1ee3d1cf01?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Luxury new construction villa in Mougins golf estate",
+      "caption": "Contemporary villa in prestigious Mougins golf community"
+    },
+    "ctaPrimary": "Explore New Developments",
+    "ctaSecondary": "Schedule Private Tour"
+  },
+
+  "introduction": {
+    "heading": "Mougins: Where Gastronomic Excellence Meets Modern Luxury Living",
+    "description": "Mougins stands among the French Riviera's most prestigious addresses, renowned for Michelin-starred dining, world-class golf courses, and the artistic legacy of Picasso. This hilltop village has become a magnet for luxury new construction, with developers creating exceptional contemporary estates that complement the area's refined character.\n\nAzure & Stone specializes in connecting discerning buyers with Mougins' finest new construction opportunities. Our established relationships with premium developers provide early access to exclusive projects in sought-after locations like Royal Mougins Golf Resort, Castellaras Golf, and Terre Blanche. Whether you seek a modern villa with panoramic sea views or a sophisticated residence within a gated golf community, we guide you through every aspect of the new construction journey.\n\nNew developments in Mougins set the standard for French Riviera luxury living: state-of-the-art home automation, eco-responsible construction, resort-style amenities, and architectural excellence. Our consultation service ensures you secure the optimal plot, customize your villa to perfection, and navigate French construction contracts with complete confidence. Mougins new construction represents not just a home purchase, but an investment in a lifestyle of exceptional quality.",
+    "shortDescription": "Expert consultation on luxury new construction in Mougins, specializing in golf estate developments, contemporary architecture, and fully customized villas in the French Riviera's most gastronomic village."
+  },
+
+  "benefits": {
+    "heading": "The Azure & Stone Advantage for Mougins New Construction",
+    "benefitsList": [
+      {
+        "title": "Exclusive Golf Estate Development Access",
+        "description": "Mougins is home to the French Riviera's finest golf communities. Our relationships with developers at Royal Mougins, Castellaras, and Terre Blanche provide clients with privileged access to luxury plots and pre-launch villa opportunities that never reach the public market.",
+        "icon": "golf"
+      },
+      {
+        "title": "Architectural Excellence & Customization",
+        "description": "Mougins attracts the Riviera's leading architects specializing in contemporary Mediterranean design. We connect you with award-winning professionals who can create bespoke homes, or work with developer architects to customize standard plans to your exact specifications and lifestyle requirements.",
+        "icon": "architecture"
+      },
+      {
+        "title": "Smart Home Integration Expertise",
+        "description": "Modern Mougins villas feature sophisticated automation systems controlling lighting, climate, security, entertainment, and energy management. We guide you through smart home technology selection, ensuring seamless integration of systems from leading brands like Control4, Lutron, and Sonos.",
+        "icon": "smart-home"
+      },
+      {
+        "title": "Mougins Architectural Guidelines Navigation",
+        "description": "Mougins enforces strict architectural standards to maintain the area's aesthetic integrity. Our expertise ensures your development complies with local regulations while achieving your design vision—navigating height restrictions, material requirements, and approval processes efficiently.",
+        "icon": "document-approval"
+      },
+      {
+        "title": "Golf Membership & Lifestyle Coordination",
+        "description": "Many Mougins developments include or require golf club memberships. We facilitate introductions to club management, advise on membership terms, and connect you to the broader Mougins lifestyle including the gastronomic scene, art galleries, and social opportunities.",
+        "icon": "concierge"
+      }
+    ]
+  },
+
+  "process": {
+    "heading": "Our Mougins New Construction Consultation Process",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Lifestyle & Location Assessment",
+        "description": "We explore your priorities: golf-centered living at Royal Mougins or Castellaras? Village proximity for the gastronomic scene? Sea views or forest privacy? Understanding whether you're seeking a primary residence, vacation retreat, or rental investment shapes our development recommendations and ensures perfect alignment with Mougins' diverse offerings.",
+        "icon": "consultation",
+        "timeline": "1-2 hours"
+      },
+      {
+        "step": 2,
+        "title": "Curated Development Presentations",
+        "description": "We present exclusive new construction opportunities in Mougins, including pre-launch projects not yet marketed publicly. Site tours showcase locations, architectural styles, amenities, and surrounding neighborhoods. We provide candid assessments of each development's quality, developer track record, and realistic completion timelines based on our local experience.",
+        "icon": "presentation",
+        "timeline": "2-4 days"
+      },
+      {
+        "step": 3,
+        "title": "Plot Selection & Orientation Strategy",
+        "description": "In Mougins' hillside topography, plot selection critically impacts views, sun exposure, and privacy. We analyze available parcels for optimal orientation, panoramic vistas (sea, mountains, or golf course), privacy from neighbors, and accessibility. Early buyers secure the prime plots—our timing advantage matters significantly.",
+        "icon": "location-search",
+        "timeline": "1-2 weeks"
+      },
+      {
+        "step": 4,
+        "title": "Design Customization & Specification",
+        "description": "Work with architects and developers to refine your villa design. Modify floor plans for your family's needs, select premium finishes and materials, specify kitchen and spa-bathroom details, plan outdoor entertaining spaces, and integrate smart home systems. We ensure customizations are properly documented in contracts with fixed pricing.",
+        "icon": "design",
+        "timeline": "3-6 weeks"
+      },
+      {
+        "step": 5,
+        "title": "Contract Negotiation & Legal Protection",
+        "description": "French VEFA contracts require expert review. We negotiate favorable terms including pricing, staged payment schedules aligned with construction milestones, realistic completion dates with penalty clauses, and comprehensive guarantees. Our legal network ensures all buyer protections—deposit insurance, completion guarantees, and warranty terms—are enforced.",
+        "icon": "legal",
+        "timeline": "2-3 weeks"
+      },
+      {
+        "step": 6,
+        "title": "Construction Oversight & Quality Control",
+        "description": "Throughout the 18-24 month construction period, we conduct regular site inspections, verify work quality against specifications, confirm milestone completion before authorizing payments, and address any concerns with developers promptly. This oversight protects your investment and ensures the finished villa matches contracted specifications exactly.",
+        "icon": "inspection",
+        "timeline": "18-24 months"
+      }
+    ]
+  },
+
+  "expertise": {
+    "heading": "Unmatched Mougins New Construction Expertise",
+    "qualifications": [
+      "20+ years experience in Mougins luxury real estate",
+      "Exclusive partnerships with Royal Mougins, Castellaras, and Terre Blanche developers",
+      "Network of award-winning architects specializing in contemporary Mediterranean design",
+      "Expert knowledge of Mougins architectural guidelines and approval processes",
+      "Established relationships with premium contractors and artisans"
+    ],
+    "yearsExperience": "20+ years specializing in Mougins luxury properties",
+    "propertiesSold": "60+ new construction villas delivered in Mougins",
+    "clientSatisfaction": "99% client satisfaction for new construction projects"
+  },
+
+  "locationInsights": {
+    "heading": "Mougins: The Pinnacle of Riviera New Construction",
+    "description": "Mougins has evolved into the French Riviera's premier destination for luxury new construction, attracting international buyers seeking the perfect blend of Provençal charm, modern sophistication, and world-class amenities. The village's elevation provides spectacular panoramic views while its position just 8km from Cannes and 25km from Nice Airport offers ideal connectivity.\n\nCurrent new construction in Mougins emphasizes architectural distinction—contemporary villas with clean lines and expansive glass facades that maximize Mediterranean light and showcase views. Premium developments feature resort-style amenities: infinity pools with automated covers, outdoor kitchens with professional appliances, home cinemas, wine cellars, fitness rooms, and spa facilities. Smart home technology is standard, controlling everything from security and climate to lighting scenes and entertainment systems.\n\nThe golf estate communities of Royal Mougins, Castellaras, and nearby Terre Blanche dominate the luxury new construction market, offering gated security, club facilities, and championship golf on your doorstep. These developments attract successful entrepreneurs, business executives, and golf enthusiasts from across Europe and beyond. Average new construction pricing ranges from €8,000-€15,000 per square meter, reflecting Mougins' prestige and the quality of modern developments. Properties typically range from €3M-€12M+ depending on size, location, and specification level.",
+    "highlights": [
+      "Three championship golf courses within Mougins commune",
+      "Home to 50+ gourmet restaurants including Michelin-starred establishments",
+      "Picasso Museum and thriving art gallery scene",
+      "8km to Cannes beaches and La Croisette",
+      "International schools nearby (Mougins School, CIV)",
+      "Sophisticated international community",
+      "Strict architectural standards ensuring development quality",
+      "Excellent rental investment potential for luxury properties"
+    ],
+    "averagePropertyPrices": "€3M - €12M+ for new construction villas, premium for golf estates",
+    "marketTrends": "Exceptionally strong demand from international buyers for golf estate villas. New developments often sell out during pre-construction phase. Limited land availability driving premium pricing."
+  },
+
+  "testimonials": [
+    {
+      "quote": "Azure & Stone's knowledge of the Royal Mougins development was extraordinary. They helped us secure a prime plot with perfect orientation for afternoon golf course views, then guided us through extensive customization. The finished villa exceeded our every expectation.",
+      "author": "David & Emma W.",
+      "location": "Manchester, UK",
+      "service": "New Construction Consultation",
+      "rating": 5
+    },
+    {
+      "quote": "We wanted a modern villa near Mougins village to enjoy the gastronomic scene. Azure & Stone found us a perfect new development, negotiated excellent early-bird pricing, and managed the entire construction process. We're now living our dream French Riviera lifestyle.",
+      "author": "Anonymous Client",
+      "location": "Brussels, Belgium",
+      "service": "New Construction Consultation",
+      "rating": 5
+    },
+    {
+      "quote": "The smart home integration expertise was invaluable. Azure & Stone connected us with specialists who designed a sophisticated automation system perfectly suited to our villa. Every light, blind, and security feature is controlled from our phones—it's incredible.",
+      "author": "Thomas H.",
+      "location": "Zurich, Switzerland",
+      "service": "New Construction Consultation",
+      "rating": 5
+    }
+  ],
+
+  "faq": {
+    "heading": "New Construction in Mougins: Your Questions Answered",
+    "questions": [
+      {
+        "question": "What makes Mougins particularly attractive for new construction buyers?",
+        "answer": "Mougins combines multiple advantages: prestigious reputation as Picasso's final home and the Riviera's gastronomic capital, world-class golf courses with villa developments integrated into championship layouts, spectacular panoramic views from hillside locations, proximity to Cannes (8km) and Nice Airport (25km) for international connectivity, strict architectural controls ensuring high-quality developments, excellent international schools, and a sophisticated expat community. The area attracts successful professionals and entrepreneurs seeking lifestyle quality alongside property investment. New construction in Mougins offers modern amenities resale properties cannot match, particularly smart home technology and energy efficiency."
+      },
+      {
+        "question": "How do golf estate developments in Mougins work?",
+        "answer": "Mougins' premier golf estates—Royal Mougins, Castellaras, and Terre Blanche—offer villa plots within or adjacent to championship courses. Most require golf club membership (either mandatory or strongly encouraged), providing access to course, clubhouse, restaurants, and social events. Developments feature gated security, landscaped common areas, and often additional amenities like fitness centers or spas. Architectural guidelines ensure aesthetic consistency while allowing customization. Membership terms, annual fees, and resale restrictions vary by club—we guide you through all aspects. These estates attract international residents creating dynamic multilingual communities centered around golf and leisure."
+      },
+      {
+        "question": "What level of customization is possible with new construction in Mougins?",
+        "answer": "Customization potential depends on construction stage and developer flexibility. Typical options include: significant floor plan modifications if purchasing pre-construction, choice of premium finish packages (flooring, tiles, sanitaryware, kitchen appliances), custom kitchen design and cabinetry, bathroom specifications including spa features, smart home system selection and programming, outdoor design including pool specifications and landscaping, garage configurations and storage solutions, renewable energy additions like solar panels. Some developments offer 'design and build' on raw land with complete architectural freedom. Earlier you purchase, more flexibility available. We negotiate customization terms and ensure all modifications are properly contracted with fixed pricing."
+      },
+      {
+        "question": "What are typical timelines for new construction projects in Mougins?",
+        "answer": "Timeline varies by project stage and complexity: purchasing off-plan before construction begins typically means 24-30 months to completion, projects with foundations underway may complete in 18-24 months, villas in finishing stages could be ready in 12-15 months. Mougins' architectural approval process can add 3-6 months before construction commences. Luxury custom builds with extensive specifications may require 30-36 months total. French construction frequently experiences delays due to weather, skilled labor availability, or material delivery issues. VEFA contracts specify completion dates with penalty clauses for significant delays. We recommend flexible timelines and plan accordingly. Our construction monitoring ensures developers maintain progress."
+      },
+      {
+        "question": "Are there special considerations for international buyers of new construction in Mougins?",
+        "answer": "International buyers should consider: currency exchange risk over 18-30 month construction period (we can advise on hedging strategies), French mortgage arrangements with staged fund releases matching construction milestones, potential residence visa opportunities through significant property investment, French tax implications including VAT recovery options for primary residences, estate planning given French succession laws, and ongoing property management if not residing full-time. Many Mougins new construction buyers establish French residency to enjoy tax advantages. We coordinate with specialized international tax advisors, notaires experienced in cross-border transactions, and banks offering foreign national mortgages to address all considerations comprehensively."
+      },
+      {
+        "question": "How does Azure & Stone add value throughout the new construction process?",
+        "answer": "Our value extends far beyond property identification: pre-market access to exclusive developments through developer relationships, expert plot selection strategy maximizing views and orientation, negotiation of favorable pricing and contract terms, guidance on optimal customization choices balancing cost and value, coordination with architects, builders, and specialists, regular construction monitoring and quality inspections, verification of milestone completion before payment releases, problem resolution with developers when issues arise, pre-delivery thorough snagging inspection, handover coordination and post-completion support. Clients report our involvement saves significant money through better negotiation, prevents costly mistakes, and provides peace of mind throughout the complex new construction journey. We're invested in your long-term satisfaction, not just the initial transaction."
+      }
+    ]
+  },
+
+  "relatedServices": [
+    {
+      "serviceName": "Property Search & Acquisition",
+      "serviceSlug": "property-search",
+      "shortDescription": "Comprehensive property search including resale villas in Mougins golf estates"
+    },
+    {
+      "serviceName": "Investment Advisory",
+      "serviceSlug": "investment-advisory",
+      "shortDescription": "Investment analysis for Mougins new construction including rental yield projections"
+    },
+    {
+      "serviceName": "Lifestyle Concierge",
+      "serviceSlug": "lifestyle-concierge",
+      "shortDescription": "Golf club introductions, restaurant recommendations, and lifestyle integration services"
+    }
+  ],
+
+  "gallery": {
+    "heading": "Mougins New Construction Portfolio",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1680874261352-ed1ee3d1cf01?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Modern luxury villa in Mougins",
+        "caption": "Contemporary architecture in prestigious Mougins golf estate",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1628012209120-d9db7abf7eab?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "White modern villa with clean architectural lines",
+        "caption": "Architectural excellence characteristic of Mougins new developments",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1670589953903-b4e2f17a70a9?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Villa with infinity pool overlooking golf course",
+        "caption": "Infinity pools and golf course views in Royal Mougins",
+        "category": "lifestyle"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Golf course in Mougins",
+        "caption": "Championship golf living at its finest",
+        "category": "location"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1599696848652-f0ff23bc911f?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Luxury modern interior",
+        "caption": "Premium interiors with smart home technology integration",
+        "category": "property"
+      }
+    ]
+  },
+
+  "callToAction": {
+    "heading": "Begin Your Mougins New Construction Journey",
+    "description": "Discover exclusive new villa developments in Mougins' prestigious golf estates. Schedule a private consultation to explore current projects and upcoming opportunities with early-access pricing.",
+    "ctaPrimary": "Schedule Private Consultation",
+    "ctaSecondary": "Download Mougins Development Guide",
+    "contactInfo": {
+      "phone": "+33 (0)4 93 XX XX XX",
+      "email": "mougins@azureandstone.com",
+      "officeAddress": "Mougins, French Riviera",
+      "availability": "Monday - Saturday, 9:00 - 18:00 CET"
+    }
+  },
+
+  "metadata": {
+    "typicalTimeline": "24-30 months from reservation to completion for high-specification golf estate villas",
+    "pricingInfo": "New construction in Mougins ranges from €8,000-€15,000 per square meter. Golf estate villas typically €3M-€12M+. Reduced notaire fees (2-3%) versus resale properties.",
+    "serviceArea": "Mougins, Royal Mougins Golf Resort, Castellaras Golf, nearby Terre Blanche",
+    "availability": "Monday - Saturday, development site tours by appointment",
+    "emergencyAvailable": false,
+    "languagesSpoken": ["English", "French", "Italian", "German", "Russian", "Spanish"],
+    "targetClient": "Golf enthusiasts, successful entrepreneurs, international families seeking prestigious French Riviera lifestyle with modern amenities and resort-style living"
+  }
+}

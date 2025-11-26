@@ -1,0 +1,212 @@
+{
+  "id": "off-market-properties-monaco",
+  "service": "Off-Market Properties",
+  "serviceSlug": "off-market-properties",
+  "location": "Monaco",
+  "locationSlug": "monaco",
+  "serviceNiche": "Luxury Real Estate",
+  "businessName": "Azure & Stone",
+  "seo": {
+    "pageTitle": "Off-Market Properties in Monaco | Exclusive Access | Azure & Stone",
+    "metaDescription": "Exclusive access to unlisted luxury properties in Monaco. Prestige and tax advantages. Ultra-discreet private sales.",
+    "keywords": [
+      "off-market Monaco",
+      "exclusive Monaco properties",
+      "private luxury estates"
+    ],
+    "localKeywords": [
+      "off-market Monaco",
+      "exclusive properties Monaco"
+    ],
+    "ogImage": "https://images.unsplash.com/photo-1651376589881-0e5a7eb15ae4",
+    "schema": "Service"
+  },
+  "hero": {
+    "headline": "Exclusive Off-Market Properties in Monaco",
+    "subheadline": "Access Monaco's most prestigious unlisted properties",
+    "backgroundImage": {
+      "url": "https://images.unsplash.com/photo-1651376589881-0e5a7eb15ae4",
+      "alt": "Luxury estate in Monaco",
+      "caption": "Exclusive off-market property in Monaco"
+    },
+    "ctaPrimary": "Request Private Access",
+    "ctaSecondary": "Schedule Consultation"
+  },
+  "introduction": {
+    "heading": "Access Monaco's Most Sought-After Unlisted Properties",
+    "description": "Monaco is a independent principality with Monte-Carlo casino, Grand Prix, and tax haven status. The finest properties here rarely reach the public market, changing hands through discreet private channels.\n\nAzure & Stone's relationships within Monaco's luxury market provide qualified buyers with exclusive access to extraordinary unlisted opportunities. Through decades of connections with property owners and estate managers, we unlock properties available only through private networks.\n\nOur off-market service in Monaco connects buyers with rare opportunities: Luxury apartments, penthouse suites. These transactions occur in absolute confidentiality, protecting privacy while providing access to Monaco's most exceptional properties.",
+    "shortDescription": "Exclusive access to unlisted luxury properties in Monaco. Luxury apartments, penthouse suites available only through private channels."
+  },
+  "benefits": {
+    "heading": "The Advantage of Off-Market Access in Monaco",
+    "benefitsList": [
+      {
+        "title": "First Access",
+        "description": "See Monaco's finest properties before they reach public market.",
+        "icon": "key"
+      },
+      {
+        "title": "Absolute Privacy",
+        "description": "Complete confidentiality protects your identity and financial details.",
+        "icon": "shield-check"
+      },
+      {
+        "title": "Reduced Competition",
+        "description": "Minimal competition results in favorable negotiating positions.",
+        "icon": "users-minus"
+      },
+      {
+        "title": "Reluctant Sellers",
+        "description": "Access Monaco properties owners prefer not to list publicly.",
+        "icon": "handshake"
+      },
+      {
+        "title": "Exceptional Properties",
+        "description": "Off-market opportunities represent Monaco's finest addresses.",
+        "icon": "star"
+      }
+    ]
+  },
+  "process": {
+    "heading": "Our Process for Monaco",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Confidential Profile",
+        "description": "Private consultation to understand your requirements.",
+        "icon": "user-shield",
+        "timeline": "1 hour"
+      },
+      {
+        "step": 2,
+        "title": "Network Activation",
+        "description": "We discreetly inquire about unlisted properties.",
+        "icon": "network",
+        "timeline": "Ongoing"
+      },
+      {
+        "step": 3,
+        "title": "Property Presentation",
+        "description": "You receive detailed information under confidentiality.",
+        "icon": "presentation",
+        "timeline": "As opportunities arise"
+      },
+      {
+        "step": 4,
+        "title": "Private Viewings",
+        "description": "Discreet viewings without competing buyers.",
+        "icon": "eye",
+        "timeline": "Flexible"
+      },
+      {
+        "step": 5,
+        "title": "Negotiation",
+        "description": "We manage negotiations with market expertise.",
+        "icon": "balance-scale",
+        "timeline": "1-4 weeks"
+      },
+      {
+        "step": 6,
+        "title": "Transaction",
+        "description": "Coordinate completion maintaining confidentiality.",
+        "icon": "lock",
+        "timeline": "2-3 months"
+      }
+    ]
+  },
+  "expertise": {
+    "heading": "Why Azure & Stone for Monaco",
+    "qualifications": [
+      "15+ years with Monaco property owners",
+      "Trusted by international clients",
+      "Member of luxury property networks"
+    ],
+    "yearsExperience": "15+ years facilitating confidential transactions",
+    "propertiesSold": "200+ off-market properties transacted",
+    "clientSatisfaction": "100% discretion maintained"
+  },
+  "locationInsights": {
+    "heading": "Monaco's Exclusive Property Landscape",
+    "description": "Monaco is independent principality with Monte-Carlo casino, Grand Prix, and tax haven status. Off-market opportunities include Luxury apartments, penthouse suites. These represent Monaco's most exceptional properties.",
+    "highlights": [
+      "Casino de Monte-Carlo",
+      "Grand Prix",
+      "Tax haven"
+    ],
+    "averagePropertyPrices": "€5M - €50M+ for premium Monaco properties",
+    "marketTrends": "Strong demand from international buyers."
+  },
+  "testimonials": [
+    {
+      "quote": "Azure & Stone delivered perfectly for our Monaco search. Absolute discretion.",
+      "author": "Anonymous Client",
+      "location": "Switzerland",
+      "service": "Off-Market Properties",
+      "rating": 5
+    }
+  ],
+  "faq": {
+    "heading": "Monaco Off-Market Questions",
+    "questions": [
+      {
+        "question": "Why sell off-market in Monaco?",
+        "answer": "Privacy, security, and discretion. Off-market sales protect seller identity."
+      },
+      {
+        "question": "How is confidentiality maintained?",
+        "answer": "Confidentiality agreements, private viewings, secure communications."
+      }
+    ]
+  },
+  "relatedServices": [
+    {
+      "serviceName": "Property Search & Acquisition",
+      "serviceSlug": "property-search",
+      "shortDescription": "Comprehensive search in Monaco"
+    }
+  ],
+  "gallery": {
+    "heading": "Exclusive Monaco Properties",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1651376589881-0e5a7eb15ae4",
+        "alt": "Villa in Monaco",
+        "caption": "Estate in Monaco",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1680012590952-df33ea34a855",
+        "alt": "Hillside property",
+        "caption": "Private villa",
+        "category": "property"
+      }
+    ]
+  },
+  "callToAction": {
+    "heading": "Access Monaco's Hidden Market",
+    "description": "Discover off-market properties in Monaco. Schedule a confidential consultation.",
+    "ctaPrimary": "Request Consultation",
+    "ctaSecondary": "Register for Alerts",
+    "contactInfo": {
+      "phone": "+33 (0)4 93 XX XX XX",
+      "email": "confidential@azureandstone.com",
+      "officeAddress": "Monaco, French Riviera",
+      "availability": "By appointment"
+    }
+  },
+  "metadata": {
+    "typicalTimeline": "Ongoing search",
+    "pricingInfo": "Commission discussed during consultation",
+    "serviceArea": "Monaco and surrounding areas",
+    "availability": "For qualified buyers",
+    "emergencyAvailable": false,
+    "languagesSpoken": [
+      "English",
+      "French",
+      "Italian",
+      "German",
+      "Russian"
+    ],
+    "targetClient": "High-net-worth individuals seeking privacy in Monaco"
+  }
+}

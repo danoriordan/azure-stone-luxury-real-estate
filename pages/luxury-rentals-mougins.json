@@ -1,0 +1,270 @@
+{
+  "id": "luxury-rentals-mougins",
+  "service": "Luxury Rentals",
+  "serviceSlug": "luxury-rentals",
+  "location": "Mougins",
+  "locationSlug": "mougins",
+  "serviceNiche": "Luxury Real Estate",
+  "businessName": "Azure & Stone",
+
+  "seo": {
+    "pageTitle": "Luxury Villa Rentals in Mougins | Azure & Stone",
+    "metaDescription": "Exceptional luxury villa and estate rentals in Mougins. Seasonal properties in golf domains and village center. Michelin-star dining and art gallery access.",
+    "keywords": ["luxury rentals Mougins", "Mougins villa rental", "golf estate rental Mougins", "Mougins seasonal rental", "luxury accommodation Mougins"],
+    "localKeywords": ["Mougins village rental", "Royal Mougins rental", "Mougins golf property", "Mougins art village rental"],
+    "ogImage": "https://images.unsplash.com/photo-1682377521524-14869f775f1c?ixlib=rb-4.0.3&w=1920&q=80",
+    "schema": "Service"
+  },
+
+  "hero": {
+    "headline": "Exceptional Luxury Rentals in Mougins",
+    "subheadline": "Prestigious villas in France's gastronomic and artistic capital",
+    "backgroundImage": {
+      "url": "https://images.unsplash.com/photo-1682377521524-14869f775f1c?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Luxury estate rental in Mougins with panoramic views",
+      "caption": "Exclusive Mougins estate with Mediterranean vistas"
+    },
+    "ctaPrimary": "View Available Rentals",
+    "ctaSecondary": "Request Property Recommendations"
+  },
+
+  "introduction": {
+    "heading": "Experience Mougins' Legendary Art de Vivre",
+    "description": "Immerse yourself in the legendary lifestyle of Mougins through our exceptional rental portfolio. This hilltop village, beloved by Picasso and renowned for Michelin-starred dining, offers an unparalleled combination of artistic heritage, gastronomic excellence, and luxury living.\n\nOur carefully curated Mougins rentals include magnificent golf estate properties, contemporary hillside villas with panoramic views, and charming village residences near art galleries and gourmet restaurants. Each property embodies the sophisticated elegance that has made Mougins one of the French Riviera's most prestigious addresses.\n\nWhether seeking a seasonal escape to enjoy world-class golf, a culinary journey through Michelin-starred restaurants, or an extended stay to experience Mougins' artistic community, our bespoke rental service ensures your time here is extraordinary with comprehensive concierge support.",
+    "shortDescription": "Curated luxury villa and estate rentals in Mougins' finest locations with access to golf, gastronomy, and art gallery lifestyle."
+  },
+
+  "benefits": {
+    "heading": "The Azure & Stone Mougins Rental Experience",
+    "benefitsList": [
+      {
+        "title": "Exceptional Mougins Properties",
+        "description": "Every property personally vetted for quality and location. From golf estate villas to village residences near Michelin-starred restaurants, we only represent properties meeting our exacting luxury standards.",
+        "icon": "diamond"
+      },
+      {
+        "title": "Prime Mougins Locations",
+        "description": "Properties in prestigious golf domains (Royal Mougins, Terre Blanche vicinity), hilltop positions with panoramic views, and the charming village center near galleries and restaurants.",
+        "icon": "location"
+      },
+      {
+        "title": "Golf & Lifestyle Access",
+        "description": "Many properties include or provide access to world-class golf courses, private clubs, and Mougins' legendary restaurant scene. Perfect for golf enthusiasts and gastronomy lovers.",
+        "icon": "golf"
+      },
+      {
+        "title": "Art & Culture Connection",
+        "description": "Experience Mougins' artistic heritage with proximity to galleries, museums, and cultural events. Many properties feature art collections and designer interiors reflecting Mougins' creative spirit.",
+        "icon": "palette"
+      },
+      {
+        "title": "Concierge Excellence",
+        "description": "Access to our lifestyle concierge for restaurant reservations at Michelin-starred establishments, golf tee times, art gallery tours, private chefs, and all services enhancing your Mougins experience.",
+        "icon": "concierge-bell"
+      }
+    ]
+  },
+
+  "process": {
+    "heading": "How Our Mougins Rental Service Works",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Discuss Your Mougins Vision",
+        "description": "Share your plans - dates, group size, interests (golf, gastronomy, art), and preferred locations. Whether for Royal Mougins golf access or village center charm, we'll identify perfect options.",
+        "icon": "chat",
+        "timeline": "Initial conversation"
+      },
+      {
+        "step": 2,
+        "title": "Curated Property Selection",
+        "description": "We present carefully selected Mougins properties matching your criteria, complete with professional photography, virtual tours, and honest assessments of each property's unique character and amenities.",
+        "icon": "portfolio",
+        "timeline": "Within 24-48 hours"
+      },
+      {
+        "step": 3,
+        "title": "Property Viewing",
+        "description": "Private viewings of shortlisted Mougins properties if you're in the area. For international guests, detailed virtual tours and video walkthroughs showcase each residence.",
+        "icon": "video",
+        "timeline": "As needed"
+      },
+      {
+        "step": 4,
+        "title": "Reservation & Contract",
+        "description": "Once you've selected your Mougins property, we prepare the rental agreement, coordinate secure payments, and ensure all documentation is properly executed.",
+        "icon": "document-sign",
+        "timeline": "1-3 days"
+      },
+      {
+        "step": 5,
+        "title": "Pre-Arrival Concierge",
+        "description": "We coordinate property preparation, arrange restaurant reservations, golf tee times, welcome provisions, and provide comprehensive Mougins area information and recommendations.",
+        "icon": "checklist",
+        "timeline": "Week before arrival"
+      },
+      {
+        "step": 6,
+        "title": "Arrival & Local Expertise",
+        "description": "Personal property handover with local insights into Mougins' best restaurants, galleries, and hidden gems. Throughout your stay, our concierge team fulfills any requests.",
+        "icon": "key-handover",
+        "timeline": "During your stay"
+      }
+    ]
+  },
+
+  "expertise": {
+    "heading": "Mougins Luxury Rental Specialists",
+    "qualifications": [
+      "Licensed French Real Estate Agency",
+      "Specialist Mougins & Golf Estate Division",
+      "Partner with Mougins Restaurant Association",
+      "Multilingual Hospitality Team"
+    ],
+    "yearsExperience": "15+ years managing Mougins luxury rentals",
+    "propertiesSold": "350+ successful Mougins rental placements annually",
+    "clientSatisfaction": "98% guest satisfaction rating"
+  },
+
+  "locationInsights": {
+    "heading": "Discover Mougins' Legendary Appeal",
+    "description": "Mougins captivates with its perfect blend of Provençal authenticity and sophisticated luxury. The hilltop village, where Picasso spent his final years, features winding cobblestone streets, contemporary art galleries, and an extraordinary concentration of gourmet restaurants - more Michelin stars per capita than almost anywhere in France.\n\nThe surrounding area boasts prestigious golf estates including Royal Mougins and proximity to Terre Blanche Resort, attracting international golfers and luxury lifestyle enthusiasts. Properties range from village houses with artistic provenance to ultra-modern golf estate villas with infinity pools and panoramic Mediterranean views.\n\nMougins offers the perfect balance: 8 minutes to Cannes beaches and glamour, 25 minutes to Nice Airport, yet maintaining peaceful hilltop tranquility. The international community, excellent schools, and year-round cultural events make it ideal for both seasonal escapes and extended stays.",
+    "highlights": [
+      "Gastronomic capital with multiple Michelin-starred restaurants",
+      "Three world-class golf courses within minutes",
+      "Rich artistic heritage and contemporary galleries",
+      "8 minutes to Cannes, 25 minutes to Nice Airport",
+      "Panoramic sea and mountain views from hillside locations",
+      "International community and family-friendly environment",
+      "Year-round cultural events and art exhibitions",
+      "Excellent international schools including Mougins School"
+    ],
+    "averagePropertyPrices": "€3,500 - €25,000 per week (seasonal) | €6,000 - €18,000 per month (long-term)",
+    "marketTrends": "High demand July-August and December-January. Golf season (March-November) sees strong bookings. Many properties pre-booked by returning guests."
+  },
+
+  "testimonials": [
+    {
+      "quote": "The Mougins villa exceeded every expectation. The golf access was superb, the restaurant recommendations were spot-on, and the concierge secured reservations we could never have gotten ourselves. Already booked for next year.",
+      "author": "Charles & Victoria M.",
+      "location": "London, UK",
+      "service": "Luxury Rentals",
+      "rating": 5
+    },
+    {
+      "quote": "We've rented luxury properties worldwide, but Azure & Stone's Mougins service was exceptional. The property was pristine, the location perfect for exploring art galleries, and having insider access to Michelin restaurants made our stay unforgettable.",
+      "author": "Anonymous Client",
+      "location": "New York, USA",
+      "service": "Luxury Rentals",
+      "rating": 5
+    },
+    {
+      "quote": "As passionate golfers, Mougins was paradise. The villa overlooked Royal Mougins golf course, and we played different world-class courses daily. The property management and concierge service were flawless.",
+      "author": "Robert & Jennifer K.",
+      "location": "Dubai, UAE",
+      "service": "Luxury Rentals",
+      "rating": 5
+    }
+  ],
+
+  "faq": {
+    "heading": "Mougins Luxury Rental FAQs",
+    "questions": [
+      {
+        "question": "Do Mougins rental properties include golf access?",
+        "answer": "Many of our Mougins properties are located within golf estates offering members' access or preferential rates. Properties in domains like Royal Mougins, Golf de Cannes-Mougins, or near Terre Blanche often include playing privileges. Our concierge can also arrange tee times at any French Riviera course regardless of property location. We'll match you with properties offering the golf access you desire."
+      },
+      {
+        "question": "Can you help with Michelin restaurant reservations?",
+        "answer": "Absolutely. This is one of our most popular concierge services in Mougins. We have established relationships with the village's renowned restaurants and can secure reservations at establishments that might otherwise be fully booked. We also provide insider recommendations based on your culinary preferences - whether seeking three-star experiences or hidden local gems."
+      },
+      {
+        "question": "What is the best time to rent in Mougins?",
+        "answer": "Mougins is wonderful year-round. Summer (June-September) offers perfect weather, vibrant village life, and peak golf season, though this is also the busiest period. Spring (April-May) and autumn (September-October) provide excellent weather with fewer crowds and often better availability. Winter months offer peace, value, and mild climate still ideal for golf. Many guests return annually for their favorite season."
+      },
+      {
+        "question": "Are Mougins properties suitable for families?",
+        "answer": "Yes, Mougins is exceptionally family-friendly. The village offers a safe, international environment with excellent schools nearby (Mougins School is highly regarded). Many rental properties feature pools, gardens, and family amenities. The location provides easy access to beaches, water parks, and family activities while maintaining peaceful hilltop living. Several properties cater specifically to families."
+      },
+      {
+        "question": "How close are Mougins rentals to Cannes?",
+        "answer": "Mougins is approximately 8 minutes from Cannes by car, making it perfect for those wanting Cannes beach and city access while enjoying hillside tranquility. You can easily visit Cannes' beaches, restaurants, and shopping during the day, then return to peaceful Mougins evenings. Many guests appreciate this balance - Riviera glamour with village serenity."
+      },
+      {
+        "question": "What makes Mougins special for luxury rentals?",
+        "answer": "Mougins uniquely combines artistic heritage (Picasso's village), gastronomic excellence (highest concentration of Michelin stars), world-class golf (three courses within minutes), and stunning natural beauty. Properties here offer sophisticated luxury with authentic Provençal charm. The international community, cultural richness, and perfect location between Cannes and Grasse create an unmatched French Riviera experience."
+      }
+    ]
+  },
+
+  "relatedServices": [
+    {
+      "serviceName": "Property Search & Acquisition",
+      "serviceSlug": "property-search",
+      "shortDescription": "Fell in love with Mougins during your rental? We can help you find your perfect property to purchase"
+    },
+    {
+      "serviceName": "Lifestyle Concierge",
+      "serviceSlug": "lifestyle-concierge",
+      "shortDescription": "Bespoke concierge services including Michelin dining, golf access, and exclusive Mougins experiences"
+    },
+    {
+      "serviceName": "Investment Advisory",
+      "serviceSlug": "investment-advisory",
+      "shortDescription": "Considering Mougins property investment? We provide market analysis and investment guidance"
+    }
+  ],
+
+  "gallery": {
+    "heading": "Featured Mougins Rental Properties",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1682377521524-14869f775f1c?ixlib=rb-4.0.3&w=1920&q=80",
+        "alt": "Luxury estate rental in Mougins with panoramic views",
+        "caption": "Spectacular Mougins estate with Mediterranean panoramas",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1758794580187-fe31bac5eaae?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Mougins village art galleries and restaurants",
+        "caption": "Charming Mougins village with art galleries and gastronomy",
+        "category": "location"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1715191904112-4a5d9c3089fa?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Luxury villa pool Mougins",
+        "caption": "Contemporary villa with infinity pool and golf views",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1761828122922-5a839ada5b76?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Golf course near Mougins",
+        "caption": "World-class golf living in Mougins",
+        "category": "lifestyle"
+      }
+    ]
+  },
+
+  "callToAction": {
+    "heading": "Find Your Perfect Mougins Rental",
+    "description": "Explore our curated collection of luxury villas and estates in Mougins. Contact our specialists to discover properties available for your dates.",
+    "ctaPrimary": "View Available Properties",
+    "ctaSecondary": "Speak with Mougins Specialist",
+    "contactInfo": {
+      "phone": "+33 (0)4 93 XX XX XX",
+      "email": "rentals@azureandstone.com",
+      "officeAddress": "Mougins, French Riviera",
+      "availability": "Monday - Sunday, 9:00 - 20:00 CET (24/7 emergency support during stays)"
+    }
+  },
+
+  "metadata": {
+    "typicalTimeline": "Bookings confirmed within 24-48 hours of agreement",
+    "pricingInfo": "Seasonal rentals: €3,500-€25,000/week. Long-term: €6,000-€18,000/month. Premium properties in golf estates command higher rates.",
+    "serviceArea": "Mougins village, Royal Mougins, golf estates, and surrounding hillside areas",
+    "availability": "Properties available year-round. Office hours Monday-Sunday 9:00-20:00 with 24/7 emergency support during guest stays",
+    "emergencyAvailable": true,
+    "languagesSpoken": ["English", "French", "Italian", "Russian", "German", "Spanish"],
+    "targetClient": "Golf enthusiasts, gastronomy lovers, art collectors, families seeking prestigious location, seasonal luxury residents"
+  }
+}

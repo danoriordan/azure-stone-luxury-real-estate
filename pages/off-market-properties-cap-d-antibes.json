@@ -1,0 +1,215 @@
+{
+  "id": "off-market-properties-cap-d-antibes",
+  "service": "Off-Market Properties",
+  "serviceSlug": "off-market-properties",
+  "location": "Cap d'Antibes",
+  "locationSlug": "cap-d-antibes",
+  "serviceNiche": "Luxury Real Estate",
+  "businessName": "Azure & Stone",
+  "seo": {
+    "pageTitle": "Off-Market Properties in Cap d'Antibes | Exclusive Access | Azure & Stone",
+    "metaDescription": "Exclusive access to unlisted luxury properties in Cap d'Antibes. Ultra-luxury waterfront living. Ultra-discreet private sales.",
+    "keywords": [
+      "off-market Cap d'Antibes",
+      "exclusive Cap d'Antibes properties",
+      "private luxury estates",
+      "unlisted Cap d'Antibes villas"
+    ],
+    "localKeywords": [
+      "off-market Cap d'Antibes",
+      "exclusive properties Cap d'Antibes",
+      "private estates Cap d'Antibes",
+      "unlisted villas Cap d'Antibes"
+    ],
+    "ogImage": "https://images.unsplash.com/photo-1651376589881-0e5a7eb15ae4",
+    "schema": "Service"
+  },
+  "hero": {
+    "headline": "Exclusive Off-Market Properties in Cap d'Antibes",
+    "subheadline": "Access Cap d'Antibes's most prestigious unlisted properties - ultra-luxury waterfront living",
+    "backgroundImage": {
+      "url": "https://images.unsplash.com/photo-1651376589881-0e5a7eb15ae4",
+      "alt": "Luxury estate in Cap d'Antibes",
+      "caption": "Exclusive off-market property in Cap d'Antibes"
+    },
+    "ctaPrimary": "Request Private Access",
+    "ctaSecondary": "Schedule Confidential Consultation"
+  },
+  "introduction": {
+    "heading": "Access Cap d'Antibes's Most Sought-After Unlisted Properties",
+    "description": "Cap d'Antibes is a ultra-exclusive peninsula with Belle Époque villas and Hôtel du Cap-Eden-Roc. The finest properties here rarely reach the public market, changing hands through discreet private channels among buyers who value exclusivity and privacy.\n\nAzure & Stone's established relationships within Cap d'Antibes's luxury property market provide qualified buyers with exclusive access to extraordinary unlisted opportunities. Through decades of connections with property owners, estate managers, and industry professionals, we unlock properties available only through private networks.\n\nOur off-market service in Cap d'Antibes connects ultra-high-net-worth buyers with rare opportunities: Belle Époque villas, waterfront estates. These transactions occur in absolute confidentiality, protecting both seller and buyer privacy while providing access to Cap d'Antibes's most exceptional properties.",
+    "shortDescription": "Exclusive access to unlisted luxury properties in Cap d'Antibes. Belle Époque villas, waterfront estates available only through private channels."
+  },
+  "benefits": {
+    "heading": "The Advantage of Off-Market Access in Cap d'Antibes",
+    "benefitsList": [
+      {
+        "title": "First Access to Exclusive Properties",
+        "description": "See Cap d'Antibes's finest properties weeks or months before they might reach the public market. Many exceptional estates are sold exclusively off-market.",
+        "icon": "key"
+      },
+      {
+        "title": "Absolute Privacy and Discretion",
+        "description": "Complete confidentiality protects your identity, financial details, and intentions from public knowledge - essential for high-profile individuals and families.",
+        "icon": "shield-check"
+      },
+      {
+        "title": "Reduced Competition",
+        "description": "Without public listings, you face minimal competition. This often results in more favorable negotiating positions.",
+        "icon": "users-minus"
+      },
+      {
+        "title": "Access to Reluctant Sellers",
+        "description": "Many Cap d'Antibes property owners would consider selling for the right price and buyer, but prefer not to publicly list. Our relationships unlock these hidden opportunities.",
+        "icon": "handshake"
+      },
+      {
+        "title": "Exceptional Properties Only",
+        "description": "Off-market opportunities in Cap d'Antibes typically represent the area's finest addresses with unique features impossible to replicate.",
+        "icon": "star"
+      }
+    ]
+  },
+  "process": {
+    "heading": "How We Connect You with Off-Market Properties in Cap d'Antibes",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Confidential Buyer Profile",
+        "description": "We begin with a private consultation to understand your exact requirements for Cap d'Antibes.",
+        "icon": "user-shield",
+        "timeline": "1 hour"
+      },
+      {
+        "step": 2,
+        "title": "Network Activation",
+        "description": "Leveraging our extensive Cap d'Antibes network, we discreetly inquire about unlisted properties.",
+        "icon": "network",
+        "timeline": "Ongoing"
+      },
+      {
+        "step": 3,
+        "title": "Exclusive Property Presentation",
+        "description": "You receive detailed information under strict confidentiality agreements.",
+        "icon": "presentation",
+        "timeline": "As opportunities arise"
+      },
+      {
+        "step": 4,
+        "title": "Private Viewings",
+        "description": "We arrange discreet viewings allowing unhurried exploration.",
+        "icon": "eye",
+        "timeline": "Flexible"
+      },
+      {
+        "step": 5,
+        "title": "Confidential Negotiation",
+        "description": "We manage negotiations leveraging our Cap d'Antibes market expertise.",
+        "icon": "balance-scale",
+        "timeline": "1-4 weeks"
+      },
+      {
+        "step": 6,
+        "title": "Transaction Management",
+        "description": "We coordinate with trusted professionals maintaining confidentiality.",
+        "icon": "lock",
+        "timeline": "2-3 months"
+      }
+    ]
+  },
+  "expertise": {
+    "heading": "Why Azure & Stone for Off-Market Properties in Cap d'Antibes",
+    "qualifications": [
+      "15+ years of relationships with Cap d'Antibes property owners",
+      "Trusted by international high-net-worth individuals",
+      "Member of exclusive luxury property networks"
+    ],
+    "yearsExperience": "15+ years facilitating confidential transactions",
+    "propertiesSold": "200+ off-market properties successfully transacted",
+    "clientSatisfaction": "100% discretion maintained"
+  },
+  "locationInsights": {
+    "heading": "Cap d'Antibes's Exclusive Off-Market Property Landscape",
+    "description": "Cap d'Antibes is ultra-exclusive peninsula with Belle Époque villas and Hôtel du Cap-Eden-Roc. Off-market opportunities include Belle Époque villas, waterfront estates. These transactions represent Cap d'Antibes's most exceptional properties.",
+    "highlights": [
+      "Hôtel du Cap-Eden-Roc",
+      "La Garoupe beach",
+      "Absolute privacy"
+    ],
+    "averagePropertyPrices": "€10M - €50M+ for premium off-market Cap d'Antibes properties",
+    "marketTrends": "Strong demand from international luxury buyers."
+  },
+  "testimonials": [
+    {
+      "quote": "Azure & Stone delivered perfectly for our Cap d'Antibes property search. The discretion was absolute.",
+      "author": "Anonymous Client",
+      "location": "Switzerland",
+      "service": "Off-Market Properties",
+      "rating": 5
+    }
+  ],
+  "faq": {
+    "heading": "Cap d'Antibes Off-Market Property Questions",
+    "questions": [
+      {
+        "question": "Why do Cap d'Antibes property owners sell off-market?",
+        "answer": "Privacy concerns, security, and discretion. Off-market sales protect seller identity."
+      },
+      {
+        "question": "How is confidentiality maintained?",
+        "answer": "We use confidentiality agreements, private viewings, and secure communications. Your identity remains protected."
+      }
+    ]
+  },
+  "relatedServices": [
+    {
+      "serviceName": "Property Search & Acquisition",
+      "serviceSlug": "property-search",
+      "shortDescription": "Comprehensive property search in Cap d'Antibes"
+    }
+  ],
+  "gallery": {
+    "heading": "Exclusive Cap d'Antibes Properties",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1651376589881-0e5a7eb15ae4",
+        "alt": "Luxury villa in Cap d'Antibes",
+        "caption": "Exclusive estate in Cap d'Antibes",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1680012590952-df33ea34a855",
+        "alt": "Hillside property",
+        "caption": "Private Cap d'Antibes villa",
+        "category": "property"
+      }
+    ]
+  },
+  "callToAction": {
+    "heading": "Access Cap d'Antibes's Hidden Property Market",
+    "description": "Discover exceptional off-market properties in Cap d'Antibes. Schedule a confidential consultation.",
+    "ctaPrimary": "Request Confidential Consultation",
+    "ctaSecondary": "Register for Alerts",
+    "contactInfo": {
+      "phone": "+33 (0)4 93 XX XX XX",
+      "email": "confidential@azureandstone.com",
+      "officeAddress": "Cap d'Antibes, French Riviera",
+      "availability": "By appointment"
+    }
+  },
+  "metadata": {
+    "typicalTimeline": "Ongoing search",
+    "pricingInfo": "Commission discussed during consultation",
+    "serviceArea": "Cap d'Antibes and surrounding areas",
+    "availability": "Available for qualified buyers",
+    "emergencyAvailable": false,
+    "languagesSpoken": [
+      "English",
+      "French",
+      "Italian",
+      "German",
+      "Russian"
+    ],
+    "targetClient": "High-net-worth individuals seeking privacy in Cap d'Antibes"
+  }
+}

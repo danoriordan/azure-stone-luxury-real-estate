@@ -1,0 +1,803 @@
+{
+  "schemaVersion": "1.0",
+  "businessName": "Azure & Stone",
+  "serviceNiche": "Luxury Real Estate",
+  "region": "French Riviera",
+  "targetMarket": "High-net-worth private clients",
+  "totalServices": 10,
+  "lastUpdated": "2025-11-26",
+  "dataSource": "Jina AI research from luxury real estate competitors and concierge services",
+
+  "services": [
+    {
+      "name": "Property Search & Acquisition",
+      "slug": "property-search",
+      "category": "buyer-services",
+      "shortDescription": "Bespoke property search service connecting discerning clients with their ideal French Riviera home through exclusive access and expert guidance.",
+      "icon": "search",
+      "targetClient": "International buyers seeking primary or secondary luxury residence"
+    },
+    {
+      "name": "Off-Market Properties",
+      "slug": "off-market-properties",
+      "category": "exclusive-access",
+      "shortDescription": "Exclusive access to prestigious properties never publicly listed, connecting elite buyers with rare French Riviera estates.",
+      "icon": "key",
+      "targetClient": "Ultra-high-net-worth individuals seeking privacy and exclusivity"
+    },
+    {
+      "name": "Property Sales & Marketing",
+      "slug": "property-sales",
+      "category": "seller-services",
+      "shortDescription": "Sophisticated marketing strategies and global network exposure to position your French Riviera property before the world's most qualified buyers.",
+      "icon": "home-sale",
+      "targetClient": "Property owners seeking premium pricing and discretion"
+    },
+    {
+      "name": "Investment Advisory",
+      "slug": "investment-advisory",
+      "category": "investment",
+      "shortDescription": "Strategic guidance on French Riviera property investment opportunities, market analysis, and portfolio optimization for discerning investors.",
+      "icon": "chart-growth",
+      "targetClient": "Investors seeking capital appreciation and rental income"
+    },
+    {
+      "name": "Luxury Rentals",
+      "slug": "luxury-rentals",
+      "category": "rental-services",
+      "shortDescription": "Curated portfolio of exceptional seasonal and long-term rental properties across the French Riviera's most prestigious locations.",
+      "icon": "calendar",
+      "targetClient": "Seasonal residents and executives on assignment"
+    },
+    {
+      "name": "Relocation Services",
+      "slug": "relocation-services",
+      "category": "concierge",
+      "shortDescription": "White-glove relocation assistance ensuring a seamless transition to French Riviera living, from property selection to complete settlement.",
+      "icon": "globe",
+      "targetClient": "International families and executives relocating to France"
+    },
+    {
+      "name": "Property Management",
+      "slug": "property-management",
+      "category": "management",
+      "shortDescription": "Comprehensive estate management preserving and enhancing your French Riviera property investment with meticulous attention to detail.",
+      "icon": "shield",
+      "targetClient": "Non-resident property owners and busy professionals"
+    },
+    {
+      "name": "New Construction Consultation",
+      "slug": "new-construction",
+      "category": "development",
+      "shortDescription": "Expert guidance on new development opportunities, from selecting the perfect project to navigating the acquisition process.",
+      "icon": "building",
+      "targetClient": "Buyers seeking modern amenities and customization options"
+    },
+    {
+      "name": "Property Valuation",
+      "slug": "property-valuation",
+      "category": "advisory",
+      "shortDescription": "Professional market analysis and accurate property valuations leveraging deep French Riviera market expertise and transaction data.",
+      "icon": "document",
+      "targetClient": "Owners, buyers, and investors seeking accurate market insights"
+    },
+    {
+      "name": "Lifestyle Concierge",
+      "slug": "lifestyle-concierge",
+      "category": "concierge",
+      "shortDescription": "Bespoke lifestyle services connecting clients to the finest experiences, services, and amenities the French Riviera has to offer.",
+      "icon": "concierge-bell",
+      "targetClient": "Clients seeking seamless integration into Riviera lifestyle"
+    }
+  ],
+
+  "pageSchema": {
+    "id": "string (service-slug-location-slug)",
+    "service": "string",
+    "serviceSlug": "string",
+    "location": "string",
+    "locationSlug": "string",
+    "serviceNiche": "Luxury Real Estate",
+    "businessName": "Azure & Stone",
+
+    "seo": {
+      "pageTitle": "string (50-60 chars, elegant and compelling)",
+      "metaDescription": "string (150-160 chars, luxury-focused)",
+      "keywords": ["array of luxury real estate keywords"],
+      "localKeywords": ["array of location-specific keywords"],
+      "ogImage": "string (Unsplash URL)",
+      "schema": "Service schema markup for SEO"
+    },
+
+    "hero": {
+      "headline": "string (compelling H1)",
+      "subheadline": "string (supporting text)",
+      "backgroundImage": {
+        "url": "string (Unsplash URL)",
+        "alt": "string",
+        "caption": "string"
+      },
+      "ctaPrimary": "string (e.g., 'Schedule Private Consultation')",
+      "ctaSecondary": "string (e.g., 'View Properties')"
+    },
+
+    "introduction": {
+      "heading": "string (H2)",
+      "description": "string (200-300 words, luxury-focused)",
+      "shortDescription": "string (50-75 words for cards/previews)"
+    },
+
+    "benefits": {
+      "heading": "string (H2)",
+      "benefitsList": [
+        {
+          "title": "string",
+          "description": "string (50-100 words)",
+          "icon": "string"
+        }
+      ]
+    },
+
+    "process": {
+      "heading": "string (H2, e.g., 'Our Bespoke Process')",
+      "steps": [
+        {
+          "step": "number",
+          "title": "string",
+          "description": "string (100-150 words)",
+          "icon": "string",
+          "timeline": "string (optional)"
+        }
+      ]
+    },
+
+    "expertise": {
+      "heading": "string (H2)",
+      "qualifications": ["array of certifications, memberships"],
+      "yearsExperience": "string",
+      "propertiesSold": "string (optional)",
+      "averagePrice": "string (optional)",
+      "clientSatisfaction": "string (optional)"
+    },
+
+    "locationInsights": {
+      "heading": "string (H2, location-specific)",
+      "description": "string (150-250 words about the specific location)",
+      "highlights": ["array of location highlights"],
+      "averagePropertyPrices": "string (optional)",
+      "marketTrends": "string (optional)"
+    },
+
+    "testimonials": [
+      {
+        "quote": "string (client testimonial)",
+        "author": "string (Client name or Anonymous)",
+        "location": "string (optional)",
+        "service": "string (which service they used)",
+        "rating": "number (1-5)"
+      }
+    ],
+
+    "faq": {
+      "heading": "string (H2)",
+      "questions": [
+        {
+          "question": "string",
+          "answer": "string (100-200 words)"
+        }
+      ]
+    },
+
+    "relatedServices": [
+      {
+        "serviceName": "string",
+        "serviceSlug": "string",
+        "shortDescription": "string"
+      }
+    ],
+
+    "gallery": {
+      "heading": "string (H2, optional)",
+      "images": [
+        {
+          "url": "string (Unsplash URL)",
+          "alt": "string",
+          "caption": "string",
+          "category": "string (property/location/lifestyle)"
+        }
+      ]
+    },
+
+    "callToAction": {
+      "heading": "string",
+      "description": "string",
+      "ctaPrimary": "string",
+      "ctaSecondary": "string (optional)",
+      "contactInfo": {
+        "phone": "string",
+        "email": "string",
+        "officeAddress": "string",
+        "availability": "string"
+      }
+    },
+
+    "metadata": {
+      "typicalTimeline": "string (e.g., '2-6 months')",
+      "pricingInfo": "string (general guidance, not exact prices)",
+      "serviceArea": "string",
+      "availability": "string",
+      "emergencyAvailable": "boolean",
+      "languagesSpoken": ["array of languages"],
+      "targetClient": "string"
+    }
+  },
+
+  "contentGuidelines": {
+    "tone": "Sophisticated, professional, trustworthy, warm",
+    "language": "Elegant but accessible, avoid jargon",
+    "focusPoints": [
+      "Exclusivity and discretion",
+      "Personalized service and attention to detail",
+      "Deep local knowledge and expertise",
+      "Global network and reach",
+      "White-glove client experience",
+      "Trust and long-term relationships"
+    ],
+    "keywords": [
+      "luxury real estate",
+      "French Riviera",
+      "bespoke service",
+      "exclusive properties",
+      "high-net-worth",
+      "property investment",
+      "concierge",
+      "relocation",
+      "villa",
+      "estate",
+      "Côte d'Azur"
+    ]
+  },
+
+  "examples": [
+    {
+      "id": "property-search-valbonne",
+      "service": "Property Search & Acquisition",
+      "serviceSlug": "property-search",
+      "location": "Valbonne",
+      "locationSlug": "valbonne",
+      "serviceNiche": "Luxury Real Estate",
+      "businessName": "Azure & Stone",
+
+      "seo": {
+        "pageTitle": "Luxury Property Search in Valbonne | Azure & Stone",
+        "metaDescription": "Expert property search services in Valbonne. Access exclusive villas and estates in this prestigious French Riviera village. Bespoke service for discerning buyers.",
+        "keywords": ["luxury property search", "Valbonne real estate", "French Riviera homes", "exclusive villas", "property acquisition"],
+        "localKeywords": ["Valbonne luxury homes", "property search Valbonne", "Valbonne villas", "real estate Valbonne", "homes in Valbonne"],
+        "ogImage": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c",
+        "schema": "Service"
+      },
+
+      "hero": {
+        "headline": "Discover Your Perfect Home in Valbonne",
+        "subheadline": "Bespoke property search connecting you with Valbonne's finest villas and estates",
+        "backgroundImage": {
+          "url": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c",
+          "alt": "Luxury villa in Valbonne, French Riviera",
+          "caption": "Exclusive Valbonne villa with Mediterranean charm"
+        },
+        "ctaPrimary": "Schedule Private Consultation",
+        "ctaSecondary": "View Valbonne Properties"
+      },
+
+      "introduction": {
+        "heading": "Exceptional Property Search Services in Valbonne",
+        "description": "Nestled in the hills above Cannes, Valbonne represents the perfect blend of Provençal authenticity and French Riviera sophistication. At Azure & Stone, we specialize in connecting discerning international buyers with their ideal Valbonne property through our bespoke search and acquisition service.\n\nOur intimate knowledge of Valbonne's medieval village, prestigious golf estates, and surrounding countryside allows us to identify properties that perfectly match your lifestyle aspirations. From charming bastides with centuries of history to contemporary architectural masterpieces, we provide exclusive access to the finest homes in this sought-after location.\n\nWith deep roots in the local community and a global network of connections, we uncover opportunities never publicly advertised. Our personalized approach ensures every property we present aligns with your specific requirements, budget, and vision for French Riviera living.",
+        "shortDescription": "Expert property search in Valbonne connecting international buyers with exclusive villas, estates, and homes through bespoke service and local expertise."
+      },
+
+      "benefits": {
+        "heading": "Why Choose Azure & Stone for Valbonne Property Search",
+        "benefitsList": [
+          {
+            "title": "Exclusive Access to Off-Market Properties",
+            "description": "Our established relationships with Valbonne property owners provide access to exceptional homes before they reach the public market, giving you first opportunity on the area's most desirable estates.",
+            "icon": "key"
+          },
+          {
+            "title": "Deep Local Market Knowledge",
+            "description": "Years of experience in Valbonne and surrounding villages mean we understand the nuances of each neighborhood, from the medieval village center to the prestigious golf domains of Terre Blanche and Royal Mougins.",
+            "icon": "map"
+          },
+          {
+            "title": "Personalized Property Matching",
+            "description": "We take time to understand your lifestyle, investment goals, and aesthetic preferences, presenting only properties that truly align with your vision for French Riviera living.",
+            "icon": "heart"
+          },
+          {
+            "title": "Expert Negotiation & Due Diligence",
+            "description": "Our experienced team navigates the French property acquisition process on your behalf, ensuring favorable terms, comprehensive property inspections, and complete transparency throughout.",
+            "icon": "shield-check"
+          },
+          {
+            "title": "Seamless End-to-End Service",
+            "description": "From initial consultation through property handover and beyond, we coordinate every aspect including legal representation, notaire liaison, property surveys, and relocation support.",
+            "icon": "concierge"
+          }
+        ]
+      },
+
+      "process": {
+        "heading": "Our Bespoke Property Search Process",
+        "steps": [
+          {
+            "step": 1,
+            "title": "Private Consultation",
+            "description": "We begin with an in-depth consultation to understand your property requirements, lifestyle aspirations, timeline, and budget. Whether you seek a permanent residence, vacation retreat, or investment property, we create a detailed brief that guides our search.",
+            "icon": "consultation",
+            "timeline": "1-2 hours"
+          },
+          {
+            "step": 2,
+            "title": "Curated Property Selection",
+            "description": "Leveraging our extensive network and market knowledge, we identify properties matching your criteria. You'll receive a carefully curated selection with detailed information, professional photography, and our expert assessment of each property's unique attributes and value proposition.",
+            "icon": "search",
+            "timeline": "1-4 weeks"
+          },
+          {
+            "step": 3,
+            "title": "Personalized Property Tours",
+            "description": "We arrange private viewings of your shortlisted properties, providing insights into each home's history, neighborhood character, and potential. Our local expertise highlights aspects you might otherwise miss, from school quality to upcoming area developments.",
+            "icon": "tour",
+            "timeline": "1-3 days"
+          },
+          {
+            "step": 4,
+            "title": "Negotiation & Offer",
+            "description": "Once you've found your ideal property, we skillfully negotiate on your behalf to secure favorable terms. Our market expertise and relationships often result in better pricing and conditions than buyers could achieve independently.",
+            "icon": "handshake",
+            "timeline": "1-2 weeks"
+          },
+          {
+            "step": 5,
+            "title": "Due Diligence & Legal Process",
+            "description": "We coordinate comprehensive property surveys, legal reviews, and all necessary checks. Our network includes trusted notaires, surveyors, and legal advisors who ensure your acquisition proceeds smoothly and securely.",
+            "icon": "document-check",
+            "timeline": "2-3 months"
+          },
+          {
+            "step": 6,
+            "title": "Completion & Beyond",
+            "description": "After successful completion, our relationship continues. We assist with property setup, introduce you to our concierge and property management services, and remain your trusted advisor for all future property needs in the region.",
+            "icon": "celebration",
+            "timeline": "Ongoing"
+          }
+        ]
+      },
+
+      "expertise": {
+        "heading": "Trusted Expertise in Valbonne Real Estate",
+        "qualifications": [
+          "Registered French Real Estate Agents",
+          "Members of FNAIM (Fédération Nationale de l'Immobilier)",
+          "International Property Specialists",
+          "Multilingual Team (English, French, Italian, German)"
+        ],
+        "yearsExperience": "15+ years in French Riviera luxury real estate",
+        "propertiesSold": "200+ luxury properties successfully transacted",
+        "clientSatisfaction": "98% client satisfaction rating"
+      },
+
+      "locationInsights": {
+        "heading": "Why Valbonne Captivates Discerning Buyers",
+        "description": "Valbonne offers a rare combination of authentic Provençal village life and proximity to the French Riviera's coastal attractions. The medieval village center, with its 16th-century arcaded square and artisan boutiques, creates a timeless ambiance that draws art lovers and those seeking genuine French culture.\n\nThe surrounding area features some of the Riviera's most prestigious golf estates, including Terre Blanche Resort and Royal Mougins Golf Resort, attracting international buyers seeking world-class amenities. Technology professionals are drawn by proximity to Sophia Antipolis, Europe's largest technology park, while families appreciate excellent international schools and the safe, family-friendly environment.\n\nValbonne properties range from restored village houses with original features to contemporary villas on expansive estates. The area maintains strict building regulations preserving its character while allowing modern luxury. With Nice Côte d'Azur Airport just 25 minutes away and Cannes 20 minutes, Valbonne provides the perfect balance of tranquility and connectivity.",
+        "highlights": [
+          "Authentic medieval village center with vibrant weekly market",
+          "World-class golf courses including Terre Blanche and Royal Mougins",
+          "Proximity to Sophia Antipolis technology park",
+          "Excellent international schools (Mougins School, International School of Nice)",
+          "20 minutes to Cannes beaches, 25 minutes to Nice Airport",
+          "Protected countryside with strict building regulations",
+          "Thriving expat community alongside local French families",
+          "Michelin-starred dining and gourmet restaurants"
+        ],
+        "averagePropertyPrices": "€800,000 - €15,000,000+ depending on location and property type",
+        "marketTrends": "Steady appreciation with strong demand from international buyers, particularly from UK, US, and Northern Europe"
+      },
+
+      "testimonials": [
+        {
+          "quote": "Azure & Stone's knowledge of Valbonne was extraordinary. They showed us properties we would never have found ourselves and guided us through the French buying process with patience and expertise. We're now happily settled in our dream villa.",
+          "author": "James & Sarah M.",
+          "location": "London, UK",
+          "service": "Property Search & Acquisition",
+          "rating": 5
+        },
+        {
+          "quote": "The team's access to off-market properties was invaluable. They found us a stunning bastide in a prestigious golf estate that wasn't even listed. Their negotiation skills saved us considerably on the asking price.",
+          "author": "Michael R.",
+          "location": "Geneva, Switzerland",
+          "service": "Property Search & Acquisition",
+          "rating": 5
+        },
+        {
+          "quote": "From our first consultation to receiving the keys, the service was impeccable. They understood exactly what we wanted and only showed properties that matched our criteria. The follow-up support has been exceptional.",
+          "author": "Anonymous Client",
+          "location": "Paris, France",
+          "service": "Property Search & Acquisition",
+          "rating": 5
+        }
+      ],
+
+      "faq": {
+        "heading": "Frequently Asked Questions About Property Search in Valbonne",
+        "questions": [
+          {
+            "question": "How long does it typically take to find and purchase a property in Valbonne?",
+            "answer": "The timeline varies based on your specific requirements and market conditions. Our property search typically takes 2-8 weeks to identify suitable options, followed by viewings. Once you've found your ideal property, the French legal process (compromis de vente to completion) takes approximately 2-3 months. We work efficiently while ensuring you have time to make informed decisions. Some clients find their perfect property within weeks, while others prefer to search over several months or even years until the right opportunity appears."
+          },
+          {
+            "question": "Can you help non-French residents purchase property in Valbonne?",
+            "answer": "Absolutely. We specialize in assisting international buyers from around the world. There are no restrictions on foreign nationals purchasing French property, and we guide you through every aspect of the process. Our team manages complexities including currency exchange, French legal requirements, tax considerations, and ongoing property management. We work with trusted notaires, banks, and legal advisors experienced in international transactions, ensuring a smooth acquisition process regardless of your residence."
+          },
+          {
+            "question": "What types of properties are available in Valbonne?",
+            "answer": "Valbonne offers remarkable diversity. In the medieval village center, you'll find charming stone houses and village apartments with original features and character. The surrounding countryside features Provençal bastides, contemporary villas, and luxury estates, many within prestigious golf domains like Terre Blanche or Royal Mougins. Properties range from compact village pied-à-terres to expansive estates with multiple hectares. We have access to properties at various price points, from €500,000 village apartments to €20 million+ luxury estates."
+          },
+          {
+            "question": "Do you only show properties you have listed?",
+            "answer": "No. While we have our own exclusive listings, our property search service encompasses the entire Valbonne market. We collaborate with other agencies and have direct relationships with property owners, giving you access to all available opportunities including off-market properties. Our commitment is to finding your perfect property, regardless of who has listed it. This independent approach ensures you see every option that matches your criteria."
+          },
+          {
+            "question": "What are the costs associated with purchasing property in France?",
+            "answer": "Beyond the purchase price, budget for notaire fees and taxes (typically 7-8% for resale properties, 2-3% for new construction), legal fees if using an independent avocat, property survey costs, and potential agency fees (usually paid by the seller in France). If financing, there are mortgage arrangement fees. We provide detailed cost breakdowns during our consultation, ensuring you understand the complete financial commitment. Our relationships with service providers often result in competitive rates for our clients."
+          },
+          {
+            "question": "Can you assist with property management after purchase?",
+            "answer": "Yes. Many of our clients don't reside in Valbonne year-round and require property management services. We offer comprehensive estate management including maintenance, security, gardening, pool care, and rental management if you wish to generate income when not in residence. Our concierge services can also assist with everything from utility setup to interior design. We remain your trusted partner long after the purchase completes."
+          }
+        ]
+      },
+
+      "relatedServices": [
+        {
+          "serviceName": "Off-Market Properties",
+          "serviceSlug": "off-market-properties",
+          "shortDescription": "Exclusive access to Valbonne's most prestigious properties before they reach the public market"
+        },
+        {
+          "serviceName": "Relocation Services",
+          "serviceSlug": "relocation-services",
+          "shortDescription": "Comprehensive support for your move to Valbonne, from property search to complete settlement"
+        },
+        {
+          "serviceName": "Property Management",
+          "serviceSlug": "property-management",
+          "shortDescription": "Expert estate management ensuring your Valbonne property is maintained to the highest standards"
+        }
+      ],
+
+      "gallery": {
+        "heading": "Valbonne Property Portfolio",
+        "images": [
+          {
+            "url": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c",
+            "alt": "Luxury villa in Valbonne with pool and gardens",
+            "caption": "Contemporary villa in prestigious Valbonne golf estate",
+            "category": "property"
+          },
+          {
+            "url": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9",
+            "alt": "Valbonne medieval village square",
+            "caption": "The charming arcaded square in Valbonne's medieval village center",
+            "category": "location"
+          },
+          {
+            "url": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c",
+            "alt": "Provençal bastide in Valbonne countryside",
+            "caption": "Traditional Provençal bastide with modern amenities",
+            "category": "property"
+          },
+          {
+            "url": "https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde",
+            "alt": "Golf course view in Valbonne",
+            "caption": "World-class golf living at Terre Blanche Resort",
+            "category": "lifestyle"
+          }
+        ]
+      },
+
+      "callToAction": {
+        "heading": "Begin Your Valbonne Property Search Today",
+        "description": "Discover exceptional properties in one of the French Riviera's most desirable locations. Schedule a private consultation with our Valbonne specialists to explore how we can help you find your perfect home.",
+        "ctaPrimary": "Schedule Private Consultation",
+        "ctaSecondary": "Download Valbonne Market Guide",
+        "contactInfo": {
+          "phone": "+33 (0)4 93 XX XX XX",
+          "email": "valbonne@azureandstone.com",
+          "officeAddress": "Valbonne Village, French Riviera",
+          "availability": "Monday - Saturday, 9:00 - 18:00 CET"
+        }
+      },
+
+      "metadata": {
+        "typicalTimeline": "2-6 months from initial consultation to completion",
+        "pricingInfo": "Our property search service is complimentary when you purchase through Azure & Stone. Commission paid by the seller as per French market practice.",
+        "serviceArea": "Valbonne, Mougins, Opio, Roquefort-les-Pins, and surrounding areas",
+        "availability": "Available Monday-Saturday with evening and weekend appointments by arrangement",
+        "emergencyAvailable": false,
+        "languagesSpoken": ["English", "French", "Italian", "German", "Russian"],
+        "targetClient": "International buyers seeking primary residence, vacation home, or investment property in Valbonne"
+      }
+    },
+    {
+      "id": "luxury-rentals-cannes",
+      "service": "Luxury Rentals",
+      "serviceSlug": "luxury-rentals",
+      "location": "Cannes",
+      "locationSlug": "cannes",
+      "serviceNiche": "Luxury Real Estate",
+      "businessName": "Azure & Stone",
+
+      "seo": {
+        "pageTitle": "Luxury Villa Rentals in Cannes | Azure & Stone",
+        "metaDescription": "Exceptional luxury villa and apartment rentals in Cannes. Seasonal and long-term properties on the Croisette, Californie, and Super Cannes. Bespoke rental service.",
+        "keywords": ["luxury rentals Cannes", "Cannes villa rental", "French Riviera vacation rental", "Cannes seasonal rental", "luxury apartment Cannes"],
+        "localKeywords": ["Cannes Croisette rental", "luxury villa Cannes", "Californie rental", "Super Cannes property", "Cannes Film Festival rental"],
+        "ogImage": "https://images.unsplash.com/photo-1602002418816-5c0aeef426aa",
+        "schema": "Service"
+      },
+
+      "hero": {
+        "headline": "Exceptional Luxury Rentals in Cannes",
+        "subheadline": "Curated villas and apartments in Cannes' most prestigious addresses",
+        "backgroundImage": {
+          "url": "https://images.unsplash.com/photo-1602002418816-5c0aeef426aa",
+          "alt": "Luxury waterfront villa in Cannes",
+          "caption": "Exclusive Cannes waterfront property with panoramic sea views"
+        },
+        "ctaPrimary": "View Available Rentals",
+        "ctaSecondary": "Request Property Recommendations"
+      },
+
+      "introduction": {
+        "heading": "Your Gateway to Cannes Luxury Living",
+        "description": "Experience the glamour and sophistication of Cannes through our carefully curated portfolio of exceptional rental properties. From elegant apartments on the legendary Croisette to magnificent villas in Californie and Super Cannes, we provide access to the finest temporary residences on the French Riviera.\n\nWhether you're seeking a seasonal escape during the Cannes Film Festival, a long-term base for business on the Côte d'Azur, or a luxury vacation retreat, our rental properties combine exceptional locations with impeccable presentation and premium amenities. Each property is personally inspected and selected for its quality, character, and ability to deliver an unforgettable Cannes experience.\n\nOur bespoke rental service extends beyond simply providing keys. We offer comprehensive concierge support, ensuring your stay is seamless from arrival to departure. This is luxury living on the French Riviera, curated by local experts who understand what discerning guests expect.",
+        "shortDescription": "Curated luxury villa and apartment rentals in Cannes' finest locations with comprehensive concierge service and local expertise."
+      },
+
+      "benefits": {
+        "heading": "The Azure & Stone Rental Experience",
+        "benefitsList": [
+          {
+            "title": "Exceptional Property Portfolio",
+            "description": "Every property in our collection has been personally vetted for quality, location, and presentation. We only represent residences that meet our exacting standards for luxury, comfort, and style.",
+            "icon": "diamond"
+          },
+          {
+            "title": "Prime Cannes Locations",
+            "description": "Our properties occupy the most desirable addresses in Cannes - from Croisette penthouses to hillside villas with panoramic Mediterranean views. Location is everything, and we deliver the best.",
+            "icon": "location"
+          },
+          {
+            "title": "Concierge Services Included",
+            "description": "Your rental includes access to our lifestyle concierge team who can arrange everything from private chefs and yacht charters to restaurant reservations and event access.",
+            "icon": "concierge-bell"
+          },
+          {
+            "title": "Transparent & Secure Process",
+            "description": "Professional contracts, secure payment handling, and comprehensive property condition documentation ensure your rental proceeds smoothly with complete peace of mind.",
+            "icon": "shield"
+          },
+          {
+            "title": "Personalized Service",
+            "description": "From property selection through checkout, you'll have a dedicated rental specialist ensuring every detail of your stay exceeds expectations. We're here to make your Cannes experience extraordinary.",
+            "icon": "star"
+          }
+        ]
+      },
+
+      "process": {
+        "heading": "How Our Luxury Rental Service Works",
+        "steps": [
+          {
+            "step": 1,
+            "title": "Discuss Your Requirements",
+            "description": "Tell us about your Cannes plans - dates, number of guests, preferred locations, and any specific requirements. Whether you need proximity to the Palais des Festivals, a family-friendly villa with pool, or a romantic Croisette apartment, we'll identify the perfect options.",
+            "icon": "chat",
+            "timeline": "Initial conversation"
+          },
+          {
+            "step": 2,
+            "title": "Curated Property Selection",
+            "description": "We present a carefully selected portfolio of available properties matching your criteria, complete with detailed descriptions, professional photography, virtual tours, and honest assessments of each property's unique features and character.",
+            "icon": "portfolio",
+            "timeline": "Within 24-48 hours"
+          },
+          {
+            "step": 3,
+            "title": "Property Viewing (Optional)",
+            "description": "If you're already in Cannes or visiting soon, we can arrange private viewings of your shortlisted properties. For international guests, we offer detailed virtual tours and video walkthroughs to help you make an informed decision.",
+            "icon": "video",
+            "timeline": "As needed"
+          },
+          {
+            "step": 4,
+            "title": "Reservation & Contract",
+            "description": "Once you've selected your property, we prepare the rental agreement, coordinate secure deposit and rent payment, and ensure all documentation is properly executed. We handle the administrative details so you can focus on planning your stay.",
+            "icon": "document-sign",
+            "timeline": "1-3 days"
+          },
+          {
+            "step": 5,
+            "title": "Pre-Arrival Preparation",
+            "description": "Before your arrival, we coordinate property preparation, arrange welcome provisions if requested, confirm check-in logistics, and provide comprehensive property information including our concierge contact details for any requests during your stay.",
+            "icon": "checklist",
+            "timeline": "Week before arrival"
+          },
+          {
+            "step": 6,
+            "title": "Arrival & Concierge Support",
+            "description": "We'll meet you at the property for a personal handover, ensuring you're comfortable with all systems and amenities. Throughout your stay, our concierge team is available to fulfill any requests and ensure your Cannes experience is flawless.",
+            "icon": "key-handover",
+            "timeline": "During your stay"
+          }
+        ]
+      },
+
+      "expertise": {
+        "heading": "Cannes Rental Specialists",
+        "qualifications": [
+          "Licensed French Real Estate Agency",
+          "Specialist Cannes Rental Division",
+          "Member of Cannes Tourism Partners Network",
+          "Multilingual Client Services Team"
+        ],
+        "yearsExperience": "12+ years managing luxury Cannes rentals",
+        "propertiesSold": "500+ successful rental placements annually",
+        "clientSatisfaction": "97% guest satisfaction rating"
+      },
+
+      "locationInsights": {
+        "heading": "Discover Cannes' Prestigious Neighborhoods",
+        "description": "Cannes offers diverse neighborhoods, each with distinct character and appeal. The Croisette, Cannes' legendary waterfront boulevard, features Belle Époque palaces and modern luxury apartments with direct beach access and proximity to designer boutiques and Michelin-starred restaurants. It's perfect for those seeking the heart of Cannes glamour.\n\nLa Californie, the exclusive hillside neighborhood rising above the city, offers spectacular Mediterranean views and ultimate privacy. Magnificent villas with expansive gardens and pools attract those seeking tranquil luxury while remaining minutes from downtown. Super Cannes, even higher in the hills, provides breathtaking panoramas and some of the Riviera's most impressive estates.\n\nThe Old Town (Le Suquet) offers authentic charm with narrow cobblestone streets, artisan shops, and traditional restaurants. Properties here combine historic character with modern renovation, appealing to those seeking genuine Provençal atmosphere. Each neighborhood provides a unique Cannes experience - we'll help you choose the perfect location for your stay.",
+        "highlights": [
+          "La Croisette - Iconic waterfront boulevard and beaches",
+          "Californie - Exclusive hillside villas with sea views",
+          "Super Cannes - Ultimate privacy and panoramic vistas",
+          "Le Suquet - Historic Old Town with authentic charm",
+          "Palm Beach - Family-friendly with casino and convention center",
+          "Cannes Film Festival (May) - World's most prestigious film event",
+          "Year-round sunshine - 300+ days of sun annually",
+          "Gourmet dining - Multiple Michelin-starred restaurants"
+        ],
+        "averagePropertyPrices": "€3,000 - €50,000+ per week depending on season, property type, and location",
+        "marketTrends": "High demand during Film Festival, summer months, and winter holidays. Best availability September-November and February-April."
+      },
+
+      "testimonials": [
+        {
+          "quote": "Our villa in Californie exceeded every expectation. The property was immaculate, the views were breathtaking, and the concierge team made our stay effortless. They secured impossible restaurant reservations and arranged a private yacht day that was the highlight of our vacation.",
+          "author": "Robert & Jennifer K.",
+          "location": "New York, USA",
+          "service": "Luxury Rentals",
+          "rating": 5
+        },
+        {
+          "quote": "We've rented in Cannes for years, but Azure & Stone raised the bar entirely. The property selection was superb, and the personal service made us feel like VIPs. Already booked for next year's Film Festival.",
+          "author": "Anonymous Client",
+          "location": "London, UK",
+          "service": "Luxury Rentals",
+          "rating": 5
+        },
+        {
+          "quote": "As someone who spends several months in Cannes for business, having a reliable rental partner is essential. Azure & Stone found me the perfect long-term apartment on the Croisette and handles everything professionally. Highly recommended.",
+          "author": "Philippe D.",
+          "location": "Monaco",
+          "service": "Luxury Rentals",
+          "rating": 5
+        }
+      ],
+
+      "faq": {
+        "heading": "Luxury Rental FAQs",
+        "questions": [
+          {
+            "question": "How far in advance should I book for high season or special events?",
+            "answer": "For the Cannes Film Festival (May), we recommend booking 6-12 months in advance as the finest properties are reserved early by returning guests. Summer high season (July-August) also books quickly, ideally 3-6 months ahead. For other periods, 1-3 months notice is usually sufficient, though last-minute availability can sometimes be arranged. Our most sought-after villas often have repeat guests who book year-after-year, so early planning ensures the widest selection."
+          },
+          {
+            "question": "What is included in the rental price?",
+            "answer": "Rental rates typically include the property, linens, towels, basic utilities, and property management. Additional costs may include tourist tax, end-of-stay cleaning, security deposit (refundable), and any specific concierge services requested. We provide complete cost breakdowns before you commit, ensuring transparency. Some properties include additional amenities like daily housekeeping, chef service, or chauffeur - these details are specified in each property listing."
+          },
+          {
+            "question": "Can you arrange additional services during our stay?",
+            "answer": "Absolutely. Our concierge services can arrange virtually anything to enhance your Cannes experience: private chefs, yacht charters, restaurant reservations, event access, private transfers, in-villa spa treatments, personal trainers, childcare, grocery delivery, and much more. Simply let us know your wishes and we'll make it happen. Many guests use our concierge extensively to create truly bespoke experiences."
+          },
+          {
+            "question": "What happens if there's a problem with the property during our stay?",
+            "answer": "We provide 24/7 emergency support throughout your rental period. Any maintenance issues are addressed immediately by our trusted network of service providers. We conduct thorough inspections before every guest arrival to minimize issues, but if something does arise, we respond quickly to resolve it. Guest satisfaction is our priority and we'll do whatever necessary to ensure your stay is perfect."
+          },
+          {
+            "question": "Do you offer long-term rentals or only vacation rentals?",
+            "answer": "We handle both seasonal vacation rentals and long-term rentals (6+ months). Many international executives and professionals choose Cannes for extended stays, and we have properties suited to longer durations with favorable rates. Long-term rentals often include different contractual terms and may offer more flexibility on furnishings and modifications. Contact us to discuss your specific long-term requirements."
+          },
+          {
+            "question": "Is it possible to rent a property for the Cannes Film Festival if I'm not in the industry?",
+            "answer": "Yes, absolutely. While Film Festival period sees high demand from industry professionals, our properties are available to all guests. The Festival transforms Cannes into an extraordinary celebration of cinema and glamour that anyone can enjoy. You don't need industry credentials to experience the magic. However, be aware that rates during Festival are at premium levels (typically 3-5x higher than standard weeks) and minimum stay requirements often apply."
+          }
+        ]
+      },
+
+      "relatedServices": [
+        {
+          "serviceName": "Lifestyle Concierge",
+          "serviceSlug": "lifestyle-concierge",
+          "shortDescription": "Comprehensive concierge services elevating your Cannes stay with bespoke experiences and seamless arrangements"
+        },
+        {
+          "serviceName": "Property Search & Acquisition",
+          "serviceSlug": "property-search",
+          "shortDescription": "Fell in love with Cannes? We can help you find your perfect property to purchase"
+        },
+        {
+          "serviceName": "Property Management",
+          "serviceSlug": "property-management",
+          "shortDescription": "Property owners: Maximize your rental income through our professional management services"
+        }
+      ],
+
+      "gallery": {
+        "heading": "Featured Cannes Rental Properties",
+        "images": [
+          {
+            "url": "https://images.unsplash.com/photo-1602002418816-5c0aeef426aa",
+            "alt": "Luxury waterfront villa in Cannes",
+            "caption": "Spectacular waterfront estate with private beach access",
+            "category": "property"
+          },
+          {
+            "url": "https://images.unsplash.com/photo-1580587771525-78b9dba3b914",
+            "alt": "Cannes Croisette promenade",
+            "caption": "The iconic Croisette boulevard and beaches",
+            "category": "location"
+          },
+          {
+            "url": "https://images.unsplash.com/photo-1600607687644-c7171b42498b",
+            "alt": "Modern luxury apartment Cannes",
+            "caption": "Contemporary Croisette apartment with sea-view terrace",
+            "category": "property"
+          },
+          {
+            "url": "https://images.unsplash.com/photo-1600585154526-990dced4db0d",
+            "alt": "Pool and gardens luxury villa Cannes",
+            "caption": "Californie villa with infinity pool and Mediterranean gardens",
+            "category": "property"
+          }
+        ]
+      },
+
+      "callToAction": {
+        "heading": "Find Your Perfect Cannes Rental",
+        "description": "Explore our curated collection of luxury villas and apartments in Cannes' most prestigious locations. Contact our rental specialists to discover properties available for your dates.",
+        "ctaPrimary": "View Available Properties",
+        "ctaSecondary": "Speak with Rental Specialist",
+        "contactInfo": {
+          "phone": "+33 (0)4 93 XX XX XX",
+          "email": "rentals@azureandstone.com",
+          "officeAddress": "Cannes, French Riviera",
+          "availability": "Monday - Sunday, 9:00 - 20:00 CET (24/7 emergency support during stays)"
+        }
+      },
+
+      "metadata": {
+        "typicalTimeline": "Bookings confirmed within 24-48 hours of agreement",
+        "pricingInfo": "Rates vary by season, property type, and location. Film Festival and summer high season command premium pricing. Long-term rentals available at preferential rates.",
+        "serviceArea": "Cannes and surrounding areas (Mougins, Le Cannet, Vallauris)",
+        "availability": "Properties available year-round. Office hours Monday-Sunday 9:00-20:00 with 24/7 emergency support during guest stays",
+        "emergencyAvailable": true,
+        "languagesSpoken": ["English", "French", "Italian", "Russian", "German", "Spanish"],
+        "targetClient": "Discerning travelers seeking luxury vacation rentals, Film Festival attendees, business executives on assignment, seasonal residents"
+      }
+    }
+  ]
+}

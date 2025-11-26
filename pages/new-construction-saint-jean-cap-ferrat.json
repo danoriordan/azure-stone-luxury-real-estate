@@ -1,0 +1,249 @@
+{
+  "id": "new-construction-saint-jean-cap-ferrat",
+  "service": "New Construction Consultation",
+  "serviceSlug": "new-construction",
+  "location": "Saint-Jean-Cap-Ferrat",
+  "locationSlug": "saint-jean-cap-ferrat",
+  "serviceNiche": "Luxury Real Estate",
+  "businessName": "Azure & Stone",
+  "seo": {
+    "pageTitle": "New Construction Saint-Jean-Cap-Ferrat | Modern Luxury Developments",
+    "metaDescription": "Expert new construction consultation in Saint-Jean-Cap-Ferrat. Access premium developments, modern homes, and custom villas. Azure & Stone expertise.",
+    "keywords": [
+      "new construction Saint-Jean-Cap-Ferrat",
+      "modern developments",
+      "luxury villas",
+      "custom homes",
+      "new build"
+    ],
+    "localKeywords": [
+      "new build Saint-Jean-Cap-Ferrat",
+      "Saint-Jean-Cap-Ferrat development",
+      "luxury homes Saint-Jean-Cap-Ferrat",
+      "construction Saint-Jean-Cap-Ferrat"
+    ],
+    "ogImage": "https://images.unsplash.com/photo-1680874261352-ed1ee3d1cf01",
+    "schema": "Service"
+  },
+  "hero": {
+    "headline": "New Construction Consultation in Saint-Jean-Cap-Ferrat",
+    "subheadline": "Expert guidance on developments in ultra-exclusive peninsula with Villa Ephrussi de Rothschild and billionaire estates",
+    "backgroundImage": {
+      "url": "https://images.unsplash.com/photo-1680874261352-ed1ee3d1cf01?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "New construction in Saint-Jean-Cap-Ferrat",
+      "caption": "Modern development in Saint-Jean-Cap-Ferrat"
+    },
+    "ctaPrimary": "Explore Opportunities",
+    "ctaSecondary": "Schedule Tour"
+  },
+  "introduction": {
+    "heading": "New Construction in Saint-Jean-Cap-Ferrat",
+    "description": "Saint-Jean-Cap-Ferrat, ultra-exclusive peninsula with Villa Ephrussi de Rothschild and billionaire estates, offers new construction for buyers seeking modern French Riviera living. Azure & Stone provides development access, customization guidance, and construction oversight.\n\nWe connect you with quality developers in Saint-Jean-Cap-Ferrat, navigate construction contracts, and ensure specifications are met. From selection through handover, expert support throughout.\n\nNew developments feature contemporary design, energy efficiency, modern amenities, and smart technology.",
+    "shortDescription": "Expert new construction consultation in Saint-Jean-Cap-Ferrat with development access and construction oversight."
+  },
+  "benefits": {
+    "heading": "Azure & Stone in Saint-Jean-Cap-Ferrat",
+    "benefitsList": [
+      {
+        "title": "Development Access",
+        "description": "Early access to Saint-Jean-Cap-Ferrat developments.",
+        "icon": "access"
+      },
+      {
+        "title": "Customization",
+        "description": "Expert guidance on customization options.",
+        "icon": "customize"
+      },
+      {
+        "title": "Contract Review",
+        "description": "VEFA contract expertise and negotiation.",
+        "icon": "legal"
+      },
+      {
+        "title": "Quality Control",
+        "description": "Construction monitoring and oversight.",
+        "icon": "quality"
+      },
+      {
+        "title": "Market Knowledge",
+        "description": "Saint-Jean-Cap-Ferrat market expertise.",
+        "icon": "expertise"
+      }
+    ]
+  },
+  "process": {
+    "heading": "Our Process",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Consultation",
+        "description": "Understand requirements.",
+        "icon": "consultation",
+        "timeline": "1-2 hours"
+      },
+      {
+        "step": 2,
+        "title": "Selection",
+        "description": "Present developments.",
+        "icon": "selection",
+        "timeline": "1-3 days"
+      },
+      {
+        "step": 3,
+        "title": "Customization",
+        "description": "Customize specifications.",
+        "icon": "design",
+        "timeline": "3-6 weeks"
+      },
+      {
+        "step": 4,
+        "title": "Contracting",
+        "description": "Negotiate contracts.",
+        "icon": "contract",
+        "timeline": "2-3 weeks"
+      },
+      {
+        "step": 5,
+        "title": "Monitoring",
+        "description": "Construction oversight.",
+        "icon": "monitor",
+        "timeline": "18-30 months"
+      },
+      {
+        "step": 6,
+        "title": "Handover",
+        "description": "Delivery coordination.",
+        "icon": "keys",
+        "timeline": "Final weeks"
+      }
+    ]
+  },
+  "expertise": {
+    "heading": "Our Expertise",
+    "qualifications": [
+      "15+ years French Riviera experience",
+      "Saint-Jean-Cap-Ferrat developer relationships",
+      "French construction contract expertise",
+      "Architect and specialist network",
+      "International client service"
+    ],
+    "yearsExperience": "15+ years French Riviera construction",
+    "propertiesSold": "200+ properties delivered",
+    "clientSatisfaction": "98% satisfaction"
+  },
+  "locationInsights": {
+    "heading": "Saint-Jean-Cap-Ferrat Insights",
+    "description": "Saint-Jean-Cap-Ferrat offers new construction combining modern specifications with Rothschild Villa, Billionaire properties. Developments attract buyers seeking quality in distinctive locations.",
+    "highlights": [
+      "Rothschild Villa",
+      "Billionaire properties",
+      "Privacy",
+      "Prestige"
+    ],
+    "averagePropertyPrices": "€8M - €50M+",
+    "marketTrends": "Interest in Saint-Jean-Cap-Ferrat modern developments."
+  },
+  "testimonials": [
+    {
+      "quote": "Professional service for our Saint-Jean-Cap-Ferrat project.",
+      "author": "Client",
+      "location": "International",
+      "service": "New Construction Consultation",
+      "rating": 5
+    }
+  ],
+  "faq": {
+    "heading": "FAQ",
+    "questions": [
+      {
+        "question": "Why new construction?",
+        "answer": "Modern specs, efficiency, customization, reduced maintenance."
+      },
+      {
+        "question": "Timeline?",
+        "answer": "18-30 months typically."
+      },
+      {
+        "question": "Protections?",
+        "answer": "Staged payments, guarantees, warranties."
+      },
+      {
+        "question": "International buyers?",
+        "answer": "Yes, comprehensive support provided."
+      }
+    ]
+  },
+  "relatedServices": [
+    {
+      "serviceName": "Property Search & Acquisition",
+      "serviceSlug": "property-search",
+      "shortDescription": "Property search services"
+    },
+    {
+      "serviceName": "Investment Advisory",
+      "serviceSlug": "investment-advisory",
+      "shortDescription": "Investment analysis"
+    },
+    {
+      "serviceName": "Property Management",
+      "serviceSlug": "property-management",
+      "shortDescription": "Property management"
+    }
+  ],
+  "gallery": {
+    "heading": "Saint-Jean-Cap-Ferrat Construction",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1680874261352-ed1ee3d1cf01?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Villa",
+        "caption": "Modern architecture",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1628012209120-d9db7abf7eab?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Contemporary",
+        "caption": "Contemporary design",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1670589953903-b4e2f17a70a9?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Pool",
+        "caption": "Outdoor living",
+        "category": "lifestyle"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Interior",
+        "caption": "Modern interiors",
+        "category": "property"
+      }
+    ]
+  },
+  "callToAction": {
+    "heading": "Discover Saint-Jean-Cap-Ferrat",
+    "description": "Explore new construction in Saint-Jean-Cap-Ferrat. Schedule consultation.",
+    "ctaPrimary": "Schedule Consultation",
+    "ctaSecondary": "Download Guide",
+    "contactInfo": {
+      "phone": "+33 (0)4 93 XX XX XX",
+      "email": "newconstruction@azureandstone.com",
+      "officeAddress": "French Riviera",
+      "availability": "Monday - Saturday, 9:00 - 18:00 CET"
+    }
+  },
+  "metadata": {
+    "typicalTimeline": "18-30 months",
+    "pricingInfo": "€20,000-€50,000/sqm. €8M - €50M+.",
+    "serviceArea": "Saint-Jean-Cap-Ferrat area",
+    "availability": "Monday - Saturday",
+    "emergencyAvailable": false,
+    "languagesSpoken": [
+      "English",
+      "French",
+      "Italian",
+      "German",
+      "Russian"
+    ],
+    "targetClient": "Buyers seeking Saint-Jean-Cap-Ferrat homes"
+  }
+}

@@ -1,0 +1,285 @@
+{
+  "id": "property-management-auribeau-sur-siagne",
+  "service": "Property Management",
+  "serviceSlug": "property-management",
+  "location": "Auribeau-sur-Siagne",
+  "locationSlug": "auribeau-sur-siagne",
+  "serviceNiche": "Luxury Real Estate",
+  "businessName": "Azure & Stone",
+  "seo": {
+    "pageTitle": "Property Management Auribeau-sur-Siagne | Azure & Stone Estate Care",
+    "metaDescription": "Professional luxury property management in Auribeau-sur-Siagne. Comprehensive estate care, villa maintenance, security, and concierge services for French Riviera properties.",
+    "keywords": [
+      "property management",
+      "villa maintenance",
+      "estate care",
+      "luxury property services",
+      "property concierge"
+    ],
+    "localKeywords": [
+      "property management Auribeau-sur-Siagne",
+      "villa maintenance Auribeau-sur-Siagne",
+      "estate care Auribeau-sur-Siagne",
+      "Auribeau-sur-Siagne property services"
+    ],
+    "ogImage": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c",
+    "schema": "Service"
+  },
+  "hero": {
+    "headline": "Premier Property Management in Auribeau-sur-Siagne",
+    "subheadline": "Comprehensive estate care preserving the value and beauty of your French Riviera investment",
+    "backgroundImage": {
+      "url": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c",
+      "alt": "Luxury villa in Auribeau-sur-Siagne with professional property management",
+      "caption": "Impeccably maintained Auribeau-sur-Siagne estate under Azure & Stone care"
+    },
+    "ctaPrimary": "Request Management Proposal",
+    "ctaSecondary": "View Services & Pricing"
+  },
+  "introduction": {
+    "heading": "Dedicated Property Management for Auribeau-sur-Siagne Estates",
+    "description": "Your Auribeau-sur-Siagne property represents a significant investment in one of the French Riviera's most desirable locations. Whether you reside abroad, divide your time between multiple residences, or simply prefer professional oversight, Azure & Stone provides comprehensive property management services that preserve and enhance your estate's value, beauty, and security.\n\nWe understand Auribeau-sur-Siagne's unique character and the specific requirements of luxury properties in this prestigious area. Our bespoke management approach combines meticulous attention to detail with deep local expertise, ensuring your property remains in pristine condition year-round.\n\nOur dedicated team serves as your trusted representatives in Auribeau-sur-Siagne, coordinating everything from routine maintenance and landscaping to emergency repairs and rental management. We treat every property as if it were our own, providing the peace of mind that comes from knowing your French Riviera home is expertly cared for.",
+    "shortDescription": "Comprehensive property management for luxury Auribeau-sur-Siagne estates including maintenance, security, concierge services, and rental management for discerning owners."
+  },
+  "benefits": {
+    "heading": "Why Choose Azure & Stone for Auribeau-sur-Siagne Property Management",
+    "benefitsList": [
+      {
+        "title": "Local Expertise & Trusted Network",
+        "description": "Years of experience managing properties throughout Auribeau-sur-Siagne and the French Riviera means we have established relationships with the best local tradespeople, gardeners, pool specialists, and service providers who understand luxury property standards.",
+        "icon": "network"
+      },
+      {
+        "title": "Proactive Maintenance & Inspections",
+        "description": "Regular property inspections identify potential issues before they become costly problems. We schedule preventive maintenance, monitor seasonal requirements, and maintain detailed records of all work performed on your estate.",
+        "icon": "shield-check"
+      },
+      {
+        "title": "Complete Security & Monitoring",
+        "description": "Your property's security is paramount. We provide alarm system monitoring, regular security checks, key holding services, and immediate response to any alerts, ensuring your Auribeau-sur-Siagne property remains protected.",
+        "icon": "security"
+      },
+      {
+        "title": "Pool, Garden & Grounds Care",
+        "description": "Mediterranean properties require specialized care. We coordinate professional pool maintenance, seasonal garden work, irrigation management, and landscaping to ensure your grounds remain beautiful throughout the year.",
+        "icon": "leaf"
+      },
+      {
+        "title": "Rental Management Services",
+        "description": "Generate income when not in residence with our full rental management including marketing, guest screening, property preparation, concierge services, and post-rental cleaning and inspection.",
+        "icon": "key-handover"
+      },
+      {
+        "title": "Transparent Reporting & Communication",
+        "description": "Receive regular property reports with photos, detailed accounting of expenses, and immediate notification of any issues. Our multilingual team is always available to address your questions.",
+        "icon": "document-report"
+      }
+    ]
+  },
+  "process": {
+    "heading": "Our Comprehensive Property Management Process",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Property Assessment & Custom Plan",
+        "description": "We conduct a thorough inspection of your Auribeau-sur-Siagne property to understand its specific requirements. Together, we develop a customized management plan tailored to your property type, usage patterns, and priorities.",
+        "icon": "clipboard-check",
+        "timeline": "Initial consultation"
+      },
+      {
+        "step": 2,
+        "title": "System Setup & Documentation",
+        "description": "We create comprehensive property documentation including system inventories, service provider contacts, maintenance schedules, and emergency procedures. You receive secure access to our property management portal.",
+        "icon": "database",
+        "timeline": "First week"
+      },
+      {
+        "step": 3,
+        "title": "Regular Inspections & Maintenance",
+        "description": "Our team conducts regular property visits based on your service level. We inspect all systems, monitor for issues, coordinate scheduled maintenance, and ensure security. After each visit, you receive a detailed report with photos.",
+        "icon": "calendar-check",
+        "timeline": "Ongoing scheduled visits"
+      },
+      {
+        "step": 4,
+        "title": "Seasonal Property Preparation",
+        "description": "Before your arrivals, we prepare your Auribeau-sur-Siagne property to perfection. This includes deep cleaning, restocking supplies, activating systems, fresh flowers, and ensuring everything is exactly as you wish.",
+        "icon": "home-heart",
+        "timeline": "Before each arrival"
+      },
+      {
+        "step": 5,
+        "title": "Issue Management & Emergency Response",
+        "description": "Our 24/7 emergency line ensures rapid intervention for urgent situations. We coordinate repairs, supervise contractors, and keep you informed throughout the resolution process.",
+        "icon": "alert-circle",
+        "timeline": "24/7 availability"
+      },
+      {
+        "step": 6,
+        "title": "Financial Management & Reporting",
+        "description": "We handle all property-related payments, maintain detailed expense records, and provide monthly financial reports with receipts and invoices for complete transparency.",
+        "icon": "calculator",
+        "timeline": "Monthly reporting"
+      }
+    ]
+  },
+  "expertise": {
+    "heading": "Trusted Property Management Expertise in Auribeau-sur-Siagne",
+    "qualifications": [
+      "Fully Insured Property Management Services",
+      "Member of FNAIM Property Management Division",
+      "Local French Riviera Team",
+      "Multilingual Client Services (English, French, Italian, German, Russian)"
+    ],
+    "yearsExperience": "12+ years managing French Riviera luxury properties",
+    "propertiesSold": "50+ properties under active management",
+    "clientSatisfaction": "98% client retention rate"
+  },
+  "locationInsights": {
+    "heading": "Property Management in Auribeau-sur-Siagne",
+    "description": "Auribeau-sur-Siagne properties present unique management considerations specific to this prestigious French Riviera location. From historic architecture requiring specialized care to modern villas with advanced technology systems, we understand the diverse property types and their specific needs.\n\nThe Mediterranean climate requires year-round attention to pools, irrigation systems, and building maintenance. Properties with extensive grounds need coordination of specialized gardeners, pool technicians, and landscape professionals familiar with local regulations.\n\nMany Auribeau-sur-Siagne property owners are international residents who rely on comprehensive management services. We provide the detailed oversight and multilingual communication that ensures peace of mind across continents and time zones.",
+    "highlights": [
+      "Experience with diverse property types in Auribeau-sur-Siagne",
+      "Network of qualified French-certified tradespeople",
+      "Understanding of local building regulations and commune requirements",
+      "Specialized care for waterfront and hillside properties",
+      "Coordination with property owners' associations",
+      "Management expertise for international ownership structures",
+      "Multilingual communication for global property owners",
+      "24/7 emergency response throughout French Riviera"
+    ],
+    "averagePropertyPrices": "Management fees from €200-€1,500/month depending on property size and service level",
+    "marketTrends": "Growing demand for professional management as international ownership increases"
+  },
+  "testimonials": [
+    {
+      "quote": "Azure & Stone's property management has been exceptional. Our Auribeau-sur-Siagne villa is always perfect when we arrive, and we have complete confidence in their oversight during our absence. The team is professional, responsive, and trustworthy.",
+      "author": "International Property Owner",
+      "location": "London, UK",
+      "service": "Property Management",
+      "rating": 5
+    },
+    {
+      "quote": "The proactive approach prevented several potential issues. Regular inspections and maintenance keep our property in excellent condition. The monthly reports are detailed and the communication is excellent.",
+      "author": "Private Client",
+      "location": "Geneva, Switzerland",
+      "service": "Property Management",
+      "rating": 5
+    },
+    {
+      "quote": "We rely on Azure & Stone for complete property management including rental coordination. Their professional approach ensures our property generates income while being impeccably maintained. Highly recommended for Auribeau-sur-Siagne properties.",
+      "author": "Property Investor",
+      "location": "New York, USA",
+      "service": "Property Management",
+      "rating": 5
+    }
+  ],
+  "faq": {
+    "heading": "Property Management FAQs for Auribeau-sur-Siagne",
+    "questions": [
+      {
+        "question": "What property management services do you offer in Auribeau-sur-Siagne?",
+        "answer": "We offer comprehensive services including regular property inspections, maintenance coordination, pool and garden care, security monitoring, key holding, utility management, pre-arrival preparation, emergency response, and optional rental management. All services are customized to your property's specific needs."
+      },
+      {
+        "question": "How often will you visit my Auribeau-sur-Siagne property?",
+        "answer": "Visit frequency depends on your selected service level and property requirements. Standard packages include weekly, bi-weekly, or monthly visits. Properties that are rented or have specific security needs may receive more frequent visits. We also conduct additional inspections before owner arrivals and after significant weather events."
+      },
+      {
+        "question": "How do you handle maintenance and repairs?",
+        "answer": "We have established relationships with vetted local tradespeople for all property needs. For routine work within agreed budgets, we proceed immediately and notify you afterward. For larger projects, we obtain quotes, recommend solutions, and await your approval before proceeding."
+      },
+      {
+        "question": "Can you manage my property for rental when I'm not using it?",
+        "answer": "Yes, we offer complete rental management services including marketing, guest screening, booking coordination, property preparation and cleaning, guest services, and post-rental inspections. We ensure rental activity maintains your property's condition and standards."
+      },
+      {
+        "question": "What are your management fees for Auribeau-sur-Siagne properties?",
+        "answer": "Management fees are based on property size, complexity, and service level. Basic monthly management starts from €200 for smaller properties. Larger estates typically range €500-€1,500 monthly. Rental management includes additional commission on rental income. We provide detailed quotes after assessing your property."
+      },
+      {
+        "question": "What happens in emergency situations?",
+        "answer": "We maintain a 24/7 emergency line for urgent situations like water leaks, security breaches, storm damage, or system failures. Our team responds immediately, dispatches appropriate professionals, and takes all necessary action to protect your property while keeping you informed."
+      }
+    ]
+  },
+  "relatedServices": [
+    {
+      "serviceName": "Property Search & Acquisition",
+      "serviceSlug": "property-search",
+      "shortDescription": "Looking to purchase in Auribeau-sur-Siagne? We help you find your perfect property"
+    },
+    {
+      "serviceName": "Luxury Rentals",
+      "serviceSlug": "luxury-rentals",
+      "shortDescription": "Maximize rental income with professional rental management and marketing"
+    },
+    {
+      "serviceName": "Relocation Services",
+      "serviceSlug": "relocation-services",
+      "shortDescription": "Complete support for relocating to Auribeau-sur-Siagne and the French Riviera"
+    }
+  ],
+  "gallery": {
+    "heading": "Professional Property Care in Auribeau-sur-Siagne",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c",
+        "alt": "Luxury villa in Auribeau-sur-Siagne with pool and gardens",
+        "caption": "Impeccably maintained estate under professional management",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1605367605729-b3c74565571d",
+        "alt": "Swimming pool maintenance at luxury villa",
+        "caption": "Professional pool care ensuring perfect condition year-round",
+        "category": "maintenance"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1600793732399-96544bcf47fa",
+        "alt": "Professionally maintained Mediterranean garden",
+        "caption": "Expert garden and landscape management services",
+        "category": "maintenance"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1564151433509-b1983f987580",
+        "alt": "Aerial view of luxury property with pool",
+        "caption": "Comprehensive estate oversight from our expert team",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1710330758934-865ce4e4f298",
+        "alt": "Luxury villa exterior with landscaping",
+        "caption": "Year-round property care and maintenance",
+        "category": "property"
+      }
+    ]
+  },
+  "callToAction": {
+    "heading": "Protect Your Auribeau-sur-Siagne Investment with Expert Management",
+    "description": "Your property deserves the highest level of professional care. Contact us to discuss how our comprehensive management services can preserve and enhance your Auribeau-sur-Siagne estate.",
+    "ctaPrimary": "Request Management Proposal",
+    "ctaSecondary": "Schedule Property Assessment",
+    "contactInfo": {
+      "phone": "+33 (0)4 93 XX XX XX",
+      "email": "management@azureandstone.fr",
+      "officeAddress": "French Riviera",
+      "availability": "24/7 emergency line | Office hours Monday-Saturday 9:00-18:00"
+    }
+  },
+  "metadata": {
+    "typicalTimeline": "Service begins within 1 week of agreement",
+    "pricingInfo": "Monthly management fees from €200-€1,500 depending on property and services. Rental management includes commission on rental income. Custom quotes provided after property assessment.",
+    "serviceArea": "Auribeau-sur-Siagne and surrounding French Riviera locations",
+    "availability": "24/7 emergency response | Regular office hours for non-urgent matters",
+    "emergencyAvailable": true,
+    "languagesSpoken": [
+      "English",
+      "French",
+      "Italian",
+      "German",
+      "Russian"
+    ],
+    "targetClient": "Non-resident luxury property owners, busy professionals, investors, seasonal residents"
+  }
+}

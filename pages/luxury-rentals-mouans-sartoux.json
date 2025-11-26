@@ -1,0 +1,250 @@
+{
+  "id": "luxury-rentals-mouans-sartoux",
+  "service": "Luxury Rentals",
+  "serviceSlug": "luxury-rentals",
+  "location": "Mouans-Sartoux",
+  "locationSlug": "mouans-sartoux",
+  "serviceNiche": "Luxury Real Estate",
+  "businessName": "Azure & Stone",
+  "seo": {
+    "pageTitle": "Luxury Villa Rentals in Mouans-Sartoux | Azure & Stone",
+    "metaDescription": "Exceptional luxury villa and apartment rentals in Mouans-Sartoux. Family-friendly town with organic farming heritage. Seasonal and long-term properties with concierge service.",
+    "keywords": [
+      "luxury rentals Mouans-Sartoux",
+      "Mouans-Sartoux villa rental",
+      "French Riviera rental",
+      "Mouans-Sartoux seasonal rental"
+    ],
+    "localKeywords": [
+      "Mouans-Sartoux luxury accommodation",
+      "villa rental Mouans-Sartoux",
+      "Mouans-Sartoux vacation property"
+    ],
+    "ogImage": "https://images.unsplash.com/photo-1682377521524-14869f775f1c?ixlib=rb-4.0.3&w=1920&q=80",
+    "schema": "Service"
+  },
+  "hero": {
+    "headline": "Exceptional Luxury Rentals in Mouans-Sartoux",
+    "subheadline": "Curated villas and properties in Mouans-Sartoux's finest locations",
+    "backgroundImage": {
+      "url": "https://images.unsplash.com/photo-1682377521524-14869f775f1c?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Luxury rental property in Mouans-Sartoux",
+      "caption": "Exclusive Mouans-Sartoux rental with premium amenities"
+    },
+    "ctaPrimary": "View Available Rentals",
+    "ctaSecondary": "Request Property Recommendations"
+  },
+  "introduction": {
+    "heading": "Discover Luxury Living in Mouans-Sartoux",
+    "description": "Experience the unique charm of Mouans-Sartoux through our carefully curated rental portfolio. Family-friendly town with organic farming heritage, this exceptional French Riviera location offers discerning guests a perfect blend of Mediterranean lifestyle and luxury comfort.\n\nOur Mouans-Sartoux rentals feature impeccable presentation, prime locations, and comprehensive amenities ensuring an unforgettable stay. Whether seeking seasonal vacation property or long-term accommodation, we provide access to the area's finest residences with full concierge support.\n\nFrom arrival to departure, our bespoke rental service ensures every detail reflects the quality and attention expected by international guests choosing the French Riviera for their temporary home.",
+    "shortDescription": "Curated luxury villa and apartment rentals in Mouans-Sartoux with comprehensive concierge service and local expertise."
+  },
+  "benefits": {
+    "heading": "The Azure & Stone Mouans-Sartoux Experience",
+    "benefitsList": [
+      {
+        "title": "Exceptional Property Selection",
+        "description": "Every Mouans-Sartoux property personally vetted for quality, location, and presentation. We only represent residences meeting our exacting luxury standards.",
+        "icon": "diamond"
+      },
+      {
+        "title": "Prime Mouans-Sartoux Locations",
+        "description": "Properties showcasing the best of Mouans-Sartoux: Family atmosphere, Organic focus. Location carefully selected for your lifestyle needs.",
+        "icon": "location"
+      },
+      {
+        "title": "Full Concierge Services",
+        "description": "Access to our lifestyle concierge for restaurant reservations, private chefs, activities, and all services enhancing your French Riviera stay.",
+        "icon": "concierge-bell"
+      },
+      {
+        "title": "Flexible Rental Terms",
+        "description": "Seasonal vacation rentals and long-term accommodation available with transparent pricing and professional service.",
+        "icon": "calendar"
+      },
+      {
+        "title": "Local Expertise",
+        "description": "Deep knowledge of Mouans-Sartoux ensuring you discover the area's hidden gems, best restaurants, and authentic experiences.",
+        "icon": "star"
+      }
+    ]
+  },
+  "process": {
+    "heading": "How Our Rental Service Works",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Discuss Your Requirements",
+        "description": "Share your Mouans-Sartoux plans - dates, group size, preferences. We identify perfect properties matching your needs.",
+        "icon": "chat",
+        "timeline": "Initial conversation"
+      },
+      {
+        "step": 2,
+        "title": "Curated Selection",
+        "description": "Carefully selected properties with professional photography, virtual tours, and honest assessments.",
+        "icon": "portfolio",
+        "timeline": "Within 24-48 hours"
+      },
+      {
+        "step": 3,
+        "title": "Property Viewing",
+        "description": "Private viewings or detailed virtual tours helping you make informed decisions.",
+        "icon": "video",
+        "timeline": "As needed"
+      },
+      {
+        "step": 4,
+        "title": "Reservation",
+        "description": "Professional rental agreement, secure payments, complete transparency.",
+        "icon": "document-sign",
+        "timeline": "1-3 days"
+      },
+      {
+        "step": 5,
+        "title": "Pre-Arrival",
+        "description": "Property preparation, welcome provisions, comprehensive information for your arrival.",
+        "icon": "checklist",
+        "timeline": "Week before"
+      },
+      {
+        "step": 6,
+        "title": "Concierge Support",
+        "description": "Personal handover and 24/7 support throughout your stay ensuring perfect experience.",
+        "icon": "key-handover",
+        "timeline": "During stay"
+      }
+    ]
+  },
+  "expertise": {
+    "heading": "Mouans-Sartoux Rental Specialists",
+    "qualifications": [
+      "Licensed French Real Estate Agency",
+      "Specialist Mouans-Sartoux Division",
+      "Multilingual Client Services",
+      "24/7 Guest Support"
+    ],
+    "yearsExperience": "12+ years managing French Riviera luxury rentals",
+    "propertiesSold": "500+ successful rental placements annually",
+    "clientSatisfaction": "97% guest satisfaction rating"
+  },
+  "locationInsights": {
+    "heading": "Why Choose Mouans-Sartoux",
+    "description": "Mouans-Sartoux offers a distinctive French Riviera experience. Family-friendly town with organic farming heritage, the area attracts discerning guests seeking medium accommodation in an authentic setting.\n\nThe location provides excellent access to beaches, restaurants, cultural attractions, and all Côte d'Azur amenities while maintaining its unique character. Properties range from charming village residences to contemporary villas, each offering quality and comfort.\n\nWith excellent connectivity to Nice Airport, Cannes, and surrounding areas, Mouans-Sartoux serves as an ideal base for exploring the French Riviera while enjoying a more intimate, local experience.",
+    "highlights": [
+      "Family atmosphere",
+      "Organic focus",
+      "Parks",
+      "Schools",
+      "Medium luxury appeal",
+      "Excellent French Riviera location",
+      "Local authentic atmosphere"
+    ],
+    "averagePropertyPrices": "€2,000 - €20,000 per week depending on property and season",
+    "marketTrends": "Steady demand from international guests seeking authentic French Riviera experience with modern comfort."
+  },
+  "testimonials": [
+    {
+      "quote": "Our Mouans-Sartoux villa was perfect. The property exceeded expectations, the location was ideal, and Azure & Stone's service was impeccable throughout our stay.",
+      "author": "Anonymous Client",
+      "location": "International",
+      "service": "Luxury Rentals",
+      "rating": 5
+    }
+  ],
+  "faq": {
+    "heading": "Mouans-Sartoux Rental FAQs",
+    "questions": [
+      {
+        "question": "What makes Mouans-Sartoux special for rentals?",
+        "answer": "Mouans-Sartoux offers family-friendly town with organic farming heritage. The area combines family atmosphere, organic focus making it perfect for guests seeking authentic French Riviera experience with modern luxury amenities."
+      },
+      {
+        "question": "What is included in rental prices?",
+        "answer": "Rental rates include property, linens, towels, basic utilities, and property management. Additional costs may include tourist tax, cleaning, security deposit (refundable), and specific concierge services. Complete transparency provided upfront."
+      },
+      {
+        "question": "Can you arrange concierge services?",
+        "answer": "Absolutely. Our concierge arranges everything enhancing your Mouans-Sartoux stay: private chefs, restaurant reservations, activities, transfers, and all services ensuring exceptional experience."
+      },
+      {
+        "question": "How close is Mouans-Sartoux to main attractions?",
+        "answer": "Mouans-Sartoux provides excellent access to French Riviera attractions while maintaining local charm. Nice Airport, Cannes, beaches, and cultural sites are easily accessible, making it ideal base for exploration."
+      }
+    ]
+  },
+  "relatedServices": [
+    {
+      "serviceName": "Property Search & Acquisition",
+      "serviceSlug": "property-search",
+      "shortDescription": "Love Mouans-Sartoux? We can help you find your perfect property to purchase"
+    },
+    {
+      "serviceName": "Lifestyle Concierge",
+      "serviceSlug": "lifestyle-concierge",
+      "shortDescription": "Bespoke concierge services enhancing your French Riviera experience"
+    },
+    {
+      "serviceName": "Relocation Services",
+      "serviceSlug": "relocation-services",
+      "shortDescription": "Comprehensive support for relocating to Mouans-Sartoux and the French Riviera"
+    }
+  ],
+  "gallery": {
+    "heading": "Featured Mouans-Sartoux Properties",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1758794580187-fe31bac5eaae?ixlib=rb-4.0.3&w=1920&q=80",
+        "alt": "Luxury villa Mouans-Sartoux",
+        "caption": "Exceptional Mouans-Sartoux rental property",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1715191904112-4a5d9c3089fa?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Mouans-Sartoux location",
+        "caption": "Beautiful Mouans-Sartoux setting",
+        "category": "location"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1761828122922-5a839ada5b76?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Villa interior Mouans-Sartoux",
+        "caption": "Elegant interiors with modern amenities",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1682377521597-1d6e5a7ab8ee?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Mouans-Sartoux lifestyle",
+        "caption": "French Riviera lifestyle in Mouans-Sartoux",
+        "category": "lifestyle"
+      }
+    ]
+  },
+  "callToAction": {
+    "heading": "Find Your Perfect Mouans-Sartoux Rental",
+    "description": "Explore our collection of luxury properties in Mouans-Sartoux. Contact specialists to discover available rentals.",
+    "ctaPrimary": "View Available Properties",
+    "ctaSecondary": "Speak with Mouans-Sartoux Specialist",
+    "contactInfo": {
+      "phone": "+33 (0)4 93 XX XX XX",
+      "email": "rentals@azureandstone.com",
+      "officeAddress": "Mouans-Sartoux, French Riviera",
+      "availability": "Monday - Sunday, 9:00 - 20:00 CET (24/7 emergency support)"
+    }
+  },
+  "metadata": {
+    "typicalTimeline": "Bookings confirmed within 24-48 hours",
+    "pricingInfo": "Seasonal rentals from €2,000/week. Long-term options available with preferential rates.",
+    "serviceArea": "Mouans-Sartoux and surrounding areas",
+    "availability": "Year-round availability with 24/7 emergency support during stays",
+    "emergencyAvailable": true,
+    "languagesSpoken": [
+      "English",
+      "French",
+      "Italian",
+      "Russian",
+      "German",
+      "Spanish"
+    ],
+    "targetClient": "Discerning travelers, seasonal residents, families, executives seeking French Riviera luxury"
+  }
+}

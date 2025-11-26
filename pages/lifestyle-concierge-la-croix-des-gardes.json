@@ -1,0 +1,227 @@
+{
+  "id": "lifestyle-concierge-la-croix-des-gardes",
+  "service": "Lifestyle Concierge",
+  "serviceSlug": "lifestyle-concierge",
+  "location": "La Croix des Gardes",
+  "locationSlug": "la-croix-des-gardes",
+  "serviceNiche": "Luxury Real Estate",
+  "businessName": "Azure & Stone",
+  "seo": {
+    "pageTitle": "Lifestyle Concierge La Croix des Gardes | Azure & Stone",
+    "metaDescription": "Exclusive lifestyle concierge in La Croix des Gardes. natural park, classic villas, tranquility. Bespoke French Riviera services.",
+    "keywords": [
+      "lifestyle concierge",
+      "La Croix des Gardes services",
+      "luxury concierge",
+      "French Riviera"
+    ],
+    "localKeywords": [
+      "La Croix des Gardes concierge",
+      "concierge services La Croix des Gardes",
+      "luxury La Croix des Gardes"
+    ],
+    "ogImage": "https://images.unsplash.com/photo-1562281302-809108fd533c?ixlib=rb-4.0.3&w=1200&q=80",
+    "schema": "Service"
+  },
+  "hero": {
+    "headline": "Bespoke Lifestyle Concierge in La Croix des Gardes",
+    "subheadline": "Seamless luxury living with natural park, classic villas, tranquility",
+    "backgroundImage": {
+      "url": "https://images.unsplash.com/photo-1569263979104-865ab7cd8d13?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Luxury lifestyle in La Croix des Gardes",
+      "caption": "Experience La Croix des Gardes at its finest"
+    },
+    "ctaPrimary": "Explore Services",
+    "ctaSecondary": "Contact Concierge"
+  },
+  "introduction": {
+    "heading": "Your Gateway to La Croix des Gardes's Finest Experiences",
+    "description": "La Croix des Gardes offers a distinctive French Riviera lifestyle characterized by protected forest, Provençal homes, greenery. Our lifestyle concierge service provides seamless access to the finest experiences, trusted services, and exclusive opportunities that make La Croix des Gardes special. Whether you're a resident, seasonal visitor, or new to the area, our dedicated team handles every detail with discretion and expertise.\n\nFrom restaurant reservations and yacht charters to household staff sourcing and event access, we curate experiences that elevate your La Croix des Gardes lifestyle. With deep local connections and years of expertise serving discerning clients, we don't just provide services—we create extraordinary moments.\n\nOur multilingual team understands international expectations and delivers white-glove service tailored to your unique needs. Located 1km from Croisette, La Croix des Gardes provides ideal access to the entire French Riviera, and we facilitate seamless exploration of this exceptional region.",
+    "shortDescription": "Bespoke lifestyle concierge in La Croix des Gardes providing exclusive access to luxury services, experiences, and seamless living on the French Riviera."
+  },
+  "benefits": {
+    "heading": "Concierge Services in La Croix des Gardes",
+    "benefitsList": [
+      {
+        "title": "Restaurant & Dining Access",
+        "description": "Secure reservations at the finest restaurants in La Croix des Gardes and throughout the French Riviera, from Michelin-starred establishments to hidden local gems.",
+        "icon": "restaurant"
+      },
+      {
+        "title": "Yacht & Transportation",
+        "description": "Private yacht charters, helicopter transfers, chauffeur services, and luxury vehicle rentals coordinated seamlessly.",
+        "icon": "yacht"
+      },
+      {
+        "title": "Household Services",
+        "description": "Connect with vetted private chefs, housekeepers, nannies, gardeners, and maintenance professionals.",
+        "icon": "home"
+      },
+      {
+        "title": "Event & Entertainment",
+        "description": "VIP access to Cannes Film Festival, Monaco Grand Prix, cultural events, private concerts, and exclusive gatherings.",
+        "icon": "ticket"
+      },
+      {
+        "title": "Lifestyle Experiences",
+        "description": "Golf bookings, spa reservations, wine tastings, private tours, shopping assistance, and bespoke activities.",
+        "icon": "concierge-bell"
+      }
+    ]
+  },
+  "process": {
+    "heading": "How Our Concierge Service Works",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Personal Consultation",
+        "description": "We learn your lifestyle, preferences, and needs to create a tailored service approach.",
+        "icon": "consultation",
+        "timeline": "Initial meeting"
+      },
+      {
+        "step": 2,
+        "title": "Bespoke Planning",
+        "description": "Customized service plan based on your requirements, from ongoing support to ad-hoc requests.",
+        "icon": "planning",
+        "timeline": "Customized"
+      },
+      {
+        "step": 3,
+        "title": "Seamless Execution",
+        "description": "Contact us anytime. We handle all arrangements, confirmations, and coordination.",
+        "icon": "execution",
+        "timeline": "24-48 hours"
+      },
+      {
+        "step": 4,
+        "title": "Quality Assurance",
+        "description": "Ongoing relationship management ensuring consistent excellence and your complete satisfaction.",
+        "icon": "feedback",
+        "timeline": "Continuous"
+      }
+    ]
+  },
+  "expertise": {
+    "heading": "Trusted Expertise in La Croix des Gardes",
+    "qualifications": [
+      "Established French Riviera concierge network",
+      "Multilingual team (English, French, Italian, German, Russian)",
+      "Verified premium service provider network",
+      "Years of experience serving discerning clients"
+    ],
+    "yearsExperience": "10+ years serving French Riviera residents",
+    "clientSatisfaction": "98% client satisfaction rating"
+  },
+  "locationInsights": {
+    "heading": "Discover La Croix des Gardes's Unique Character",
+    "description": "La Croix des Gardes is distinguished by its protected forest, Provençal homes, greenery. Located 1km from Croisette, the area provides an ideal balance of tranquility and accessibility to the French Riviera's coastal attractions and cultural offerings.\n\nResidents and visitors appreciate La Croix des Gardes's combination of natural park, classic villas, tranquility, creating a lifestyle that captures the essence of sophisticated Mediterranean living. Our concierge service helps you discover and fully enjoy all these advantages, from local hidden gems to exclusive regional experiences.\n\nWhether you're seeking daily convenience, special occasion planning, or comprehensive lifestyle support, we provide the insider knowledge and established connections that make La Croix des Gardes living exceptional.",
+    "highlights": [
+      "protected forest, Provençal homes, greenery",
+      "natural park, classic villas, tranquility",
+      "Proximity to Cannes beaches and amenities",
+      "Access to world-class dining and entertainment",
+      "20-30 minutes to Nice Airport",
+      "International schools nearby",
+      "Year-round Mediterranean climate"
+    ]
+  },
+  "testimonials": [
+    {
+      "quote": "The concierge team's knowledge of La Croix des Gardes and the broader Riviera is exceptional. Every request is handled with professionalism and genuine care. Invaluable service.",
+      "author": "Anonymous Client",
+      "location": "International",
+      "service": "Lifestyle Concierge",
+      "rating": 5
+    }
+  ],
+  "faq": {
+    "heading": "Lifestyle Concierge FAQs",
+    "questions": [
+      {
+        "question": "What types of services can you arrange?",
+        "answer": "Virtually anything enhancing your La Croix des Gardes lifestyle: restaurant reservations, yacht charters, household staff, event access, golf bookings, spa services, shopping assistance, property care, travel arrangements, and bespoke experiences. Contact us with any request."
+      },
+      {
+        "question": "How quickly can you fulfill requests?",
+        "answer": "Simple bookings often within hours. Complex arrangements 24-48 hours. Time-sensitive requests prioritized. We always communicate realistic timelines upfront."
+      },
+      {
+        "question": "What are your fees?",
+        "answer": "Flexible packages: annual retainers, monthly subscriptions, or pay-per-request. Pricing depends on service level and frequency. Contact us for personalized, transparent pricing."
+      },
+      {
+        "question": "Do you serve the broader French Riviera?",
+        "answer": "Yes. While based in La Croix des Gardes, our services extend throughout the entire French Riviera including Cannes, Monaco, Nice, Antibes, and beyond."
+      }
+    ]
+  },
+  "relatedServices": [
+    {
+      "serviceName": "Property Search & Acquisition",
+      "serviceSlug": "property-search",
+      "shortDescription": "Find your perfect La Croix des Gardes property"
+    },
+    {
+      "serviceName": "Property Management",
+      "serviceSlug": "property-management",
+      "shortDescription": "Professional estate management for La Croix des Gardes properties"
+    }
+  ],
+  "gallery": {
+    "heading": "La Croix des Gardes Lifestyle",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1569263979104-865ab7cd8d13?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Luxury yacht French Riviera",
+        "caption": "Private yacht experiences",
+        "category": "lifestyle"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Fine dining experience",
+        "caption": "Exclusive restaurant access",
+        "category": "lifestyle"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1559329007-40df8a9345d8?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Elegant dining",
+        "caption": "Riviera's finest dining",
+        "category": "lifestyle"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1528154291023-a6525fabe5b4?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Aerial yacht view",
+        "caption": "Curated maritime experiences",
+        "category": "lifestyle"
+      }
+    ]
+  },
+  "callToAction": {
+    "heading": "Elevate Your La Croix des Gardes Lifestyle",
+    "description": "Experience seamless luxury living in La Croix des Gardes. Contact our concierge team to discuss how we can enhance your French Riviera experience.",
+    "ctaPrimary": "Contact Concierge",
+    "ctaSecondary": "Schedule Consultation",
+    "contactInfo": {
+      "phone": "+33 (0)4 93 XX XX XX",
+      "email": "concierge@azureandstone.com",
+      "officeAddress": "La Croix des Gardes, French Riviera",
+      "availability": "Monday - Saturday, 9:00 - 20:00 CET"
+    }
+  },
+  "metadata": {
+    "typicalTimeline": "24-48 hours for most requests",
+    "pricingInfo": "Flexible packages: retainers, subscriptions, or pay-per-request",
+    "serviceArea": "La Croix des Gardes and entire French Riviera",
+    "availability": "Monday-Saturday 9:00-20:00; 24/7 for retainer clients",
+    "emergencyAvailable": true,
+    "languagesSpoken": [
+      "English",
+      "French",
+      "Italian",
+      "German",
+      "Russian"
+    ],
+    "targetClient": "La Croix des Gardes residents and visitors seeking luxury lifestyle support"
+  }
+}

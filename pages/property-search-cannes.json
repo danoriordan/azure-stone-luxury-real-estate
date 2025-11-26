@@ -1,0 +1,257 @@
+{
+  "id": "property-search-cannes",
+  "service": "Property Search & Acquisition",
+  "serviceSlug": "property-search",
+  "location": "Cannes",
+  "locationSlug": "cannes",
+  "serviceNiche": "Luxury Real Estate",
+  "businessName": "Azure & Stone",
+  "seo": {
+    "pageTitle": "Luxury Property Search in Cannes | Azure & Stone",
+    "metaDescription": "Find your dream property in Cannes. Expert access to La Croisette apartments, Californie villas, and Super Cannes estates. Bespoke search service.",
+    "keywords": ["luxury property search", "Cannes real estate", "La Croisette apartments", "Cannes villas", "French Riviera property"],
+    "localKeywords": ["Cannes luxury homes", "property search Cannes", "La Croisette real estate", "Cannes Film Festival property", "homes in Cannes"],
+    "ogImage": "https://images.unsplash.com/photo-1763114298920-eaac2534e739?ixlib=rb-4.0.3&w=1200&q=80",
+    "schema": "Service"
+  },
+  "hero": {
+    "headline": "Discover Glamorous Cannes Living",
+    "subheadline": "Exclusive property search on the world's most celebrated coastline",
+    "backgroundImage": {
+      "url": "https://images.unsplash.com/photo-1763114298920-eaac2534e739?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Luxury Cannes mansion with ornate facade",
+      "caption": "Prestigious Cannes residence steps from La Croisette"
+    },
+    "ctaPrimary": "Schedule Private Consultation",
+    "ctaSecondary": "View Cannes Properties"
+  },
+  "introduction": {
+    "heading": "Exceptional Property Search Services in Cannes",
+    "description": "Cannes embodies the pinnacle of French Riviera glamour—from the legendary Croisette promenade to the exclusive hillside neighborhoods of Californie and Super Cannes. At Azure & Stone, we specialize in connecting discerning buyers with Cannes' most exceptional properties, whether you seek a Belle Époque apartment with Mediterranean views or a contemporary villa overlooking the bay.\n\nOur intimate knowledge of Cannes' diverse neighborhoods—from beachfront luxury to hillside tranquility—enables us to match you with properties that perfectly align with your lifestyle vision. The Cannes market demands expertise in navigating Film Festival dynamics, understanding neighborhood prestige hierarchies, and accessing off-market opportunities in this highly competitive market.\n\nWith direct connections to property owners, developers, and Cannes' luxury real estate community, we provide access to exceptional residences before they reach public listings. Whether you're drawn by Cannes' cultural cachet, Mediterranean lifestyle, or investment potential, our bespoke property search service opens doors to the finest addresses on the Côte d'Azur.",
+    "shortDescription": "Expert property search in Cannes connecting buyers with La Croisette apartments, Californie estates, and exclusive residences through local expertise."
+  },
+  "benefits": {
+    "heading": "Why Choose Azure & Stone for Cannes Property Search",
+    "benefitsList": [
+      {
+        "title": "La Croisette Specialists",
+        "description": "The Croisette represents Cannes' most iconic address. We maintain relationships with building concierges, property managers, and owners, providing exclusive access to apartments and penthouses along this legendary boulevard before they reach the market.",
+        "icon": "star"
+      },
+      {
+        "title": "Hillside Neighborhood Expertise",
+        "description": "La Californie, Super Cannes, and Croix des Gardes each offer distinct character and advantages. Our expertise helps you understand which hillside location best matches your priorities for views, privacy, and proximity to amenities.",
+        "icon": "mountain"
+      },
+      {
+        "title": "Film Festival Market Knowledge",
+        "description": "The Cannes Film Festival significantly impacts the property market. We understand rental dynamics, ownership opportunities, and investment potential related to this world-famous event, helping you maximize property value.",
+        "icon": "film"
+      },
+      {
+        "title": "Waterfront Property Access",
+        "description": "Cannes waterfront properties are exceptionally scarce and highly coveted. Our network provides early notification of waterfront opportunities, from modern residences to Belle Époque treasures with private beach access.",
+        "icon": "waves"
+      },
+      {
+        "title": "International Buyer Experience",
+        "description": "Cannes attracts global buyers from every continent. Our multilingual team has extensive experience guiding international clients through French acquisition processes, currency considerations, and tax optimization for non-residents.",
+        "icon": "globe"
+      }
+    ]
+  },
+  "process": {
+    "heading": "Our Bespoke Property Search Process",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Private Consultation",
+        "description": "We begin by understanding your Cannes property vision. Whether you prioritize beachfront living, Film Festival participation, investment returns, or hillside tranquility, we create a comprehensive brief capturing your requirements and introducing you to Cannes' diverse neighborhoods.",
+        "icon": "consultation",
+        "timeline": "1-2 hours"
+      },
+      {
+        "step": 2,
+        "title": "Curated Property Selection",
+        "description": "Drawing on our extensive Cannes network, we present carefully selected properties matching your criteria. Each option includes market analysis, neighborhood insights, investment potential assessment, and our expert evaluation of its position within the competitive Cannes market.",
+        "icon": "search",
+        "timeline": "1-4 weeks"
+      },
+      {
+        "step": 3,
+        "title": "Personalized Property Tours",
+        "description": "We arrange exclusive viewings of your shortlisted properties, sharing insights into Cannes living—from beach club memberships to restaurant reservations at Le Park 45. Our local knowledge reveals opportunities and considerations unique to each Cannes neighborhood.",
+        "icon": "tour",
+        "timeline": "1-3 days"
+      },
+      {
+        "step": 4,
+        "title": "Negotiation & Offer",
+        "description": "Cannes luxury properties require sophisticated negotiation. We leverage our market expertise and seller relationships to secure optimal terms, whether negotiating with individual owners, developers, or estate representatives. Our experience consistently delivers superior outcomes.",
+        "icon": "handshake",
+        "timeline": "1-2 weeks"
+      },
+      {
+        "step": 5,
+        "title": "Due Diligence & Legal Process",
+        "description": "We coordinate all acquisition aspects, working with premier Cannes notaires, conducting comprehensive surveys, and ensuring complete legal compliance. For co-ownership properties, we review building regulations, homeowner association rules, and long-term maintenance planning.",
+        "icon": "document-check",
+        "timeline": "2-3 months"
+      },
+      {
+        "step": 6,
+        "title": "Cannes Integration & Beyond",
+        "description": "After completion, we facilitate your integration into Cannes life—from beach club memberships to concierge services. Our property management division can maintain your residence, maximize rental income during Film Festival, and ensure your Cannes property exceeds expectations year-round.",
+        "icon": "celebration",
+        "timeline": "Ongoing"
+      }
+    ]
+  },
+  "expertise": {
+    "heading": "Trusted Expertise in Cannes Real Estate",
+    "qualifications": [
+      "Registered French Real Estate Agents",
+      "Members of FNAIM (Fédération Nationale de l'Immobilier)",
+      "Cannes Luxury Market Specialists",
+      "Multilingual Team (English, French, Italian, German, Russian, Arabic)"
+    ],
+    "yearsExperience": "15+ years in French Riviera luxury real estate",
+    "propertiesSold": "200+ luxury properties successfully transacted",
+    "clientSatisfaction": "98% client satisfaction rating"
+  },
+  "locationInsights": {
+    "heading": "Why Cannes Captivates Global Buyers",
+    "description": "Cannes represents the epitome of French Riviera glamour. The legendary La Croisette boulevard, lined with palace hotels, designer boutiques, and Michelin-starred restaurants, embodies Mediterranean luxury at its finest. The Cannes Film Festival transforms the city each May into the world's cinema capital, attracting celebrities, industry professionals, and global media—driving both property values and rental opportunities.\n\nCannes' neighborhoods offer remarkable diversity. La Croisette provides beachfront sophistication with proximity to cultural events and nightlife. La Californie, the exclusive hillside district, features Belle Époque mansions and contemporary villas with panoramic Mediterranean views. Super Cannes rises even higher, offering ultimate privacy and breathtaking vistas. Le Suquet, the charming old town, provides authentic Provençal atmosphere within walking distance of beaches.\n\nThe property landscape ranges from modernist Croisette penthouses to historic Californie estates spanning multiple acres. Co-ownership buildings on La Croisette command premium prices for their location and amenities, while hillside villas offer privacy and space. With Nice Côte d'Azur Airport 30 minutes away, Cannes combines accessibility with prestige, making it irresistible to international buyers seeking the quintessential Côte d'Azur experience.",
+    "highlights": [
+      "La Croisette—2km of legendary beachfront boulevard",
+      "Cannes Film Festival—world's most prestigious cinema event",
+      "Palace hotels—Martinez, Carlton, Majestic, JW Marriott",
+      "Private beaches and exclusive beach clubs",
+      "Year-round cultural events and exhibitions",
+      "Michelin-starred dining (Park 45, La Palme d'Or)",
+      "Designer shopping from Chanel to Louis Vuitton",
+      "300+ days of Mediterranean sunshine annually"
+    ],
+    "averagePropertyPrices": "€1,500,000 - €30,000,000+ depending on location, views, and beachfront proximity",
+    "marketTrends": "Strong appreciation particularly on La Croisette and Californie; Film Festival drives exceptional rental yields; high demand from international buyers seeking prestige addresses"
+  },
+  "testimonials": [
+    {
+      "quote": "Finding a Croisette apartment seemed impossible until Azure & Stone showed us an off-market penthouse. Their Cannes connections and negotiation expertise were invaluable. We now enjoy the ultimate French Riviera lifestyle.",
+      "author": "Alexander & Natasha K.",
+      "location": "Moscow, Russia",
+      "service": "Property Search & Acquisition",
+      "rating": 5
+    },
+    {
+      "quote": "We wanted a Californie villa with sea views and Film Festival rental potential. Azure & Stone delivered a property exceeding our expectations and provided comprehensive guidance on maximizing rental income. Exceptional service.",
+      "author": "Jonathan W.",
+      "location": "Los Angeles, USA",
+      "service": "Property Search & Acquisition",
+      "rating": 5
+    },
+    {
+      "quote": "The team's knowledge of Cannes neighborhoods helped us choose Super Cannes over other areas. Their patience, expertise, and post-purchase support made the entire experience seamless and stress-free.",
+      "author": "Marie-Claire D.",
+      "location": "Geneva, Switzerland",
+      "service": "Property Search & Acquisition",
+      "rating": 5
+    }
+  ],
+  "faq": {
+    "heading": "Frequently Asked Questions About Property Search in Cannes",
+    "questions": [
+      {
+        "question": "What are the best Cannes neighborhoods for different buyer profiles?",
+        "answer": "La Croisette suits buyers prioritizing beachfront lifestyle, cultural events, and walkability to restaurants and shopping—ideal for pied-à-terre or Film Festival rentals. La Californie attracts those seeking hillside tranquility with sea views, larger properties, and historic Belle Époque architecture. Super Cannes offers ultimate privacy with dramatic panoramas, perfect for primary residences. Le Suquet provides authentic charm and more accessible pricing. Your lifestyle priorities, budget, and usage patterns determine the ideal neighborhood—we guide you through these nuances."
+      },
+      {
+        "question": "How does the Cannes Film Festival impact property values and rentals?",
+        "answer": "The Cannes Film Festival significantly influences the property market. Croisette apartments can generate one month's annual rental income during the two-week Festival period, with some properties commanding €20,000-€100,000+ per week depending on size and location. This rental potential increases property values, particularly for apartments with festival views. However, Festival rentals require professional management, and some co-ownership buildings restrict short-term rentals. We help you understand Festival dynamics to maximize investment returns while complying with regulations."
+      },
+      {
+        "question": "What are the challenges of buying property on La Croisette?",
+        "answer": "La Croisette properties are exceptionally scarce—most buildings were constructed in the Belle Époque or mid-20th century, with limited turnover. Competition is intense, prices are premium, and off-market opportunities are essential. Co-ownership buildings have strict regulations, homeowner fees can be substantial (€10,000-€50,000+ annually for palace buildings), and some buildings restrict rentals. Renovations require co-ownership approval and can be complex. However, La Croisette represents the pinnacle of Cannes prestige—our expertise navigates these challenges to secure exceptional properties."
+      },
+      {
+        "question": "Is Cannes a good investment compared to other French Riviera locations?",
+        "answer": "Cannes offers strong investment potential due to brand recognition, Film Festival prominence, and consistent international demand. Rental yields can be exceptional, particularly during Festival and summer high season. Capital appreciation has been steady, especially for premier addresses. However, Cannes commands premium pricing compared to Valbonne or inland areas. Investment success depends on property type, location within Cannes, and your strategy (rental income vs. capital appreciation). We provide detailed investment analysis comparing Cannes to alternative French Riviera locations."
+      },
+      {
+        "question": "Can foreign buyers easily purchase property in Cannes?",
+        "answer": "Yes, France has no restrictions on foreign property ownership. Cannes attracts buyers worldwide—our multilingual team routinely assists international clients. Key considerations include French notaire processes (different from other countries), currency exchange timing, French mortgage options for non-residents, and tax implications. Many international buyers establish French legal entities (SCI) for property ownership to optimize taxes and succession planning. We coordinate with specialized notaires, international banks, and tax advisors to ensure seamless acquisition regardless of your nationality or residence."
+      },
+      {
+        "question": "What ongoing costs should I budget for a Cannes property?",
+        "answer": "Beyond purchase price and notaire fees, budget for annual property tax (taxe foncière—varies by property value), homeowner fees for co-ownership buildings (€5,000-€50,000+ for Croisette buildings with concierge and maintenance), utilities, property insurance, and potentially property management if not resident (typically 8-12% of rental income). Croisette apartments may have beach club membership costs. Hillside villas require garden and pool maintenance (€5,000-€15,000+ annually). We provide comprehensive cost projections during consultation to ensure complete transparency."
+      }
+    ]
+  },
+  "relatedServices": [
+    {
+      "serviceName": "Off-Market Properties",
+      "serviceSlug": "off-market-properties",
+      "shortDescription": "Exclusive access to Croisette apartments and Californie villas before they reach the public market"
+    },
+    {
+      "serviceName": "Luxury Rentals",
+      "serviceSlug": "luxury-rentals",
+      "shortDescription": "Maximize Film Festival and seasonal rental income through our professional rental management"
+    },
+    {
+      "serviceName": "Investment Advisory",
+      "serviceSlug": "investment-advisory",
+      "shortDescription": "Strategic guidance on Cannes property investment and rental yield optimization"
+    }
+  ],
+  "gallery": {
+    "heading": "Cannes Property Portfolio",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1763114298920-eaac2534e739?ixlib=rb-4.0.3&w=1920&q=80",
+        "alt": "Palatial Cannes mansion with ornate facade",
+        "caption": "Belle Époque elegance in Cannes La Californie",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1763506353469-b4dafe8feb9f?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Luxurious villa interior with fountain view",
+        "caption": "Sophisticated Cannes living with Mediterranean vistas",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1757439402268-1da284675170?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Illuminated pool at luxury villa",
+        "caption": "Super Cannes villa with infinity pool",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1763505972543-801354be1e5f?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Elegant courtyard with ornate architecture",
+        "caption": "Historic Cannes estate with private gardens",
+        "category": "lifestyle"
+      }
+    ]
+  },
+  "callToAction": {
+    "heading": "Begin Your Cannes Property Search Today",
+    "description": "Discover Croisette apartments, Californie villas, and exclusive residences in Cannes. Schedule a private consultation with our Cannes specialists.",
+    "ctaPrimary": "Schedule Private Consultation",
+    "ctaSecondary": "Download Cannes Market Guide",
+    "contactInfo": {
+      "phone": "+33 (0)4 93 XX XX XX",
+      "email": "cannes@azureandstone.com",
+      "officeAddress": "Cannes, French Riviera",
+      "availability": "Monday - Saturday, 9:00 - 18:00 CET"
+    }
+  },
+  "metadata": {
+    "typicalTimeline": "2-6 months from initial consultation to completion",
+    "pricingInfo": "Our property search service is complimentary when you purchase through Azure & Stone. Commission paid by the seller as per French market practice.",
+    "serviceArea": "Cannes, La Croisette, La Californie, Super Cannes, Le Suquet",
+    "availability": "Available Monday-Saturday with evening and weekend appointments by arrangement",
+    "emergencyAvailable": false,
+    "languagesSpoken": ["English", "French", "Italian", "German", "Russian", "Arabic", "Spanish"],
+    "targetClient": "International buyers seeking prestige addresses, Film Festival opportunities, beachfront lifestyle, or investment properties"
+  }
+}

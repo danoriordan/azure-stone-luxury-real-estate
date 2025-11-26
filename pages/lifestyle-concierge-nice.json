@@ -1,0 +1,220 @@
+{
+  "id": "lifestyle-concierge-nice",
+  "service": "Lifestyle Concierge",
+  "serviceSlug": "lifestyle-concierge",
+  "location": "Nice",
+  "locationSlug": "nice",
+  "serviceNiche": "Luxury Real Estate",
+  "businessName": "Azure & Stone",
+  "seo": {
+    "pageTitle": "Lifestyle Concierge Nice | Exclusive Services",
+    "metaDescription": "VIP lifestyle concierge in Nice. Riviera capital, Promenade des Anglais. Bespoke luxury experiences on the French Riviera.",
+    "keywords": [
+      "lifestyle concierge",
+      "Nice",
+      "VIP services",
+      "French Riviera luxury"
+    ],
+    "localKeywords": [
+      "Nice concierge",
+      "luxury concierge Nice"
+    ],
+    "ogImage": "https://images.unsplash.com/photo-1562281302-809108fd533c?ixlib=rb-4.0.3&w=1200&q=80",
+    "schema": "Service"
+  },
+  "hero": {
+    "headline": "VIP Lifestyle Concierge in Nice",
+    "subheadline": "Experience Riviera capital, Promenade des Anglais with exclusive concierge excellence",
+    "backgroundImage": {
+      "url": "https://images.unsplash.com/photo-1569263979104-865ab7cd8d13?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Luxury Nice",
+      "caption": "Discover Nice's exceptional lifestyle"
+    },
+    "ctaPrimary": "Explore VIP Services",
+    "ctaSecondary": "Contact Concierge"
+  },
+  "introduction": {
+    "heading": "Your Gateway to Nice's Exclusive World",
+    "description": "Nice is renowned for international airport, museums, urban sophistication, creating one of the French Riviera's most distinguished addresses. This prestigious destination attracts the world's most discerning residents and visitors. Our lifestyle concierge service provides seamless access to exclusive experiences, privileged connections, and white-glove services that define luxury living in Nice.\n\nFrom securing impossible restaurant reservations to arranging private yacht charters, from sourcing exceptional household staff to coordinating VIP event access—our multilingual team delivers personalized service with the discretion and expertise discerning clients expect.\n\nPositioned 30km, Nice offers Riviera capital, Promenade des Anglais while providing excellent access to the entire French Riviera's world-class amenities.",
+    "shortDescription": "VIP concierge services in Nice providing exclusive access to the finest experiences and seamless luxury Riviera living."
+  },
+  "benefits": {
+    "heading": "Exclusive Services in Nice",
+    "benefitsList": [
+      {
+        "title": "Elite Dining Access",
+        "description": "Guaranteed reservations at Nice's finest restaurants and exclusive venues throughout the Riviera.",
+        "icon": "restaurant"
+      },
+      {
+        "title": "Private Yacht Charters",
+        "description": "Luxury yacht experiences, superyacht access, and premium maritime services.",
+        "icon": "yacht"
+      },
+      {
+        "title": "Premium Household Services",
+        "description": "Exceptional private staff including chefs, housekeepers, security, and estate managers.",
+        "icon": "home"
+      },
+      {
+        "title": "VIP Event Access",
+        "description": "Exclusive entry to galas, premieres, private parties, and prestigious gatherings.",
+        "icon": "ticket"
+      },
+      {
+        "title": "Bespoke Experiences",
+        "description": "Helicopter transfers, private tours, shopping services, and tailored luxury experiences.",
+        "icon": "concierge-bell"
+      }
+    ]
+  },
+  "process": {
+    "heading": "White-Glove Service Process",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Confidential Consultation",
+        "description": "Understand your lifestyle and service expectations.",
+        "icon": "consultation",
+        "timeline": "Private meeting"
+      },
+      {
+        "step": 2,
+        "title": "Bespoke Strategy",
+        "description": "Create personalized service approach.",
+        "icon": "planning",
+        "timeline": "Tailored"
+      },
+      {
+        "step": 3,
+        "title": "Flawless Execution",
+        "description": "Arrange all services with discretion and excellence.",
+        "icon": "execution",
+        "timeline": "Immediate to 48h"
+      },
+      {
+        "step": 4,
+        "title": "Continuous Excellence",
+        "description": "Maintain privileged relationships and service quality.",
+        "icon": "support",
+        "timeline": "Ongoing"
+      }
+    ]
+  },
+  "expertise": {
+    "heading": "Nice Expertise",
+    "qualifications": [
+      "Established elite network",
+      "VIP service experience",
+      "Multilingual concierge team",
+      "Discretion guaranteed"
+    ],
+    "yearsExperience": "10+ years serving high-net-worth clients",
+    "clientSatisfaction": "99% satisfaction among premium clients"
+  },
+  "locationInsights": {
+    "heading": "Why Nice Defines Luxury",
+    "description": "Nice represents the pinnacle of French Riviera living with international airport, museums, urban sophistication. The area's prestige stems from Riviera capital, Promenade des Anglais, attracting international elite seeking the finest Mediterranean lifestyle.\n\nLocated 30km, Nice provides excellent access to regional attractions while maintaining its distinctive character and exclusive appeal.",
+    "highlights": [
+      "international airport, museums, urban sophistication",
+      "Riviera capital, Promenade des Anglais",
+      "Elite international community",
+      "World-class amenities",
+      "Privacy and security",
+      "Mediterranean excellence"
+    ]
+  },
+  "testimonials": [
+    {
+      "quote": "The concierge team's connections in Nice are exceptional. Every service arranged exceeds expectations. True VIP treatment with complete discretion.",
+      "author": "Anonymous UHNW Client",
+      "location": "International",
+      "service": "VIP Concierge",
+      "rating": 5
+    }
+  ],
+  "faq": {
+    "heading": "VIP Concierge FAQs",
+    "questions": [
+      {
+        "question": "What makes your service exclusive?",
+        "answer": "Privileged access to Nice's finest establishments, established elite relationships, proven discretion, and white-glove service standards."
+      },
+      {
+        "question": "Fee structure?",
+        "answer": "Premium retainers, bespoke packages, or per-request VIP services. Confidential pricing discussions available."
+      },
+      {
+        "question": "Response time?",
+        "answer": "Priority response within hours. Complex VIP arrangements 24-48 hours. 24/7 availability for retainer clients."
+      },
+      {
+        "question": "Coverage?",
+        "answer": "Nice, entire French Riviera, and international coordination as needed."
+      }
+    ]
+  },
+  "relatedServices": [
+    {
+      "serviceName": "Property Search",
+      "serviceSlug": "property-search",
+      "shortDescription": "Exclusive Nice properties"
+    },
+    {
+      "serviceName": "Property Management",
+      "serviceSlug": "property-management",
+      "shortDescription": "Premium Nice estate care"
+    }
+  ],
+  "gallery": {
+    "heading": "Elite Experiences",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1569263979104-865ab7cd8d13?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Superyacht",
+        "caption": "Luxury yacht access",
+        "category": "lifestyle"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Fine dining",
+        "caption": "Elite dining venues",
+        "category": "lifestyle"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1523496922380-91d5afba98a3?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Yacht",
+        "caption": "VIP maritime experiences",
+        "category": "lifestyle"
+      }
+    ]
+  },
+  "callToAction": {
+    "heading": "Experience Nice with VIP Access",
+    "description": "Contact our exclusive concierge team for privileged access and seamless luxury.",
+    "ctaPrimary": "Contact VIP Concierge",
+    "ctaSecondary": "Schedule Consultation",
+    "contactInfo": {
+      "phone": "+33 (0)4 93 XX XX XX",
+      "email": "vip@azureandstone.com",
+      "officeAddress": "Nice, French Riviera",
+      "availability": "Monday - Saturday, 9:00 - 20:00 (24/7 for premium clients)"
+    }
+  },
+  "metadata": {
+    "typicalTimeline": "Priority response: hours to 48h",
+    "pricingInfo": "Premium packages and retainers",
+    "serviceArea": "Nice and French Riviera",
+    "availability": "Extended hours; 24/7 for retainer clients",
+    "emergencyAvailable": true,
+    "languagesSpoken": [
+      "English",
+      "French",
+      "Italian",
+      "German",
+      "Russian",
+      "Arabic"
+    ],
+    "targetClient": "High-net-worth Nice residents and distinguished visitors"
+  }
+}

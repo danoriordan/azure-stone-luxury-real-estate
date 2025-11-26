@@ -1,0 +1,220 @@
+{
+  "id": "lifestyle-concierge-golfe-juan",
+  "service": "Lifestyle Concierge",
+  "serviceSlug": "lifestyle-concierge",
+  "location": "Golfe-Juan",
+  "locationSlug": "golfe-juan",
+  "serviceNiche": "Luxury Real Estate",
+  "businessName": "Azure & Stone",
+  "seo": {
+    "pageTitle": "Lifestyle Concierge Golfe-Juan | Exclusive Services",
+    "metaDescription": "VIP lifestyle concierge in Golfe-Juan. seaside resort, sandy beaches. Bespoke luxury experiences on the French Riviera.",
+    "keywords": [
+      "lifestyle concierge",
+      "Golfe-Juan",
+      "VIP services",
+      "French Riviera luxury"
+    ],
+    "localKeywords": [
+      "Golfe-Juan concierge",
+      "luxury concierge Golfe-Juan"
+    ],
+    "ogImage": "https://images.unsplash.com/photo-1562281302-809108fd533c?ixlib=rb-4.0.3&w=1200&q=80",
+    "schema": "Service"
+  },
+  "hero": {
+    "headline": "VIP Lifestyle Concierge in Golfe-Juan",
+    "subheadline": "Experience seaside resort, sandy beaches with exclusive concierge excellence",
+    "backgroundImage": {
+      "url": "https://images.unsplash.com/photo-1569263979104-865ab7cd8d13?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Luxury Golfe-Juan",
+      "caption": "Discover Golfe-Juan's exceptional lifestyle"
+    },
+    "ctaPrimary": "Explore VIP Services",
+    "ctaSecondary": "Contact Concierge"
+  },
+  "introduction": {
+    "heading": "Your Gateway to Golfe-Juan's Exclusive World",
+    "description": "Golfe-Juan is renowned for Napoleonic history, marina, beach restaurants, creating one of the French Riviera's most distinguished addresses. Our lifestyle concierge service provides seamless access to exclusive experiences, privileged connections, and white-glove services that define luxury living in Golfe-Juan.\n\nFrom securing impossible restaurant reservations to arranging private yacht charters, from sourcing exceptional household staff to coordinating VIP event access—our multilingual team delivers personalized service with the discretion and expertise discerning clients expect.\n\nPositioned 6km, Golfe-Juan offers seaside resort, sandy beaches while providing excellent access to the entire French Riviera's world-class amenities.",
+    "shortDescription": "VIP concierge services in Golfe-Juan providing exclusive access to the finest experiences and seamless luxury Riviera living."
+  },
+  "benefits": {
+    "heading": "Exclusive Services in Golfe-Juan",
+    "benefitsList": [
+      {
+        "title": "Elite Dining Access",
+        "description": "Guaranteed reservations at Golfe-Juan's finest restaurants and exclusive venues throughout the Riviera.",
+        "icon": "restaurant"
+      },
+      {
+        "title": "Private Yacht Charters",
+        "description": "Luxury yacht experiences, superyacht access, and premium maritime services.",
+        "icon": "yacht"
+      },
+      {
+        "title": "Premium Household Services",
+        "description": "Exceptional private staff including chefs, housekeepers, security, and estate managers.",
+        "icon": "home"
+      },
+      {
+        "title": "VIP Event Access",
+        "description": "Exclusive entry to galas, premieres, private parties, and prestigious gatherings.",
+        "icon": "ticket"
+      },
+      {
+        "title": "Bespoke Experiences",
+        "description": "Helicopter transfers, private tours, shopping services, and tailored luxury experiences.",
+        "icon": "concierge-bell"
+      }
+    ]
+  },
+  "process": {
+    "heading": "White-Glove Service Process",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Confidential Consultation",
+        "description": "Understand your lifestyle and service expectations.",
+        "icon": "consultation",
+        "timeline": "Private meeting"
+      },
+      {
+        "step": 2,
+        "title": "Bespoke Strategy",
+        "description": "Create personalized service approach.",
+        "icon": "planning",
+        "timeline": "Tailored"
+      },
+      {
+        "step": 3,
+        "title": "Flawless Execution",
+        "description": "Arrange all services with discretion and excellence.",
+        "icon": "execution",
+        "timeline": "Immediate to 48h"
+      },
+      {
+        "step": 4,
+        "title": "Continuous Excellence",
+        "description": "Maintain privileged relationships and service quality.",
+        "icon": "support",
+        "timeline": "Ongoing"
+      }
+    ]
+  },
+  "expertise": {
+    "heading": "Golfe-Juan Expertise",
+    "qualifications": [
+      "Established elite network",
+      "VIP service experience",
+      "Multilingual concierge team",
+      "Discretion guaranteed"
+    ],
+    "yearsExperience": "10+ years serving high-net-worth clients",
+    "clientSatisfaction": "99% satisfaction among premium clients"
+  },
+  "locationInsights": {
+    "heading": "Why Golfe-Juan Defines Luxury",
+    "description": "Golfe-Juan represents the pinnacle of French Riviera living with Napoleonic history, marina, beach restaurants. The area's prestige stems from seaside resort, sandy beaches, attracting international elite seeking the finest Mediterranean lifestyle.\n\nLocated 6km, Golfe-Juan provides excellent access to regional attractions while maintaining its distinctive character and exclusive appeal.",
+    "highlights": [
+      "Napoleonic history, marina, beach restaurants",
+      "seaside resort, sandy beaches",
+      "Elite international community",
+      "World-class amenities",
+      "Privacy and security",
+      "Mediterranean excellence"
+    ]
+  },
+  "testimonials": [
+    {
+      "quote": "The concierge team's connections in Golfe-Juan are exceptional. Every service arranged exceeds expectations. True VIP treatment with complete discretion.",
+      "author": "Anonymous UHNW Client",
+      "location": "International",
+      "service": "VIP Concierge",
+      "rating": 5
+    }
+  ],
+  "faq": {
+    "heading": "VIP Concierge FAQs",
+    "questions": [
+      {
+        "question": "What makes your service exclusive?",
+        "answer": "Privileged access to Golfe-Juan's finest establishments, established elite relationships, proven discretion, and white-glove service standards."
+      },
+      {
+        "question": "Fee structure?",
+        "answer": "Premium retainers, bespoke packages, or per-request VIP services. Confidential pricing discussions available."
+      },
+      {
+        "question": "Response time?",
+        "answer": "Priority response within hours. Complex VIP arrangements 24-48 hours. 24/7 availability for retainer clients."
+      },
+      {
+        "question": "Coverage?",
+        "answer": "Golfe-Juan, entire French Riviera, and international coordination as needed."
+      }
+    ]
+  },
+  "relatedServices": [
+    {
+      "serviceName": "Property Search",
+      "serviceSlug": "property-search",
+      "shortDescription": "Exclusive Golfe-Juan properties"
+    },
+    {
+      "serviceName": "Property Management",
+      "serviceSlug": "property-management",
+      "shortDescription": "Premium Golfe-Juan estate care"
+    }
+  ],
+  "gallery": {
+    "heading": "Elite Experiences",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1569263979104-865ab7cd8d13?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Superyacht",
+        "caption": "Luxury yacht access",
+        "category": "lifestyle"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Fine dining",
+        "caption": "Elite dining venues",
+        "category": "lifestyle"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1523496922380-91d5afba98a3?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Yacht",
+        "caption": "VIP maritime experiences",
+        "category": "lifestyle"
+      }
+    ]
+  },
+  "callToAction": {
+    "heading": "Experience Golfe-Juan with VIP Access",
+    "description": "Contact our exclusive concierge team for privileged access and seamless luxury.",
+    "ctaPrimary": "Contact VIP Concierge",
+    "ctaSecondary": "Schedule Consultation",
+    "contactInfo": {
+      "phone": "+33 (0)4 93 XX XX XX",
+      "email": "vip@azureandstone.com",
+      "officeAddress": "Golfe-Juan, French Riviera",
+      "availability": "Monday - Saturday, 9:00 - 20:00 (24/7 for premium clients)"
+    }
+  },
+  "metadata": {
+    "typicalTimeline": "Priority response: hours to 48h",
+    "pricingInfo": "Premium packages and retainers",
+    "serviceArea": "Golfe-Juan and French Riviera",
+    "availability": "Extended hours; 24/7 for retainer clients",
+    "emergencyAvailable": true,
+    "languagesSpoken": [
+      "English",
+      "French",
+      "Italian",
+      "German",
+      "Russian",
+      "Arabic"
+    ],
+    "targetClient": "High-net-worth Golfe-Juan residents and distinguished visitors"
+  }
+}

@@ -1,0 +1,229 @@
+{
+  "id": "investment-advisory-cap-d-antibes",
+  "service": "Investment Advisory",
+  "serviceSlug": "investment-advisory",
+  "location": "Cap d'Antibes",
+  "locationSlug": "cap-d-antibes",
+  "serviceNiche": "Luxury Real Estate",
+  "businessName": "Azure & Stone",
+  "seo": {
+    "pageTitle": "Investment Advisory Cap d'Antibes | Property Returns",
+    "metaDescription": "Expert investment advisory for Cap d'Antibes. Ultra-exclusive peninsula waterfront with 8-11% annually appreciation. Strategic guidance maximizing French Riviera returns.",
+    "keywords": [
+      "property investment",
+      "Cap d'Antibes real estate",
+      "investment returns",
+      "French Riviera advisory"
+    ],
+    "localKeywords": [
+      "invest Cap d'Antibes",
+      "Cap d'Antibes property",
+      "Cap d'Antibes returns",
+      "Cap d'Antibes advisory"
+    ],
+    "ogImage": "https://images.unsplash.com/photo-1757264119016-7e6b568b810d?ixlib=rb-4.0.3&w=1920&q=80"
+  },
+  "hero": {
+    "headline": "Strategic Investment in Cap d'Antibes",
+    "subheadline": "Ultra-exclusive peninsula waterfront - maximizing your French Riviera returns",
+    "backgroundImage": {
+      "url": "https://images.unsplash.com/photo-1757439402101-55d1da381e70?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Investment property in Cap d'Antibes",
+      "caption": "Prime Cap d'Antibes investment opportunities"
+    },
+    "ctaPrimary": "Schedule Investment Meeting",
+    "ctaSecondary": "Request Analysis"
+  },
+  "introduction": {
+    "heading": "Cap d'Antibes Investment Advisory",
+    "description": "Cap d'Antibes represents French Riviera ultra-luxury, a private peninsula featuring Belle Époque estates, the legendary Hôtel du Cap-Eden-Roc, and unparalleled waterfront living with exceptional investment performance.\n\nAzure & Stone's specialized Cap d'Antibes investment advisory delivers comprehensive market analysis, strategic property selection, and ongoing portfolio guidance ensuring your investment achieves optimal risk-adjusted returns. Our deep local knowledge and data-driven approach identify opportunities others miss.\n\nWhether prioritizing rental income, capital appreciation, or balanced strategies, we align Cap d'Antibes opportunities with your specific investment objectives and risk tolerance.",
+    "shortDescription": "Expert investment advisory for Cap d'Antibes properties, combining market intelligence with strategic guidance for superior French Riviera returns."
+  },
+  "benefits": {
+    "heading": "Cap d'Antibes Investment Benefits",
+    "benefitsList": [
+      {
+        "title": "Ultra-exclusive peninsula waterfront",
+        "description": "Cap d'Antibes properties have demonstrated 8-11% annually average appreciation, with ultra-exclusive peninsula waterfront driving sustained demand from discerning investors.",
+        "icon": "chart-line-up"
+      },
+      {
+        "title": "Rental Income Opportunities",
+        "description": "Ultra-luxury seasonal rentals €40,000-€150,000/week, providing income streams complementing capital appreciation for well-managed properties.",
+        "icon": "currency-dollar"
+      },
+      {
+        "title": "Market Intelligence",
+        "description": "Our proprietary Cap d'Antibes database delivers investment insights and opportunity identification unavailable through standard channels.",
+        "icon": "database"
+      },
+      {
+        "title": "Risk Management",
+        "description": "Comprehensive due diligence and stress-tested financial modeling ensure informed decisions and optimal risk-adjusted returns.",
+        "icon": "shield-check"
+      },
+      {
+        "title": "End-to-End Support",
+        "description": "From initial analysis through acquisition and ongoing management, we provide continuous guidance maximizing investment performance.",
+        "icon": "handshake"
+      }
+    ]
+  },
+  "process": {
+    "heading": "Investment Process",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Strategy Development",
+        "description": "Understanding your investment goals and developing tailored strategy for Cap d'Antibes opportunities aligned with objectives.",
+        "icon": "target",
+        "timeline": "Initial consultation"
+      },
+      {
+        "step": 2,
+        "title": "Property Identification",
+        "description": "Identifying Cap d'Antibes properties matching criteria through comprehensive market analysis and proprietary intelligence.",
+        "icon": "search",
+        "timeline": "1-3 weeks"
+      },
+      {
+        "step": 3,
+        "title": "Financial Analysis",
+        "description": "Creating detailed financial models projecting returns, costs, financing, tax optimization, and scenarios.",
+        "icon": "calculator",
+        "timeline": "Detailed analysis"
+      },
+      {
+        "step": 4,
+        "title": "Due Diligence",
+        "description": "Conducting thorough property inspections, legal verification, and comprehensive risk assessment.",
+        "icon": "document-check",
+        "timeline": "3-4 weeks"
+      },
+      {
+        "step": 5,
+        "title": "Acquisition",
+        "description": "Managing negotiation, financing coordination, and acquisition protecting your interests.",
+        "icon": "key",
+        "timeline": "2-3 months"
+      },
+      {
+        "step": 6,
+        "title": "Portfolio Management",
+        "description": "Providing ongoing market monitoring, performance analysis, and strategic optimization guidance.",
+        "icon": "chart-growth",
+        "timeline": "Ongoing"
+      }
+    ]
+  },
+  "expertise": {
+    "heading": "Investment Expertise",
+    "qualifications": [
+      "Cap d'Antibes Market Specialists",
+      "15+ Years French Riviera Experience",
+      "FNAIM Certified Advisors",
+      "Multilingual Investment Team"
+    ],
+    "yearsExperience": "15+ years advising property investors",
+    "clientSatisfaction": "95% satisfaction in outcomes"
+  },
+  "locationInsights": {
+    "heading": "Cap d'Antibes Market Analysis",
+    "description": "Cap d'Antibes presents compelling investment fundamentals: ultra-exclusive peninsula waterfront, 8-11% annually historical appreciation, and €8M - €80M+ positioning. Recent market activity demonstrates consistent demand from ultra-luxury seasonal rentals buyers.\n\nSupply-demand dynamics favor property owners, with limited new construction and sustained buyer interest supporting values. Professional rental management optimizes income while appreciation builds long-term wealth.",
+    "highlights": [
+      "Average appreciation: 8-11% annually",
+      "Property range: €8M - €80M+",
+      "Rental market: Ultra-luxury seasonal rentals",
+      "Strong fundamentals",
+      "French Riviera location benefits"
+    ],
+    "averagePropertyPrices": "€8M - €80M+",
+    "marketTrends": "Consistent 8-11% annually appreciation; steady rental demand; increasing international interest"
+  },
+  "testimonials": [
+    {
+      "quote": "Azure & Stone's Cap d'Antibes investment guidance proved invaluable. Our property performance exceeded projections.",
+      "author": "Anonymous Investor",
+      "location": "International",
+      "service": "Investment Advisory",
+      "rating": 5
+    }
+  ],
+  "faq": {
+    "heading": "Investment FAQ",
+    "questions": [
+      {
+        "question": "What returns can I expect from Cap d'Antibes?",
+        "answer": "Cap d'Antibes properties typically deliver 7-12% total annual returns combining 8-11% annually appreciation and rental income from ultra-luxury seasonal rentals €40,000-€150,000/week. Actual performance depends on property selection, management, and market conditions."
+      },
+      {
+        "question": "What are the key investment risks?",
+        "answer": "Key risks include market timing, property selection, management quality, economic cycles, and currency fluctuation. Our comprehensive due diligence and conservative modeling help identify and mitigate risks while maximizing returns."
+      },
+      {
+        "question": "How do you identify opportunities?",
+        "answer": "We track all Cap d'Antibes transactions, analyze market trends, assess properties for value and potential, and leverage relationships for early access to opportunities before public marketing."
+      }
+    ]
+  },
+  "relatedServices": [
+    {
+      "serviceName": "Property Search",
+      "serviceSlug": "property-search",
+      "shortDescription": "Comprehensive search identifying your ideal Cap d'Antibes investment"
+    },
+    {
+      "serviceName": "Property Management",
+      "serviceSlug": "property-management",
+      "shortDescription": "Professional management maximizing returns"
+    },
+    {
+      "serviceName": "Property Valuation",
+      "serviceSlug": "property-valuation",
+      "shortDescription": "Accurate valuations for investment decisions"
+    }
+  ],
+  "gallery": {
+    "heading": "Cap d'Antibes Properties",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1757264119016-7e6b568b810d?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Cap d'Antibes property",
+        "caption": "Premier Cap d'Antibes investment",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1757439402101-55d1da381e70?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Luxury amenities",
+        "caption": "High-end features drive returns",
+        "category": "property"
+      }
+    ]
+  },
+  "callToAction": {
+    "heading": "Invest in Cap d'Antibes",
+    "description": "Discover Cap d'Antibes investment opportunities. Schedule consultation to explore how properties align with your objectives.",
+    "ctaPrimary": "Schedule Consultation",
+    "ctaSecondary": "Request Analysis",
+    "contactInfo": {
+      "phone": "+33 (0)4 93 XX XX XX",
+      "email": "investment@azureandstone.fr",
+      "officeAddress": "French Riviera",
+      "availability": "Monday - Friday, 9:00 - 18:00"
+    }
+  },
+  "metadata": {
+    "typicalTimeline": "2-6 months consultation to completion",
+    "pricingInfo": "Advisory included. Commission paid by seller.",
+    "serviceArea": "Cap d'Antibes and French Riviera",
+    "availability": "Monday-Friday",
+    "emergencyAvailable": false,
+    "languagesSpoken": [
+      "English",
+      "French",
+      "Italian",
+      "German"
+    ],
+    "targetClient": "Investors seeking Cap d'Antibes opportunities"
+  }
+}

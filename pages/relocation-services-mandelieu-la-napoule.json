@@ -1,0 +1,295 @@
+{
+  "id": "relocation-services-mandelieu-la-napoule",
+  "service": "Relocation Services",
+  "serviceSlug": "relocation-services",
+  "location": "Mandelieu-la-Napoule",
+  "locationSlug": "mandelieu-la-napoule",
+  "serviceNiche": "Luxury Real Estate",
+  "businessName": "Azure & Stone",
+  "seo": {
+    "pageTitle": "Relocation Services Mandelieu-la-Napoule | Expert Assistance | Azure & Stone",
+    "metaDescription": "Seamless relocation to Mandelieu-la-Napoule on the French Riviera. International schools, expat community, property finding, complete settlement support.",
+    "keywords": [
+      "relocation services",
+      "move to Mandelieu-la-Napoule",
+      "French Riviera relocation",
+      "expat services"
+    ],
+    "localKeywords": [
+      "relocating to Mandelieu-la-Napoule",
+      "moving to Mandelieu-la-Napoule",
+      "Mandelieu-la-Napoule expat",
+      "international schools Mandelieu-la-Napoule"
+    ],
+    "ogImage": "https://images.unsplash.com/photo-1587579785043-eccb9f70391d?ixlib=rb-4.0.3&w=1200&q=80",
+    "schema": "Service"
+  },
+  "hero": {
+    "headline": "Seamless Relocation to Mandelieu-la-Napoule",
+    "subheadline": "White-glove assistance for your move to the French Riviera",
+    "backgroundImage": {
+      "url": "https://images.unsplash.com/photo-1587579785043-eccb9f70391d?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Beautiful Mandelieu-la-Napoule on the French Riviera",
+      "caption": "Mandelieu-la-Napoule - Your new home on the Côte d'Azur"
+    },
+    "ctaPrimary": "Schedule Relocation Consultation",
+    "ctaSecondary": "Download Mandelieu-la-Napoule Guide"
+  },
+  "introduction": {
+    "heading": "Your Trusted Partner for Relocating to Mandelieu-la-Napoule",
+    "description": "Relocating to Mandelieu-la-Napoule on the French Riviera represents an exciting new chapter. Coastal resort with Château de la Napoule, three golf courses, marina, and beach lifestyle. Azure & Stone's comprehensive relocation services ensure your transition is seamless, stress-free, and perfectly tailored to your family's needs.\n\nOur relocation specialists understand the specific needs of international executives, entrepreneurs, and families moving to this beautiful area. From finding the perfect home to enrolling children in excellent international schools, we handle every detail of your move with expertise and care.\n\nOur white-glove approach begins before you arrive and continues long after you've settled, ensuring you feel at home in Mandelieu-la-Napoule from day one. With deep local connections and years of experience assisting international families, we transform what could be an overwhelming process into an exciting journey to your new French Riviera lifestyle.",
+    "shortDescription": "Expert relocation services for Mandelieu-la-Napoule, offering complete support from property finding to school enrollment and local integration for international families."
+  },
+  "benefits": {
+    "heading": "Why Choose Azure & Stone for Your Mandelieu-la-Napoule Relocation",
+    "benefitsList": [
+      {
+        "title": "Complete Property Finding & Settlement",
+        "description": "We identify the perfect home for your family in Mandelieu-la-Napoule, whether you're purchasing or renting. Our property specialists handle all aspects of acquisition or rental agreements, ensuring you secure ideal accommodation before arrival.",
+        "icon": "home"
+      },
+      {
+        "title": "International School Placement Assistance",
+        "description": "The French Riviera benefits from excellent international schools including Mougins School and International School of Nice. We guide you through school selection, applications, and enrollment for seamless educational continuity.",
+        "icon": "school"
+      },
+      {
+        "title": "Immigration & Administrative Support",
+        "description": "French administrative procedures can be complex. We coordinate with trusted immigration lawyers, assist with visa applications, residency permits, social security registration, and all official documentation.",
+        "icon": "document"
+      },
+      {
+        "title": "Local Integration & Expat Community",
+        "description": "We introduce you to the thriving international community in Mandelieu-la-Napoule and surrounding areas, connect you with expat networks, local clubs, language classes, and cultural activities for quick integration.",
+        "icon": "community"
+      },
+      {
+        "title": "Lifestyle Services Coordination",
+        "description": "From utilities and internet to healthcare providers, domestic staff, and recreational activities, we coordinate every practical aspect of daily life with our concierge approach.",
+        "icon": "concierge"
+      },
+      {
+        "title": "Ongoing Support Post-Relocation",
+        "description": "Our relationship doesn't end when you move in. We remain available for ongoing support, helping you navigate any challenges and ensuring your long-term success in Mandelieu-la-Napoule.",
+        "icon": "support"
+      }
+    ]
+  },
+  "process": {
+    "heading": "Our Comprehensive Relocation Process",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Initial Consultation & Needs Assessment",
+        "description": "We begin with detailed consultation to understand your family's specific needs, timeline, budget, and priorities for Mandelieu-la-Napoule. We create a customized relocation plan addressing every aspect of your move.",
+        "icon": "consultation",
+        "timeline": "Pre-move"
+      },
+      {
+        "step": 2,
+        "title": "Property Search & Accommodation",
+        "description": "Based on your requirements, we identify suitable properties in Mandelieu-la-Napoule. We arrange viewings or virtual tours, provide neighborhood information, and guide negotiations to secure your ideal home.",
+        "icon": "search",
+        "timeline": "2-6 months before move"
+      },
+      {
+        "step": 3,
+        "title": "School Selection & Enrollment",
+        "description": "For families with children, we provide comprehensive school information, arrange visits, assist with applications, and support enrollment to ensure confirmed school places before arrival.",
+        "icon": "school",
+        "timeline": "3-6 months before move"
+      },
+      {
+        "step": 4,
+        "title": "Immigration & Legal Coordination",
+        "description": "We coordinate with immigration specialists to manage visa applications, work permits, and residency documentation, ensuring all legal aspects are properly handled.",
+        "icon": "legal",
+        "timeline": "3-6 months before move"
+      },
+      {
+        "step": 5,
+        "title": "Pre-Arrival Preparation",
+        "description": "Before you arrive, we coordinate property preparation, utility connections, internet installation, and any necessary furnishing. We ensure your home is move-in ready.",
+        "icon": "checklist",
+        "timeline": "1-2 months before move"
+      },
+      {
+        "step": 6,
+        "title": "Arrival & Settlement Support",
+        "description": "Upon arrival, we provide comprehensive orientation to Mandelieu-la-Napoule, assist with bank accounts, social security registration, and introduce essential local services during your critical first weeks.",
+        "icon": "welcome",
+        "timeline": "First month"
+      },
+      {
+        "step": 7,
+        "title": "Integration & Ongoing Support",
+        "description": "We introduce you to the local expat community, recommend language classes, connect you with clubs and activities, and remain available for ongoing questions and support.",
+        "icon": "community",
+        "timeline": "Ongoing"
+      }
+    ]
+  },
+  "expertise": {
+    "heading": "Mandelieu-la-Napoule Relocation Expertise",
+    "qualifications": [
+      "Specialized International Relocation Team",
+      "Established Network of Schools, Legal, and Service Providers",
+      "Multilingual Support (English, French, German, Italian, Russian)",
+      "Member of French Property Professionals Association"
+    ],
+    "yearsExperience": "15+ years assisting international relocations to French Riviera",
+    "clientSatisfaction": "98% client satisfaction rating for relocation services"
+  },
+  "locationInsights": {
+    "heading": "Why Mandelieu-la-Napoule Attracts International Families",
+    "description": "Coastal resort with Château de la Napoule, three golf courses, marina, and beach lifestyle. The area offers exceptional quality of life with Mediterranean climate, proximity to Nice Airport, excellent infrastructure, and a welcoming international community.\n\nMandelieu-la-Napoule provides the perfect balance of authentic French Riviera lifestyle and modern amenities that international families appreciate. The region benefits from outstanding healthcare, excellent schools nearby, safe environment, and year-round sunshine. Whether you're relocating for work, lifestyle, or retirement, Mandelieu-la-Napoule offers an exceptional living environment.\n\nThe strong expat community means newcomers quickly build social networks and feel at home. Combined with beautiful surroundings, cultural richness, and proximity to beaches and mountains, Mandelieu-la-Napoule represents an ideal relocation destination for discerning international families.",
+    "highlights": [
+      "Beautiful Mandelieu-la-Napoule setting on the French Riviera",
+      "Excellent international schools nearby (Mougins School, ISN)",
+      "Thriving expat community from around the world",
+      "Mediterranean climate with 300+ days of sunshine",
+      "Close to Nice Côte d'Azur Airport (20-40 minutes)",
+      "Safe, family-friendly environment",
+      "Outstanding healthcare facilities",
+      "Year-round cultural events and activities",
+      "Easy access to beaches, mountains, and skiing",
+      "High quality of life and refined French lifestyle"
+    ],
+    "averagePropertyPrices": "Varies by property type and location; detailed guidance provided during consultation",
+    "marketTrends": "Consistent demand from international relocators; strong appreciation in quality areas"
+  },
+  "testimonials": [
+    {
+      "quote": "Azure & Stone made our relocation to Mandelieu-la-Napoule completely stress-free. They handled everything from finding our home to school enrollment and local integration. We felt at home immediately.",
+      "author": "International Family",
+      "location": "London → Mandelieu-la-Napoule",
+      "service": "Complete Family Relocation",
+      "rating": 5
+    },
+    {
+      "quote": "The team's local expertise and attention to detail exceeded our expectations. Every aspect of our move was handled professionally and efficiently.",
+      "author": "Relocating Executive",
+      "location": "Geneva → Mandelieu-la-Napoule",
+      "service": "Executive Relocation",
+      "rating": 5
+    },
+    {
+      "quote": "Moving internationally is stressful, but Azure & Stone made it seamless. Their ongoing support has been invaluable as we settle into life in Mandelieu-la-Napoule.",
+      "author": "Expat Family",
+      "location": "New York → Mandelieu-la-Napoule",
+      "service": "International Relocation",
+      "rating": 5
+    }
+  ],
+  "faq": {
+    "heading": "Mandelieu-la-Napoule Relocation Frequently Asked Questions",
+    "questions": [
+      {
+        "question": "How long does the relocation process typically take?",
+        "answer": "For a well-planned relocation to Mandelieu-la-Napoule, we recommend beginning 4-6 months before your intended move date. This allows adequate time for property finding, school applications, and visa/residency procedures if required. However, we've successfully managed relocations on shorter timelines when necessary."
+      },
+      {
+        "question": "What international schools are available nearby?",
+        "answer": "The French Riviera benefits from excellent international schools including Mougins School (British curriculum), International School of Nice (IB curriculum), and various French schools with international sections. We provide detailed information and support applications based on your children's ages and educational needs."
+      },
+      {
+        "question": "Is there a strong expat community?",
+        "answer": "Yes, Mandelieu-la-Napoule and the wider French Riviera host large, active international communities. Numerous expat social groups, international clubs, language programs, and networking events make integration straightforward. We introduce relocating families to relevant communities."
+      },
+      {
+        "question": "Do I need to speak French?",
+        "answer": "While not essential initially, learning French enhances your experience. Many residents speak English, and bilingual services are common. However, we recommend beginning French lessons, and we can connect you with excellent language schools and tutors."
+      },
+      {
+        "question": "What about healthcare?",
+        "answer": "Mandelieu-la-Napoule and surrounding area offer excellent healthcare with both public and private options. Many doctors speak English, and we can recommend English-speaking medical professionals. We assist with social security registration and healthcare enrollment."
+      },
+      {
+        "question": "How does your relocation service pricing work?",
+        "answer": "Our relocation services are tailored to your specific needs, from focused assistance to comprehensive full-service packages. We provide transparent pricing after understanding your requirements during the initial consultation."
+      },
+      {
+        "question": "Can you help with temporary accommodation?",
+        "answer": "Absolutely. We can arrange short-term rentals or serviced apartments in Mandelieu-la-Napoule or nearby, allowing you time to explore the area before committing to a long-term property."
+      },
+      {
+        "question": "What ongoing support do you provide?",
+        "answer": "Our relationship continues after your move. We provide ongoing lifestyle concierge services, property management coordination, and remain your trusted local partner for any aspect of life in Mandelieu-la-Napoule."
+      }
+    ]
+  },
+  "relatedServices": [
+    {
+      "serviceName": "Property Search & Acquisition",
+      "serviceSlug": "property-search",
+      "shortDescription": "Find your perfect home in Mandelieu-la-Napoule with our expert property search"
+    },
+    {
+      "serviceName": "Luxury Rentals",
+      "serviceSlug": "luxury-rentals",
+      "shortDescription": "Short-term and long-term luxury rental properties in Mandelieu-la-Napoule"
+    },
+    {
+      "serviceName": "Lifestyle Concierge",
+      "serviceSlug": "lifestyle-concierge",
+      "shortDescription": "Ongoing lifestyle support for effortless living in Mandelieu-la-Napoule"
+    }
+  ],
+  "gallery": {
+    "heading": "Life in Mandelieu-la-Napoule",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1587579785043-eccb9f70391d?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Mandelieu-la-Napoule French Riviera location",
+        "caption": "Beautiful Mandelieu-la-Napoule on the Côte d'Azur",
+        "category": "location"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1604948559069-3287d5c5a6e5?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "French Riviera coastal lifestyle",
+        "caption": "Mediterranean lifestyle on the French Riviera",
+        "category": "lifestyle"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Luxury French Riviera property",
+        "caption": "Exceptional properties await you",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "International school students",
+        "caption": "Excellent international schools nearby",
+        "category": "lifestyle"
+      }
+    ]
+  },
+  "callToAction": {
+    "heading": "Ready to Begin Your Mandelieu-la-Napoule Relocation?",
+    "description": "Let Azure & Stone's relocation specialists guide your move to Mandelieu-la-Napoule and the French Riviera. Schedule a consultation to discuss your family's needs and discover how we can make your relocation seamless.",
+    "ctaPrimary": "Schedule Relocation Consultation",
+    "ctaSecondary": "Download Mandelieu-la-Napoule Guide",
+    "contactInfo": {
+      "phone": "+33 (0)4 93 XX XX XX",
+      "email": "relocation@azurestone.fr",
+      "officeAddress": "Mandelieu-la-Napoule, French Riviera",
+      "availability": "Monday - Friday, 9:00 - 18:00 CET | Flexible scheduling for international clients"
+    }
+  },
+  "metadata": {
+    "typicalTimeline": "4-6 months recommended for complete relocation planning and execution",
+    "pricingInfo": "Customized relocation packages based on scope of services. Complimentary initial consultation.",
+    "serviceArea": "Mandelieu-la-Napoule and surrounding French Riviera communes",
+    "availability": "Available Monday-Friday with flexible scheduling for international time zones",
+    "emergencyAvailable": true,
+    "languagesSpoken": [
+      "English",
+      "French",
+      "Italian",
+      "German",
+      "Russian",
+      "Spanish"
+    ],
+    "targetClient": "International executives, entrepreneurs, and families relocating to Mandelieu-la-Napoule/French Riviera"
+  }
+}

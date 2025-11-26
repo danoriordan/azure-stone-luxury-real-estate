@@ -1,0 +1,291 @@
+{
+  "id": "relocation-services-mougins",
+  "service": "Relocation Services",
+  "serviceSlug": "relocation-services",
+  "location": "Mougins",
+  "locationSlug": "mougins",
+  "serviceNiche": "Luxury Real Estate",
+  "businessName": "Azure & Stone",
+
+  "seo": {
+    "pageTitle": "Relocation Services Mougins | Luxury Living | Azure & Stone",
+    "metaDescription": "Expert relocation to Mougins - gastronomic village favored by artists. Mougins School access, golf properties, complete settlement support. White-glove service.",
+    "keywords": ["relocation services Mougins", "move to Mougins", "Mougins expat services", "luxury relocation", "Mougins lifestyle"],
+    "localKeywords": ["relocating to Mougins", "moving to Mougins", "Mougins School relocation", "Mougins expat community", "golf relocation Mougins"],
+    "ogImage": "https://images.unsplash.com/photo-1587579785043-eccb9f70391d?ixlib=rb-4.0.3&w=1200&q=80",
+    "schema": "Service"
+  },
+
+  "hero": {
+    "headline": "Seamless Relocation to Mougins",
+    "subheadline": "White-glove assistance for your move to the French Riviera's gastronomic capital",
+    "backgroundImage": {
+      "url": "https://images.unsplash.com/photo-1587579785043-eccb9f70391d?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Beautiful Mougins hilltop village with panoramic views",
+      "caption": "Historic Mougins - Where culture meets luxury living"
+    },
+    "ctaPrimary": "Schedule Relocation Consultation",
+    "ctaSecondary": "Download Mougins Living Guide"
+  },
+
+  "introduction": {
+    "heading": "Your Trusted Partner for Relocating to Mougins",
+    "description": "Mougins represents the pinnacle of French Riviera lifestyle - a hilltop village where Picasso chose to spend his final years, renowned for Michelin-starred gastronomy, prestigious golf courses, and an artistic heritage that continues today. Azure & Stone's comprehensive relocation services ensure your transition to this exceptional community is seamless and perfectly tailored to your family's aspirations.\n\nRelocating to Mougins means joining an exclusive community of international residents who appreciate fine living, cultural richness, and proximity to Cannes' glamour while maintaining village tranquility. Our relocation specialists understand the unique character of Mougins and the specific needs of discerning families and executives choosing this prestigious address. From securing properties in sought-after golf estates to ensuring children thrive at nearby Mougins School, we manage every detail with meticulous care.\n\nOur white-glove approach draws on deep local connections and years of experience guiding international families to Mougins. We transform what could be a complex international move into an exciting journey, ensuring you feel at home in this remarkable village from the moment you arrive.",
+    "shortDescription": "Expert relocation services for Mougins, offering complete support from property acquisition to school enrollment and lifestyle integration for discerning international families."
+  },
+
+  "benefits": {
+    "heading": "Why Choose Azure & Stone for Your Mougins Relocation",
+    "benefitsList": [
+      {
+        "title": "Exclusive Property Access in Premier Locations",
+        "description": "Mougins features some of the French Riviera's most prestigious properties, from golf course estates to art-filled villas with panoramic sea views. We identify the perfect home for your family, whether in gated golf communities, the historic village, or hillside domains, with priority access to off-market opportunities.",
+        "icon": "key"
+      },
+      {
+        "title": "Mougins School & International Education Expertise",
+        "description": "Mougins School, one of Europe's finest British international schools, is a primary draw for relocating families. We guide you through the admissions process, assist with school visits, and ensure smooth enrollment. Our relationships with school administration facilitate this critical aspect of relocation.",
+        "icon": "school"
+      },
+      {
+        "title": "Lifestyle & Cultural Integration",
+        "description": "Mougins' identity centers on gastronomy, art, and golf. We introduce you to the village's Michelin-starred restaurants, art galleries, golf clubs, and cultural events. Our connections help you quickly integrate into Mougins' sophisticated social fabric and appreciate what makes this community special.",
+        "icon": "lifestyle"
+      },
+      {
+        "title": "Complete Administrative Management",
+        "description": "French bureaucracy can be challenging. We coordinate all administrative requirements including residency permits, social security registration, tax registration, and banking setup. Our trusted network of legal and financial advisors ensures compliance and smooth processing.",
+        "icon": "document"
+      },
+      {
+        "title": "Golf & Recreation Access",
+        "description": "Mougins is synonymous with golf, home to Royal Mougins, Golf de Cannes-Mougins, and near other championship courses. We assist with golf club memberships, introduce you to recreational facilities, and ensure you can immediately enjoy the sporting lifestyle that defines the area.",
+        "icon": "golf"
+      },
+      {
+        "title": "Concierge & Ongoing Support",
+        "description": "From finding bilingual healthcare providers to sourcing domestic staff, arranging property maintenance, or booking tables at sought-after restaurants, our concierge services continue long after you've settled, ensuring your Mougins lifestyle is effortless and enjoyable.",
+        "icon": "concierge"
+      }
+    ]
+  },
+
+  "process": {
+    "heading": "Our Bespoke Relocation Process",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Personalized Consultation & Planning",
+        "description": "We begin with an in-depth consultation to understand your family's lifestyle preferences, professional situation, children's education needs, and timeline. For Mougins, we discuss neighborhood options - from golf estates like Les Parcs de Mougins to village center living - creating a comprehensive relocation roadmap tailored to your priorities.",
+        "icon": "consultation",
+        "timeline": "Initial phase"
+      },
+      {
+        "step": 2,
+        "title": "Property Identification & Acquisition",
+        "description": "Based on your requirements, we identify suitable properties in Mougins' most desirable locations. We arrange comprehensive viewing tours, provide detailed market analysis, and guide negotiations whether you're purchasing or renting. Our goal is securing your ideal Mougins home with terms that satisfy you completely.",
+        "icon": "search",
+        "timeline": "2-6 months pre-move"
+      },
+      {
+        "step": 3,
+        "title": "School Placement & Education Planning",
+        "description": "For families with school-age children, Mougins School placement is often the highest priority. We manage the application process, arrange school tours, liaise with admissions, and ensure your children secure places. We also provide information on French and other international school options if preferred.",
+        "icon": "school",
+        "timeline": "4-6 months pre-move"
+      },
+      {
+        "step": 4,
+        "title": "Immigration & Legal Coordination",
+        "description": "We coordinate with immigration lawyers to manage visa applications, work permits, and residency documentation. Our legal partners specialize in international relocations and ensure all requirements are met efficiently. We also connect you with notaires and tax advisors as needed.",
+        "icon": "legal",
+        "timeline": "3-6 months pre-move"
+      },
+      {
+        "step": 5,
+        "title": "Pre-Arrival Property & Service Setup",
+        "description": "Before you arrive, we coordinate property preparation, arrange furniture delivery if needed, connect utilities, install internet, and handle any renovations or customization. We can stock your home with welcome provisions and ensure everything is perfect for your arrival.",
+        "icon": "home-setup",
+        "timeline": "4-8 weeks pre-move"
+      },
+      {
+        "step": 6,
+        "title": "Arrival Welcome & Settlement",
+        "description": "Upon arrival, we provide comprehensive orientation to Mougins and surrounding areas, assist with bank account opening, social security registration, and introduce you to essential services. We're present during your critical first weeks to handle any issues and ensure smooth settlement.",
+        "icon": "welcome",
+        "timeline": "First month"
+      },
+      {
+        "step": 7,
+        "title": "Community Integration & Lifestyle Services",
+        "description": "We introduce you to Mougins' expat community, recommend clubs and activities for both adults and children, connect you with golf clubs if desired, and ensure you quickly build a social network. Our lifestyle concierge remains available for ongoing support and services.",
+        "icon": "community",
+        "timeline": "Ongoing"
+      }
+    ]
+  },
+
+  "expertise": {
+    "heading": "Mougins Relocation Specialists",
+    "qualifications": [
+      "Specialized International Family Relocation Team",
+      "Established Relationships with Mougins School and Local Services",
+      "Multilingual Support (English, French, Italian, German, Russian)",
+      "FNAIM Member - French National Real Estate Federation"
+    ],
+    "yearsExperience": "15+ years facilitating luxury relocations to Mougins and French Riviera",
+    "clientSatisfaction": "98% satisfaction rating from relocating families"
+  },
+
+  "locationInsights": {
+    "heading": "Why Mougins Attracts Discerning International Families",
+    "description": "Mougins represents the French Riviera at its most refined - a hilltop village where artistic heritage, gastronomic excellence, and luxurious living converge. The village's historic connection to Picasso, who lived here from 1961 until his death, established an artistic legacy that continues today with numerous galleries and the Musée d'Art Classique.\n\nFor relocating families, Mougins offers exceptional quality of life. Mougins School, consistently ranked among Europe's best British international schools, is a primary draw for English-speaking families. The school's excellent academic reputation and International Baccalaureate program attract families from around the world. Combined with championship golf courses, Michelin-starred restaurants, and a strong expat community, Mougins provides the perfect environment for international families seeking sophistication without sacrificing comfort.\n\nThe village maintains an ideal balance - close enough to Cannes (8 minutes) for business, entertainment, and beaches, yet retaining peaceful village character and privacy. Properties in Mougins, particularly in prestigious golf estates, are highly sought-after, offering large gardens, pools, and panoramic views. The international community is established and welcoming, making integration relatively easy for newcomers.",
+    "highlights": [
+      "Home to Mougins School - one of Europe's premier British international schools",
+      "Three championship golf courses including Royal Mougins Golf Resort",
+      "Eight Michelin-starred and numerous gourmet restaurants",
+      "Strong, established international expat community",
+      "8 minutes to Cannes, 25 minutes to Nice Airport",
+      "Picasso heritage and vibrant contemporary art scene",
+      "Prestigious residential areas with villas on spacious grounds",
+      "Safe, family-friendly environment with village atmosphere",
+      "Year-round cultural events, festivals, and art exhibitions",
+      "Excellent recreational facilities including tennis clubs and fitness centers"
+    ],
+    "averagePropertyPrices": "Rentals: €3,500-8,000/month for family villas; Purchase: €1.5M-€15M+ for prestigious properties",
+    "marketTrends": "Consistently strong demand from international buyers; properties near Mougins School and golf courses particularly sought-after"
+  },
+
+  "testimonials": [
+    {
+      "quote": "Azure & Stone made our family's relocation from Hong Kong to Mougins seamless. They secured our children places at Mougins School, found us a stunning villa near the golf course, and introduced us to wonderful expat families. We couldn't be happier with our decision to move here.",
+      "author": "The Chen Family",
+      "location": "Hong Kong → Mougins",
+      "service": "Complete Family Relocation",
+      "rating": 5
+    },
+    {
+      "quote": "As a business executive moving to the Riviera, I needed efficiency and expertise. Azure & Stone delivered both. They understood my timeline constraints and handled everything from property to administrative setup. Their professionalism is outstanding.",
+      "author": "David R.",
+      "location": "London, UK → Mougins",
+      "service": "Executive Relocation",
+      "rating": 5
+    },
+    {
+      "quote": "The team's knowledge of Mougins and relationships with local services made all the difference. From school enrollment to finding our family doctor, they anticipated every need. True white-glove service.",
+      "author": "Sophie & Laurent M.",
+      "location": "Geneva, Switzerland → Mougins",
+      "service": "Luxury Relocation Services",
+      "rating": 5
+    }
+  ],
+
+  "faq": {
+    "heading": "Mougins Relocation Frequently Asked Questions",
+    "questions": [
+      {
+        "question": "How competitive is admission to Mougins School?",
+        "answer": "Mougins School is highly sought-after, with applications often exceeding available places, particularly for certain age groups. Admission is competitive, based on academic assessment, previous school reports, and availability. We recommend applying 6-12 months before your desired start date. Our established relationship with the school administration helps facilitate the application process, and we guide you through requirements, arrange school visits, and support your application to maximize success chances."
+      },
+      {
+        "question": "What makes Mougins special compared to other French Riviera locations?",
+        "answer": "Mougins uniquely combines artistic heritage, gastronomic excellence, championship golf, and sophisticated village living. Unlike coastal towns, Mougins offers privacy and tranquility while being just 8 minutes from Cannes. The presence of Mougins School creates a strong international community of like-minded families. The village's cultural events, art galleries, and multiple Michelin-starred restaurants create an exceptional lifestyle rarely found in one location. For families seeking refinement, culture, and quality education in a beautiful setting, Mougins is unmatched."
+      },
+      {
+        "question": "Are there good options for golf enthusiasts?",
+        "answer": "Absolutely. Mougins is a golfer's paradise. Royal Mougins Golf Resort, ranked among France's best courses, is an 18-hole championship layout with stunning views. Golf de Cannes-Mougins offers 18 holes in a beautiful setting, and Golf d'Opio-Valbonne is nearby. Many Mougins properties are within exclusive golf estates. We assist with golf club memberships and can identify properties with golf course access or views. The golfing community in Mougins is active and welcoming to newcomers."
+      },
+      {
+        "question": "What about the language barrier for daily life?",
+        "answer": "Mougins' large international community means English is widely spoken, particularly in areas near Mougins School and international golf clubs. Many shopkeepers, service providers, and medical professionals speak English. However, basic French is helpful for full integration. We recommend language classes and can connect you with excellent tutors. The Mougins expat community is very supportive of newcomers navigating language challenges, and you'll find plenty of English speakers for socializing while you build your French skills."
+      },
+      {
+        "question": "How does the cost of living in Mougins compare to other areas?",
+        "answer": "Mougins is among the French Riviera's more exclusive locations, with property costs reflecting its prestige, particularly in golf estates and properties with views. However, day-to-day living costs (groceries, utilities, healthcare) are similar to other Riviera communes. The village offers excellent value considering the quality of life, school access, and cultural amenities. Dining out ranges from casual village bistros to Michelin-starred restaurants, accommodating various budgets. We provide detailed cost-of-living information during consultation to ensure realistic expectations."
+      },
+      {
+        "question": "Can you help us find domestic staff?",
+        "answer": "Yes, this is part of our comprehensive relocation service. Many Mougins families employ housekeepers, gardeners, pool maintenance staff, and childcare professionals. We connect you with reputable domestic staffing agencies and can provide references for individual service providers. We assist with employment contracts and legal requirements for domestic employees in France. Our goal is ensuring your home runs smoothly so you can focus on work and enjoying your new lifestyle."
+      },
+      {
+        "question": "What healthcare facilities are available?",
+        "answer": "Mougins and surrounding area offer excellent healthcare. There are numerous general practitioners, specialists, and dental practices in Mougins itself, with many English-speaking doctors. For hospital care, Centre Hospitalier de Cannes (15 minutes) provides comprehensive services, and Princess Grace Hospital in Monaco (45 minutes) offers premium care with English-speaking staff. The French healthcare system is world-class, and we assist with social security registration and health insurance enrollment. We can recommend English-speaking healthcare providers across all specialties."
+      },
+      {
+        "question": "Is Mougins suitable for families with young children?",
+        "answer": "Absolutely. Mougins is very family-friendly with safe, pedestrian-friendly village streets, parks, playgrounds, and family activities. Mougins School accepts children from age 3, and there are excellent crèches and preschools for younger children. The international community means your children will easily make friends with other expat families. The safe environment, outdoor spaces, and family-oriented culture make Mougins ideal for young families. Many families relocate to Mougins specifically for the quality childhood environment it provides."
+      }
+    ]
+  },
+
+  "relatedServices": [
+    {
+      "serviceName": "Property Search & Acquisition",
+      "serviceSlug": "property-search",
+      "shortDescription": "Find your dream property in Mougins' most prestigious locations"
+    },
+    {
+      "serviceName": "Luxury Rentals",
+      "serviceSlug": "luxury-rentals",
+      "shortDescription": "Exceptional rental properties in Mougins golf estates and village"
+    },
+    {
+      "serviceName": "Lifestyle Concierge",
+      "serviceSlug": "lifestyle-concierge",
+      "shortDescription": "Ongoing lifestyle support for effortless Mougins living"
+    }
+  ],
+
+  "gallery": {
+    "heading": "Life in Mougins",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1587579785043-eccb9f70391d?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Mougins historic village with stone architecture",
+        "caption": "The charming streets of Mougins old village",
+        "category": "location"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1535131749006-b7f58c99034b?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Golf course with Mediterranean views",
+        "caption": "Championship golf living in Mougins",
+        "category": "lifestyle"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Luxury villa with pool in Mougins",
+        "caption": "Exceptional properties in prestigious Mougins estates",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "International school students",
+        "caption": "World-class education at Mougins School",
+        "category": "lifestyle"
+      }
+    ]
+  },
+
+  "callToAction": {
+    "heading": "Begin Your Mougins Relocation Journey",
+    "description": "Discover why discerning international families choose Mougins for their French Riviera lifestyle. Schedule a consultation with our relocation specialists to discuss your family's needs and learn how we can make your move seamless.",
+    "ctaPrimary": "Schedule Relocation Consultation",
+    "ctaSecondary": "Download Mougins Living Guide",
+    "contactInfo": {
+      "phone": "+33 (0)4 93 XX XX XX",
+      "email": "relocation@azurestone.fr",
+      "officeAddress": "Mougins, French Riviera",
+      "availability": "Monday - Friday, 9:00 - 18:00 CET | Weekend appointments available"
+    }
+  },
+
+  "metadata": {
+    "typicalTimeline": "6 months recommended for Mougins School applications and property search",
+    "pricingInfo": "Bespoke relocation packages tailored to your needs. Initial consultation complimentary. Many services included with property purchase.",
+    "serviceArea": "Mougins, Cannes, Le Cannet, Mouans-Sartoux, and surrounding communes",
+    "availability": "Flexible scheduling including evenings and weekends for international clients",
+    "emergencyAvailable": true,
+    "languagesSpoken": ["English", "French", "Italian", "German", "Russian", "Spanish", "Arabic"],
+    "targetClient": "International families prioritizing education, golf enthusiasts, and those seeking refined French Riviera lifestyle"
+  }
+}

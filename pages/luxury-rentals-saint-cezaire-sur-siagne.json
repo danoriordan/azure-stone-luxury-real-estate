@@ -1,0 +1,250 @@
+{
+  "id": "luxury-rentals-saint-cezaire-sur-siagne",
+  "service": "Luxury Rentals",
+  "serviceSlug": "luxury-rentals",
+  "location": "Saint-Cézaire-sur-Siagne",
+  "locationSlug": "saint-cezaire-sur-siagne",
+  "serviceNiche": "Luxury Real Estate",
+  "businessName": "Azure & Stone",
+  "seo": {
+    "pageTitle": "Luxury Villa Rentals in Saint-Cézaire-sur-Siagne | Azure & Stone",
+    "metaDescription": "Exceptional luxury villa and apartment rentals in Saint-Cézaire-sur-Siagne. Medieval village with caves and valley views. Seasonal and long-term properties with concierge service.",
+    "keywords": [
+      "luxury rentals Saint-Cézaire-sur-Siagne",
+      "Saint-Cézaire-sur-Siagne villa rental",
+      "French Riviera rental",
+      "Saint-Cézaire-sur-Siagne seasonal rental"
+    ],
+    "localKeywords": [
+      "Saint-Cézaire-sur-Siagne luxury accommodation",
+      "villa rental Saint-Cézaire-sur-Siagne",
+      "Saint-Cézaire-sur-Siagne vacation property"
+    ],
+    "ogImage": "https://images.unsplash.com/photo-1760067537204-fe9b55b2f1b0?ixlib=rb-4.0.3&w=1920&q=80",
+    "schema": "Service"
+  },
+  "hero": {
+    "headline": "Exceptional Luxury Rentals in Saint-Cézaire-sur-Siagne",
+    "subheadline": "Curated villas and properties in Saint-Cézaire-sur-Siagne's finest locations",
+    "backgroundImage": {
+      "url": "https://images.unsplash.com/photo-1760067537204-fe9b55b2f1b0?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Luxury rental property in Saint-Cézaire-sur-Siagne",
+      "caption": "Exclusive Saint-Cézaire-sur-Siagne rental with premium amenities"
+    },
+    "ctaPrimary": "View Available Rentals",
+    "ctaSecondary": "Request Property Recommendations"
+  },
+  "introduction": {
+    "heading": "Discover Luxury Living in Saint-Cézaire-sur-Siagne",
+    "description": "Experience the unique charm of Saint-Cézaire-sur-Siagne through our carefully curated rental portfolio. Medieval village with caves and valley views, this exceptional French Riviera location offers discerning guests a perfect blend of Mediterranean lifestyle and luxury comfort.\n\nOur Saint-Cézaire-sur-Siagne rentals feature impeccable presentation, prime locations, and comprehensive amenities ensuring an unforgettable stay. Whether seeking seasonal vacation property or long-term accommodation, we provide access to the area's finest residences with full concierge support.\n\nFrom arrival to departure, our bespoke rental service ensures every detail reflects the quality and attention expected by international guests choosing the French Riviera for their temporary home.",
+    "shortDescription": "Curated luxury villa and apartment rentals in Saint-Cézaire-sur-Siagne with comprehensive concierge service and local expertise."
+  },
+  "benefits": {
+    "heading": "The Azure & Stone Saint-Cézaire-sur-Siagne Experience",
+    "benefitsList": [
+      {
+        "title": "Exceptional Property Selection",
+        "description": "Every Saint-Cézaire-sur-Siagne property personally vetted for quality, location, and presentation. We only represent residences meeting our exacting luxury standards.",
+        "icon": "diamond"
+      },
+      {
+        "title": "Prime Saint-Cézaire-sur-Siagne Locations",
+        "description": "Properties showcasing the best of Saint-Cézaire-sur-Siagne: Grottes (caves), Medieval. Location carefully selected for your lifestyle needs.",
+        "icon": "location"
+      },
+      {
+        "title": "Full Concierge Services",
+        "description": "Access to our lifestyle concierge for restaurant reservations, private chefs, activities, and all services enhancing your French Riviera stay.",
+        "icon": "concierge-bell"
+      },
+      {
+        "title": "Flexible Rental Terms",
+        "description": "Seasonal vacation rentals and long-term accommodation available with transparent pricing and professional service.",
+        "icon": "calendar"
+      },
+      {
+        "title": "Local Expertise",
+        "description": "Deep knowledge of Saint-Cézaire-sur-Siagne ensuring you discover the area's hidden gems, best restaurants, and authentic experiences.",
+        "icon": "star"
+      }
+    ]
+  },
+  "process": {
+    "heading": "How Our Rental Service Works",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Discuss Your Requirements",
+        "description": "Share your Saint-Cézaire-sur-Siagne plans - dates, group size, preferences. We identify perfect properties matching your needs.",
+        "icon": "chat",
+        "timeline": "Initial conversation"
+      },
+      {
+        "step": 2,
+        "title": "Curated Selection",
+        "description": "Carefully selected properties with professional photography, virtual tours, and honest assessments.",
+        "icon": "portfolio",
+        "timeline": "Within 24-48 hours"
+      },
+      {
+        "step": 3,
+        "title": "Property Viewing",
+        "description": "Private viewings or detailed virtual tours helping you make informed decisions.",
+        "icon": "video",
+        "timeline": "As needed"
+      },
+      {
+        "step": 4,
+        "title": "Reservation",
+        "description": "Professional rental agreement, secure payments, complete transparency.",
+        "icon": "document-sign",
+        "timeline": "1-3 days"
+      },
+      {
+        "step": 5,
+        "title": "Pre-Arrival",
+        "description": "Property preparation, welcome provisions, comprehensive information for your arrival.",
+        "icon": "checklist",
+        "timeline": "Week before"
+      },
+      {
+        "step": 6,
+        "title": "Concierge Support",
+        "description": "Personal handover and 24/7 support throughout your stay ensuring perfect experience.",
+        "icon": "key-handover",
+        "timeline": "During stay"
+      }
+    ]
+  },
+  "expertise": {
+    "heading": "Saint-Cézaire-sur-Siagne Rental Specialists",
+    "qualifications": [
+      "Licensed French Real Estate Agency",
+      "Specialist Saint-Cézaire-sur-Siagne Division",
+      "Multilingual Client Services",
+      "24/7 Guest Support"
+    ],
+    "yearsExperience": "12+ years managing French Riviera luxury rentals",
+    "propertiesSold": "500+ successful rental placements annually",
+    "clientSatisfaction": "97% guest satisfaction rating"
+  },
+  "locationInsights": {
+    "heading": "Why Choose Saint-Cézaire-sur-Siagne",
+    "description": "Saint-Cézaire-sur-Siagne offers a distinctive French Riviera experience. Medieval village with caves and valley views, the area attracts discerning guests seeking low-medium accommodation in an authentic setting.\n\nThe location provides excellent access to beaches, restaurants, cultural attractions, and all Côte d'Azur amenities while maintaining its unique character. Properties range from charming village residences to contemporary villas, each offering quality and comfort.\n\nWith excellent connectivity to Nice Airport, Cannes, and surrounding areas, Saint-Cézaire-sur-Siagne serves as an ideal base for exploring the French Riviera while enjoying a more intimate, local experience.",
+    "highlights": [
+      "Grottes (caves)",
+      "Medieval",
+      "Valley views",
+      "Nature",
+      "Low-Medium luxury appeal",
+      "Excellent French Riviera location",
+      "Local authentic atmosphere"
+    ],
+    "averagePropertyPrices": "€2,000 - €20,000 per week depending on property and season",
+    "marketTrends": "Steady demand from international guests seeking authentic French Riviera experience with modern comfort."
+  },
+  "testimonials": [
+    {
+      "quote": "Our Saint-Cézaire-sur-Siagne villa was perfect. The property exceeded expectations, the location was ideal, and Azure & Stone's service was impeccable throughout our stay.",
+      "author": "Anonymous Client",
+      "location": "International",
+      "service": "Luxury Rentals",
+      "rating": 5
+    }
+  ],
+  "faq": {
+    "heading": "Saint-Cézaire-sur-Siagne Rental FAQs",
+    "questions": [
+      {
+        "question": "What makes Saint-Cézaire-sur-Siagne special for rentals?",
+        "answer": "Saint-Cézaire-sur-Siagne offers medieval village with caves and valley views. The area combines grottes (caves), medieval making it perfect for guests seeking authentic French Riviera experience with modern luxury amenities."
+      },
+      {
+        "question": "What is included in rental prices?",
+        "answer": "Rental rates include property, linens, towels, basic utilities, and property management. Additional costs may include tourist tax, cleaning, security deposit (refundable), and specific concierge services. Complete transparency provided upfront."
+      },
+      {
+        "question": "Can you arrange concierge services?",
+        "answer": "Absolutely. Our concierge arranges everything enhancing your Saint-Cézaire-sur-Siagne stay: private chefs, restaurant reservations, activities, transfers, and all services ensuring exceptional experience."
+      },
+      {
+        "question": "How close is Saint-Cézaire-sur-Siagne to main attractions?",
+        "answer": "Saint-Cézaire-sur-Siagne provides excellent access to French Riviera attractions while maintaining local charm. Nice Airport, Cannes, beaches, and cultural sites are easily accessible, making it ideal base for exploration."
+      }
+    ]
+  },
+  "relatedServices": [
+    {
+      "serviceName": "Property Search & Acquisition",
+      "serviceSlug": "property-search",
+      "shortDescription": "Love Saint-Cézaire-sur-Siagne? We can help you find your perfect property to purchase"
+    },
+    {
+      "serviceName": "Lifestyle Concierge",
+      "serviceSlug": "lifestyle-concierge",
+      "shortDescription": "Bespoke concierge services enhancing your French Riviera experience"
+    },
+    {
+      "serviceName": "Relocation Services",
+      "serviceSlug": "relocation-services",
+      "shortDescription": "Comprehensive support for relocating to Saint-Cézaire-sur-Siagne and the French Riviera"
+    }
+  ],
+  "gallery": {
+    "heading": "Featured Saint-Cézaire-sur-Siagne Properties",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1682377521697-bc598b52b08a?ixlib=rb-4.0.3&w=1920&q=80",
+        "alt": "Luxury villa Saint-Cézaire-sur-Siagne",
+        "caption": "Exceptional Saint-Cézaire-sur-Siagne rental property",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1521783593447-5702b9bfd267?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Saint-Cézaire-sur-Siagne location",
+        "caption": "Beautiful Saint-Cézaire-sur-Siagne setting",
+        "category": "location"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1758612853656-def5033bccb5?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Villa interior Saint-Cézaire-sur-Siagne",
+        "caption": "Elegant interiors with modern amenities",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1762195804027-04a19d9d3ab6?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Saint-Cézaire-sur-Siagne lifestyle",
+        "caption": "French Riviera lifestyle in Saint-Cézaire-sur-Siagne",
+        "category": "lifestyle"
+      }
+    ]
+  },
+  "callToAction": {
+    "heading": "Find Your Perfect Saint-Cézaire-sur-Siagne Rental",
+    "description": "Explore our collection of luxury properties in Saint-Cézaire-sur-Siagne. Contact specialists to discover available rentals.",
+    "ctaPrimary": "View Available Properties",
+    "ctaSecondary": "Speak with Saint-Cézaire-sur-Siagne Specialist",
+    "contactInfo": {
+      "phone": "+33 (0)4 93 XX XX XX",
+      "email": "rentals@azureandstone.com",
+      "officeAddress": "Saint-Cézaire-sur-Siagne, French Riviera",
+      "availability": "Monday - Sunday, 9:00 - 20:00 CET (24/7 emergency support)"
+    }
+  },
+  "metadata": {
+    "typicalTimeline": "Bookings confirmed within 24-48 hours",
+    "pricingInfo": "Seasonal rentals from €2,000/week. Long-term options available with preferential rates.",
+    "serviceArea": "Saint-Cézaire-sur-Siagne and surrounding areas",
+    "availability": "Year-round availability with 24/7 emergency support during stays",
+    "emergencyAvailable": true,
+    "languagesSpoken": [
+      "English",
+      "French",
+      "Italian",
+      "Russian",
+      "German",
+      "Spanish"
+    ],
+    "targetClient": "Discerning travelers, seasonal residents, families, executives seeking French Riviera luxury"
+  }
+}

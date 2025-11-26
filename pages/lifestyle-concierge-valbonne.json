@@ -1,0 +1,220 @@
+{
+  "id": "lifestyle-concierge-valbonne",
+  "service": "Lifestyle Concierge",
+  "serviceSlug": "lifestyle-concierge",
+  "location": "Valbonne",
+  "locationSlug": "valbonne",
+  "serviceNiche": "Luxury Real Estate",
+  "businessName": "Azure & Stone",
+  "seo": {
+    "pageTitle": "Lifestyle Concierge Valbonne | Bespoke Services | Azure & Stone",
+    "metaDescription": "Exclusive lifestyle concierge in Valbonne. Restaurant reservations, yacht charters, private chefs, event access. Seamless luxury living on the French Riviera.",
+    "keywords": [
+      "lifestyle concierge",
+      "personal concierge",
+      "luxury services",
+      "French Riviera lifestyle"
+    ],
+    "localKeywords": [
+      "Valbonne concierge",
+      "concierge services Valbonne",
+      "luxury living Valbonne"
+    ],
+    "ogImage": "https://images.unsplash.com/photo-1562281302-809108fd533c?ixlib=rb-4.0.3&w=1200&q=80",
+    "schema": "Service"
+  },
+  "hero": {
+    "headline": "Bespoke Lifestyle Concierge in Valbonne",
+    "subheadline": "Seamlessly integrate into French Riviera life with personalized services",
+    "backgroundImage": {
+      "url": "https://images.unsplash.com/photo-1569263979104-865ab7cd8d13?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Luxury yacht on the French Riviera",
+      "caption": "Experience the finest French Riviera lifestyle"
+    },
+    "ctaPrimary": "Explore Services",
+    "ctaSecondary": "Contact Concierge"
+  },
+  "introduction": {
+    "heading": "Your Gateway to Valbonne's Finest Experiences",
+    "description": "Living in Valbonne offers the perfect blend of authentic Provençal charm and modern sophistication. Our lifestyle concierge service provides seamless access to the finest restaurants, cultural experiences, private services, and hidden gems that make Valbonne special.\n\nWhether you're a new resident, seasonal visitor, or busy professional, our dedicated concierge team handles every detail with discretion and expertise. From securing impossible reservations to arranging yacht charters, we ensure your Valbonne lifestyle is effortless and extraordinary.",
+    "shortDescription": "Bespoke lifestyle concierge services in Valbonne providing seamless access to French Riviera experiences."
+  },
+  "benefits": {
+    "heading": "The Azure & Stone Concierge Advantage",
+    "benefitsList": [
+      {
+        "title": "Exclusive Restaurant Access",
+        "description": "Secure reservations at the French Riviera's most sought-after dining venues, from Michelin-starred establishments to hidden local gems.",
+        "icon": "restaurant"
+      },
+      {
+        "title": "Yacht & Transportation",
+        "description": "Private yacht charters, helicopter transfers, chauffeur services, and luxury vehicle rentals coordinated seamlessly.",
+        "icon": "yacht"
+      },
+      {
+        "title": "Household Services",
+        "description": "Connect with exceptional private chefs, housekeepers, nannies, and trusted staff.",
+        "icon": "home"
+      },
+      {
+        "title": "Event Access",
+        "description": "VIP access to Cannes Film Festival, Monaco Grand Prix, cultural events, and exclusive gatherings.",
+        "icon": "ticket"
+      },
+      {
+        "title": "Lifestyle Experiences",
+        "description": "Golf bookings, spa reservations, wine tastings, private tours, and bespoke activities.",
+        "icon": "concierge-bell"
+      }
+    ]
+  },
+  "process": {
+    "heading": "How Our Concierge Service Works",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Consultation",
+        "description": "In-depth conversation about your lifestyle and preferences.",
+        "icon": "consultation",
+        "timeline": "Initial meeting"
+      },
+      {
+        "step": 2,
+        "title": "Planning",
+        "description": "Develop tailored service plan based on your needs.",
+        "icon": "planning",
+        "timeline": "Customized"
+      },
+      {
+        "step": 3,
+        "title": "Execution",
+        "description": "Handle all arrangements and coordination professionally.",
+        "icon": "execution",
+        "timeline": "24-48 hours"
+      },
+      {
+        "step": 4,
+        "title": "Support",
+        "description": "Ongoing relationship management ensuring excellence.",
+        "icon": "feedback",
+        "timeline": "Continuous"
+      }
+    ]
+  },
+  "expertise": {
+    "heading": "Trusted Local Expertise",
+    "qualifications": [
+      "Established concierge team",
+      "Multilingual staff",
+      "Verified network",
+      "Luxury service experience"
+    ],
+    "yearsExperience": "10+ years serving Valbonne",
+    "clientSatisfaction": "98% satisfaction"
+  },
+  "locationInsights": {
+    "heading": "Valbonne's Lifestyle & Culture",
+    "description": "Valbonne offers authentic Provençal character with international sophistication. The medieval village hosts a vibrant weekly market, outstanding golf courses, and international schools. Located 20 minutes from Cannes and 25 minutes from Nice Airport, Valbonne provides ideal access while maintaining peaceful countryside charm.",
+    "highlights": [
+      "Friday village market",
+      "Michelin dining nearby",
+      "Golf courses",
+      "International schools",
+      "Cannes proximity",
+      "Outdoor activities"
+    ]
+  },
+  "testimonials": [
+    {
+      "quote": "Exceptional service arranging everything from household staff to restaurant reservations. Invaluable support.",
+      "author": "Client",
+      "location": "London, UK",
+      "service": "Lifestyle Concierge",
+      "rating": 5
+    }
+  ],
+  "faq": {
+    "heading": "Lifestyle Concierge FAQs",
+    "questions": [
+      {
+        "question": "How much does it cost?",
+        "answer": "Flexible packages: annual retainers, monthly subscriptions, or pay-per-request. Contact for personalized pricing."
+      },
+      {
+        "question": "What can you arrange?",
+        "answer": "Restaurant reservations, yacht charters, household staff, event access, property care, transportation, and bespoke experiences."
+      },
+      {
+        "question": "Response time?",
+        "answer": "Simple bookings within hours. Complex arrangements 24-48 hours. Urgent needs prioritized."
+      },
+      {
+        "question": "Who can use the service?",
+        "answer": "Anyone residing in or visiting Valbonne and the French Riviera."
+      }
+    ]
+  },
+  "relatedServices": [
+    {
+      "serviceName": "Relocation Services",
+      "serviceSlug": "relocation-services",
+      "shortDescription": "Relocation support for Valbonne"
+    },
+    {
+      "serviceName": "Property Management",
+      "serviceSlug": "property-management",
+      "shortDescription": "Estate management services"
+    }
+  ],
+  "gallery": {
+    "heading": "Valbonne Lifestyle",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1569263979104-865ab7cd8d13?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Yacht",
+        "caption": "Private yacht charters",
+        "category": "lifestyle"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Dining",
+        "caption": "Fine dining access",
+        "category": "lifestyle"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1559329007-40df8a9345d8?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Restaurant",
+        "caption": "Exclusive venues",
+        "category": "lifestyle"
+      }
+    ]
+  },
+  "callToAction": {
+    "heading": "Elevate Your Valbonne Lifestyle",
+    "description": "Contact our concierge team to enhance your French Riviera experience.",
+    "ctaPrimary": "Contact Concierge",
+    "ctaSecondary": "Learn More",
+    "contactInfo": {
+      "phone": "+33 (0)4 93 XX XX XX",
+      "email": "concierge@azureandstone.com",
+      "officeAddress": "Valbonne, French Riviera",
+      "availability": "Monday - Saturday, 9:00 - 20:00 CET"
+    }
+  },
+  "metadata": {
+    "typicalTimeline": "24-48 hours",
+    "pricingInfo": "Flexible packages available",
+    "serviceArea": "Valbonne and French Riviera",
+    "availability": "Monday-Saturday 9:00-20:00",
+    "emergencyAvailable": true,
+    "languagesSpoken": [
+      "English",
+      "French",
+      "Italian",
+      "German",
+      "Russian"
+    ],
+    "targetClient": "Valbonne residents and visitors"
+  }
+}

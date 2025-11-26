@@ -1,0 +1,282 @@
+{
+  "id": "property-valuation-valbonne",
+  "service": "Property Valuation",
+  "serviceSlug": "property-valuation",
+  "location": "Valbonne",
+  "locationSlug": "valbonne",
+  "serviceNiche": "Luxury Real Estate",
+  "businessName": "Azure & Stone",
+
+  "seo": {
+    "pageTitle": "Property Valuation Valbonne | Expert Market Analysis",
+    "metaDescription": "Professional property valuation services in Valbonne. Accurate market analysis, comparable sales data, and expert assessment for luxury estates and villas.",
+    "keywords": ["property valuation", "Valbonne real estate valuation", "property appraisal", "market analysis", "luxury property assessment"],
+    "localKeywords": ["Valbonne property valuation", "real estate valuation Valbonne", "property assessment Valbonne", "Valbonne market analysis"],
+    "ogImage": "https://images.unsplash.com/photo-1661963890332?ixlib=rb-4.0.3&w=1200&q=80",
+    "schema": "Service"
+  },
+
+  "hero": {
+    "headline": "Professional Property Valuation in Valbonne",
+    "subheadline": "Accurate market analysis and expert assessment for informed property decisions",
+    "backgroundImage": {
+      "url": "https://images.unsplash.com/photo-1661963890332?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Luxury property assessment and valuation in Valbonne",
+      "caption": "Expert property valuation services in Valbonne"
+    },
+    "ctaPrimary": "Request Property Valuation",
+    "ctaSecondary": "Learn About Our Process"
+  },
+
+  "introduction": {
+    "heading": "Trusted Property Valuation Expertise in Valbonne",
+    "description": "Understanding the true market value of your Valbonne property requires deep local expertise, comprehensive market knowledge, and professional assessment methodology. Azure & Stone provides accurate property valuations for luxury villas, estates, and residences throughout Valbonne and the surrounding area.\n\nWhether you're considering selling your property, refinancing, settling an estate, or simply understanding your asset's current value, our professional valuation service delivers the detailed market analysis you need. We combine extensive knowledge of Valbonne's unique property market with rigorous comparable sales analysis, current market trends, and professional assessment of your property's specific features and condition.\n\nOur valuations are comprehensive, transparent, and designed to provide you with complete confidence in understanding your property's position in the Valbonne luxury real estate market. We serve property owners, potential buyers, investors, legal professionals, and financial institutions requiring accurate, defensible property valuations.",
+    "shortDescription": "Expert property valuation services in Valbonne providing accurate market analysis and professional assessment for luxury properties."
+  },
+
+  "benefits": {
+    "heading": "Why Choose Azure & Stone for Valbonne Property Valuation",
+    "benefitsList": [
+      {
+        "title": "Deep Valbonne Market Knowledge",
+        "description": "Our team possesses intimate knowledge of Valbonne's property market, including the medieval village center, Sophia Antipolis area, prestigious golf estates, and surrounding countryside. We understand the value drivers specific to each neighborhood and property type.",
+        "icon": "map-location"
+      },
+      {
+        "title": "Comprehensive Comparable Analysis",
+        "description": "We analyze recent sales of similar properties in Valbonne, considering location, size, features, condition, and market timing. This data-driven approach ensures your valuation reflects actual market conditions rather than assumptions.",
+        "icon": "chart-line"
+      },
+      {
+        "title": "Professional Property Assessment",
+        "description": "Our valuations include detailed property inspection, assessing construction quality, condition, features, land characteristics, views, and all factors affecting market value. We provide thorough documentation of our findings.",
+        "icon": "clipboard-check"
+      },
+      {
+        "title": "Current Market Trend Analysis",
+        "description": "Valbonne's property market evolves continuously. We monitor market trends, buyer demand patterns, inventory levels, and economic factors to ensure your valuation reflects current market dynamics, not outdated data.",
+        "icon": "trending-up"
+      },
+      {
+        "title": "Clear, Detailed Reporting",
+        "description": "You receive a comprehensive valuation report documenting our methodology, comparable properties analyzed, market conditions, property assessment, and final valuation conclusion. Our reports are clear, professional, and suitable for any purpose.",
+        "icon": "file-document"
+      },
+      {
+        "title": "Objective, Independent Analysis",
+        "description": "Our valuations are unbiased professional assessments based on market data and property characteristics. We provide honest, accurate valuations whether you're buying, selling, or simply seeking to understand your property's value.",
+        "icon": "balance-scale"
+      }
+    ]
+  },
+
+  "process": {
+    "heading": "Our Property Valuation Process",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Initial Consultation",
+        "description": "We begin by understanding your valuation needs and property details. Whether you require a valuation for sale preparation, financial purposes, estate planning, or general information, we tailor our approach accordingly. We discuss your property's location, type, size, and any unique features that may affect value.",
+        "icon": "consultation",
+        "timeline": "30 minutes"
+      },
+      {
+        "step": 2,
+        "title": "Market Research & Comparable Analysis",
+        "description": "Our team conducts comprehensive research on recent sales in Valbonne, focusing on properties comparable to yours in terms of location, size, type, and features. We analyze pricing trends, time on market, buyer demand patterns, and current inventory levels to understand the market context for your valuation.",
+        "icon": "research",
+        "timeline": "1-2 days"
+      },
+      {
+        "step": 3,
+        "title": "Property Inspection & Assessment",
+        "description": "We conduct a detailed on-site inspection of your property, assessing construction quality, condition, layout, features, land characteristics, views, landscaping, and all factors affecting market value. We document the property thoroughly with measurements, photographs, and detailed notes.",
+        "icon": "home-inspect",
+        "timeline": "1-2 hours on-site"
+      },
+      {
+        "step": 4,
+        "title": "Valuation Analysis",
+        "description": "Combining market data, comparable sales analysis, and property assessment, we determine your property's fair market value. We consider location-specific factors affecting Valbonne properties including proximity to Sophia Antipolis, golf courses, the village center, schools, and amenities.",
+        "icon": "calculator",
+        "timeline": "2-3 days"
+      },
+      {
+        "step": 5,
+        "title": "Detailed Valuation Report",
+        "description": "You receive a comprehensive written report documenting our valuation methodology, comparable properties analyzed, property assessment findings, market conditions overview, and our final valuation conclusion. The report includes supporting data, photographs, and clear explanation of our reasoning.",
+        "icon": "report",
+        "timeline": "Delivered within 5-7 days"
+      },
+      {
+        "step": 6,
+        "title": "Review & Consultation",
+        "description": "We meet to review the valuation report, answer your questions, and discuss the findings in detail. If you're considering selling, we can provide strategic advice on positioning your property in the Valbonne market. We remain available for follow-up questions and guidance.",
+        "icon": "handshake",
+        "timeline": "As needed"
+      }
+    ]
+  },
+
+  "expertise": {
+    "heading": "Valuation Expertise You Can Trust",
+    "qualifications": [
+      "Licensed French Real Estate Professionals",
+      "FNAIM Certified Valuers",
+      "15+ Years Valbonne Market Experience",
+      "Professional Indemnity Insurance"
+    ],
+    "yearsExperience": "15+ years providing property valuations in Valbonne",
+    "propertiesSold": "200+ Valbonne property valuations completed",
+    "clientSatisfaction": "100% client satisfaction with valuation accuracy"
+  },
+
+  "locationInsights": {
+    "heading": "Understanding Valbonne's Unique Property Market",
+    "description": "Valbonne's property market is characterized by exceptional diversity and strong demand from international buyers. The medieval village center offers charming stone houses with historic character, commanding premium prices for authenticity and village lifestyle. Properties in Sophia Antipolis attract technology professionals seeking modern homes near their workplace, while prestigious golf estates like Terre Blanche and Royal Mougins represent the pinnacle of luxury Valbonne living.\n\nProperty values in Valbonne are influenced by multiple factors including proximity to the village center, views (sea views command significant premiums), land size, proximity to golf courses, privacy, and access to international schools. The Sophia Antipolis effect creates strong rental demand and sustained property values. Recent market trends show continued appreciation, with luxury properties (€2M+) experiencing particularly strong demand from international buyers seeking the Valbonne lifestyle.\n\nOur valuation methodology accounts for all these Valbonne-specific factors, ensuring accurate assessment whether your property is a village house, contemporary villa, golf estate, or countryside bastide.",
+    "highlights": [
+      "Medieval village properties: €800K-€3M depending on size and condition",
+      "Sophia Antipolis modern homes: €1M-€4M for executives and professionals",
+      "Golf estate properties: €2M-€15M+ at Terre Blanche, Royal Mougins",
+      "Countryside villas with land: €1.5M-€8M depending on size and features",
+      "Strong international buyer demand maintains property values",
+      "Proximity to Nice Airport (25min) adds significant value",
+      "International schools nearby increase family home values"
+    ],
+    "averagePropertyPrices": "€1.2M - €6M for luxury properties, with golf estates and exceptional properties reaching €15M+",
+    "marketTrends": "Steady appreciation of 3-5% annually; strong demand for properties near Sophia Antipolis and golf courses"
+  },
+
+  "testimonials": [
+    {
+      "quote": "We needed an accurate valuation for estate planning purposes. Azure & Stone's comprehensive report gave us complete confidence in the assessment. Their knowledge of Valbonne property values was exceptional.",
+      "author": "Philippe & Marie D.",
+      "location": "Valbonne Village",
+      "service": "Property Valuation",
+      "rating": 5
+    },
+    {
+      "quote": "Before listing our property, we wanted an independent valuation to understand realistic market value. The detailed analysis helped us price correctly and we sold within two months at the valuation price.",
+      "author": "Richard M.",
+      "location": "Sophia Antipolis, Valbonne",
+      "service": "Property Valuation",
+      "rating": 5
+    },
+    {
+      "quote": "The valuation report was thorough, professional, and clearly explained. It gave us the information we needed for refinancing. Highly recommend their services.",
+      "author": "Anonymous Client",
+      "location": "Valbonne Golf Estate",
+      "service": "Property Valuation",
+      "rating": 5
+    }
+  ],
+
+  "faq": {
+    "heading": "Property Valuation FAQs",
+    "questions": [
+      {
+        "question": "How long does a property valuation take in Valbonne?",
+        "answer": "Our standard valuation process takes 5-7 business days from initial consultation to delivery of the comprehensive written report. This includes market research, property inspection, comparable analysis, and report preparation. If you require an expedited valuation for urgent purposes, we can often accommodate faster turnaround - please discuss your timeline during initial consultation."
+      },
+      {
+        "question": "What's included in your valuation report?",
+        "answer": "Our comprehensive valuation reports include: detailed property description and assessment, comparable sales analysis with specific properties and prices, current market conditions overview, location-specific factors affecting value, photographs and measurements, explanation of valuation methodology, and our professional opinion of market value. The report is suitable for any purpose including sale preparation, financing, estate planning, legal matters, or personal information."
+      },
+      {
+        "question": "How do you determine comparable properties in Valbonne?",
+        "answer": "We identify properties similar to yours that have sold recently in Valbonne, considering location, property type, size, land area, features, condition, and views. Valbonne's diverse market means we carefully match comparables - a village house compares to other village houses, golf estate properties to similar golf properties. We adjust for differences and explain our reasoning in the report."
+      },
+      {
+        "question": "Is your valuation legally binding or recognized by banks?",
+        "answer": "Our valuations are professional opinions of market value prepared by licensed real estate professionals. While not legal appraisals (which require certified appraisers in France), our valuations are widely accepted by banks, legal professionals, and for most purposes. If you specifically require a certified appraisal for legal proceedings, we can refer you to certified appraisers and coordinate the process."
+      },
+      {
+        "question": "How much does a property valuation cost in Valbonne?",
+        "answer": "Valuation fees depend on property type, size, and complexity. Standard valuations for typical Valbonne properties range from €800-€2,500. Larger estates, properties requiring extensive research, or expedited valuations may cost more. We provide a clear fee quote during initial consultation before proceeding. If you subsequently list your property for sale with Azure & Stone, we credit the valuation fee toward our commission."
+      },
+      {
+        "question": "Can you value a property I'm considering purchasing?",
+        "answer": "Absolutely. Many buyers commission independent valuations before making offers to ensure they're paying fair market value. We provide objective assessment based on comparable sales and market conditions, helping you make informed purchasing decisions. This is particularly valuable for off-market properties or when you're unfamiliar with Valbonne's market."
+      },
+      {
+        "question": "How current is your market data for Valbonne?",
+        "answer": "We maintain continuously updated databases of Valbonne property sales, current listings, and market trends. Our comparable analysis uses the most recent sales available, typically within the past 6-12 months, with greater weight given to more recent transactions. We monitor the Valbonne market daily and understand current conditions, buyer demand, and pricing trends."
+      },
+      {
+        "question": "What factors most affect property values in Valbonne?",
+        "answer": "Key value drivers in Valbonne include: location (village center, Sophia Antipolis proximity, golf estates), views (sea views add 20-40% premium), land size, privacy, property condition and quality, proximity to international schools, golf course access, and modern amenities. Properties within 10 minutes of the village center or Sophia Antipolis command premiums. We assess all these factors in determining your property's value."
+      }
+    ]
+  },
+
+  "relatedServices": [
+    {
+      "serviceName": "Property Sales & Marketing",
+      "serviceSlug": "property-sales",
+      "shortDescription": "Professional marketing and sales services to achieve optimal value for your Valbonne property"
+    },
+    {
+      "serviceName": "Investment Advisory",
+      "serviceSlug": "investment-advisory",
+      "shortDescription": "Strategic guidance on Valbonne property investment opportunities and market analysis"
+    },
+    {
+      "serviceName": "Property Search & Acquisition",
+      "serviceSlug": "property-search",
+      "shortDescription": "Expert assistance finding and purchasing the perfect property in Valbonne"
+    }
+  ],
+
+  "gallery": {
+    "heading": "Professional Property Assessment",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1661963890332?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Professional property valuation and market analysis",
+        "caption": "Comprehensive property assessment and valuation",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1448630360428-65456885c650?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Luxury property exterior evaluation",
+        "caption": "Detailed property inspection and assessment",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Modern luxury villa in Valbonne",
+        "caption": "Valbonne luxury property valuation expertise",
+        "category": "location"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1582407947304-fd86f028f716?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Property valuation report and analysis",
+        "caption": "Comprehensive valuation reports and market analysis",
+        "category": "property"
+      }
+    ]
+  },
+
+  "callToAction": {
+    "heading": "Request Your Professional Property Valuation",
+    "description": "Whether you're preparing to sell, need financial documentation, or simply want to understand your Valbonne property's current market value, our expert valuation service provides the accurate, comprehensive analysis you need.",
+    "ctaPrimary": "Request Property Valuation",
+    "ctaSecondary": "Schedule Consultation",
+    "contactInfo": {
+      "phone": "+33 (0)4 93 XX XX XX",
+      "email": "valuation@azureandstone.com",
+      "officeAddress": "Valbonne, French Riviera",
+      "availability": "Monday - Friday, 9:00 - 18:00 CET"
+    }
+  },
+
+  "metadata": {
+    "typicalTimeline": "5-7 business days for comprehensive valuation report",
+    "pricingInfo": "Valuation fees from €800-€2,500 depending on property complexity. Fee credited toward commission if you list with Azure & Stone.",
+    "serviceArea": "Valbonne, Sophia Antipolis, Opio, and surrounding areas",
+    "availability": "Monday-Friday 9:00-18:00, Saturday by appointment",
+    "emergencyAvailable": false,
+    "languagesSpoken": ["English", "French", "Italian", "German"],
+    "targetClient": "Property owners, buyers, investors, legal professionals, and financial institutions requiring accurate Valbonne property valuations"
+  }
+}

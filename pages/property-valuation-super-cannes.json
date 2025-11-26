@@ -1,0 +1,223 @@
+{
+  "id": "property-valuation-super-cannes",
+  "service": "Property Valuation",
+  "serviceSlug": "property-valuation",
+  "location": "Super Cannes",
+  "locationSlug": "super-cannes",
+  "serviceNiche": "Luxury Real Estate",
+  "businessName": "Azure & Stone",
+  "seo": {
+    "pageTitle": "Property Valuation Super Cannes | Panoramic Villa Assessment",
+    "metaDescription": "Expert property valuation in Super Cannes. Professional assessment of contemporary villas with panoramic Mediterranean views. Accurate market analysis.",
+    "keywords": ["Super Cannes property valuation", "villa valuation Cannes", "panoramic property appraisal", "luxury villa assessment"],
+    "localKeywords": ["Super Cannes valuation", "property assessment Super Cannes", "villa valuation Super Cannes"],
+    "ogImage": "https://images.unsplash.com/photo-1682942360754?ixlib=rb-4.0.3&w=1200&q=80",
+    "schema": "Service"
+  },
+  "hero": {
+    "headline": "Super Cannes Property Valuation Experts",
+    "subheadline": "Specialized assessment for panoramic villas and contemporary luxury estates",
+    "backgroundImage": {
+      "url": "https://images.unsplash.com/photo-1682942360754?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Contemporary villa with panoramic views in Super Cannes",
+      "caption": "Expert valuation of Super Cannes luxury properties"
+    },
+    "ctaPrimary": "Request Valuation",
+    "ctaSecondary": "Super Cannes Market Insights"
+  },
+  "introduction": {
+    "heading": "Super Cannes Villa Valuation Excellence",
+    "description": "Super Cannes represents Cannes' premier contemporary villa market, where properties command exceptional values for dramatic panoramic views stretching from the Mediterranean to the Alps. Azure & Stone provides expert valuation services tailored to Super Cannes' unique luxury market, understanding the factors that drive value in this prestigious hillside location.\n\nValuing Super Cannes properties requires expertise in assessing view quality and orientation, contemporary architecture and modern amenities, privacy and land size, proximity to Cannes center while maintaining exclusivity, and the premium commanded by this prestigious address. Our comprehensive valuations help property owners and buyers understand market positioning in this exceptional location.\n\nWhether you're preparing to sell your Super Cannes villa, considering a purchase, or require valuation for financial or investment purposes, our specialized expertise ensures accurate assessment reflective of this distinctive luxury market.",
+    "shortDescription": "Expert property valuation for Super Cannes villas providing accurate assessment of panoramic properties and contemporary luxury estates."
+  },
+  "benefits": {
+    "heading": "Super Cannes Valuation Expertise",
+    "benefitsList": [
+      {
+        "title": "View Quality Assessment",
+        "description": "Super Cannes properties are valued primarily for exceptional views. We expertly assess view quality, orientation, panoramic scope, and how views impact property value - often representing 30-40% of total value.",
+        "icon": "view-panoramic"
+      },
+      {
+        "title": "Contemporary Architecture Expertise",
+        "description": "Super Cannes features modern and contemporary architecture. We evaluate architectural quality, design distinction, modern amenities, smart home technology, and how contemporary design elements affect market value.",
+        "icon": "architecture-modern"
+      },
+      {
+        "title": "Privacy & Land Valuation",
+        "description": "Super Cannes properties typically offer substantial land and privacy. We properly assess land value, usable outdoor space, privacy levels, landscaping, and outdoor amenities including pools, terraces, and entertainment areas.",
+        "icon": "privacy-land"
+      },
+      {
+        "title": "Accessibility Analysis",
+        "description": "While Super Cannes offers views and privacy, accessibility to Cannes center affects value. We analyze proximity to amenities, road access quality, and balance of exclusivity with convenience in our valuations.",
+        "icon": "location-access"
+      },
+      {
+        "title": "Comparable Market Data",
+        "description": "We maintain comprehensive Super Cannes transaction data and understand pricing trends in this specific market. Our comparable analysis ensures accurate valuation based on actual market activity.",
+        "icon": "data-analysis"
+      },
+      {
+        "title": "Investment Potential Analysis",
+        "description": "Super Cannes offers strong investment potential. We can include rental income analysis, appreciation projections, and investment return calculations in our valuations when requested.",
+        "icon": "investment-chart"
+      }
+    ]
+  },
+  "process": {
+    "heading": "Our Super Cannes Valuation Process",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Property & Requirements Discussion",
+        "description": "We discuss your Super Cannes property including location within Super Cannes, views and orientation, villa size and features, land size, and your valuation needs. We explain our approach to valuing panoramic hillside properties.",
+        "icon": "consultation",
+        "timeline": "30-45 minutes"
+      },
+      {
+        "step": 2,
+        "title": "Super Cannes Market Research",
+        "description": "We analyze recent Super Cannes sales, focusing on properties with comparable views, size, and features. We examine pricing trends, view premiums, and market dynamics specific to this hillside luxury market.",
+        "icon": "market-research",
+        "timeline": "2-3 days"
+      },
+      {
+        "step": 3,
+        "title": "Comprehensive Villa Assessment",
+        "description": "We conduct detailed on-site inspection, evaluating views from various positions, architectural quality and condition, interior finishes and amenities, land characteristics and usability, outdoor spaces and features, and overall property presentation.",
+        "icon": "property-inspect",
+        "timeline": "2-3 hours"
+      },
+      {
+        "step": 4,
+        "title": "Valuation Analysis",
+        "description": "Combining market data and property assessment, we determine fair market value accounting for view premium, contemporary architecture value, land and privacy, and Super Cannes location prestige.",
+        "icon": "calculator",
+        "timeline": "3-4 days"
+      },
+      {
+        "step": 5,
+        "title": "Detailed Valuation Report",
+        "description": "You receive comprehensive report with property assessment, comparable sales analysis, view and location premium analysis, market overview, and professional valuation conclusion.",
+        "icon": "report-document",
+        "timeline": "7-10 days total"
+      }
+    ]
+  },
+  "expertise": {
+    "heading": "Super Cannes Valuation Authority",
+    "qualifications": [
+      "Luxury Villa Valuation Specialists",
+      "Super Cannes Market Experts",
+      "Contemporary Architecture Assessment",
+      "15+ Years Hillside Property Experience"
+    ],
+    "yearsExperience": "15+ years valuing Super Cannes and Cannes hillside properties",
+    "propertiesSold": "80+ Super Cannes property valuations",
+    "clientSatisfaction": "Exceptional accuracy in view property valuations"
+  },
+  "locationInsights": {
+    "heading": "Super Cannes Market Characteristics",
+    "description": "Super Cannes occupies the hillside above Cannes, offering spectacular 180-360° panoramic views encompassing the Mediterranean, Cannes Bay, Estérel mountains, and on clear days, the Alps. This location commands significant premiums over Cannes properties without views, with the view component often representing 30-40% of total property value.\n\nSuper Cannes properties typically feature contemporary architecture, substantial land (1,500-5,000m²), complete privacy, modern amenities including infinity pools and outdoor entertaining spaces, and secure access. The market attracts buyers seeking modern luxury, dramatic views, privacy, and proximity to Cannes amenities while avoiding dense urban living. Properties range from €3M for smaller villas to €20M+ for exceptional estates with superior views and size.",
+    "highlights": [
+      "Contemporary villas: €3M-€12M depending on size, views, and land",
+      "Exceptional estates: €12M-€20M+ for superior properties",
+      "View quality determines 30-40% of property value",
+      "Average land size: 2,000-4,000m² providing privacy",
+      "10-15 minutes to Cannes center and beaches",
+      "Strong demand from international buyers seeking modern luxury",
+      "Consistent appreciation averaging 4-5% annually"
+    ],
+    "averagePropertyPrices": "€4M - €10M for quality villas; exceptional properties €15M-€20M+",
+    "marketTrends": "Strong demand for modern villas with superior views; properties well-maintained and move-in ready command premiums"
+  },
+  "testimonials": [
+    {
+      "quote": "Azure & Stone's understanding of Super Cannes property values was excellent. They properly assessed our view premium and provided accurate valuation that matched our eventual sale price.",
+      "author": "Thomas & Claire B.",
+      "location": "Super Cannes",
+      "service": "Property Valuation",
+      "rating": 5
+    }
+  ],
+  "faq": {
+    "heading": "Super Cannes Valuation FAQs",
+    "questions": [
+      {
+        "question": "How much do views add to Super Cannes property values?",
+        "answer": "Views typically represent 30-40% of Super Cannes property values. Superior 180-360° panoramic views command maximum premiums. We assess view quality including scope (how much you see), orientation (sunset views particularly valued), clarity and distance, and whether views are permanent or at risk from future construction. Properties with exceptional views can command €1M-€3M more than similar properties with limited or no views."
+      },
+      {
+        "question": "How do Super Cannes values compare to Croisette properties?",
+        "answer": "Super Cannes offers different value proposition than Croisette. While Croisette commands highest prices per square meter (€15,000-€40,000/m²) for waterfront position, Super Cannes offers larger properties on substantial land for similar total prices. A €8M budget might buy 150m² Croisette apartment or 400m² Super Cannes villa on 3,000m² land with panoramic views. Different buyers are attracted to each - Super Cannes appeals to those seeking space, privacy, and views."
+      },
+      {
+        "question": "What factors most affect Super Cannes property values?",
+        "answer": "Key value drivers include: view quality (most important - 30-40% of value), contemporary architecture and condition, land size and usability, privacy levels, outdoor amenities (pool, terraces), proximity to Cannes center, security and gated access, and modern systems and technology. We assess all these factors in determining fair market value."
+      }
+    ]
+  },
+  "relatedServices": [
+    {
+      "serviceName": "Property Sales & Marketing",
+      "serviceSlug": "property-sales",
+      "shortDescription": "Expert marketing positioning Super Cannes villas for optimal value"
+    },
+    {
+      "serviceName": "Investment Advisory",
+      "serviceSlug": "investment-advisory",
+      "shortDescription": "Strategic guidance on Super Cannes property investment potential"
+    }
+  ],
+  "gallery": {
+    "heading": "Super Cannes Property Excellence",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1682942360754?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Contemporary villa Super Cannes with views",
+        "caption": "Modern luxury villa with panoramic Mediterranean views",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Infinity pool with panoramic views",
+        "caption": "Infinity pools and outdoor living spaces typical of Super Cannes",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Panoramic views from Super Cannes",
+        "caption": "Spectacular 180° views from Super Cannes hillside",
+        "category": "location"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Contemporary architecture details",
+        "caption": "Modern architectural excellence in Super Cannes",
+        "category": "property"
+      }
+    ]
+  },
+  "callToAction": {
+    "heading": "Request Super Cannes Property Valuation",
+    "description": "Our expertise in panoramic properties and contemporary luxury villas ensures accurate valuation of your Super Cannes property.",
+    "ctaPrimary": "Request Valuation",
+    "ctaSecondary": "Schedule Property Viewing",
+    "contactInfo": {
+      "phone": "+33 (0)4 93 XX XX XX",
+      "email": "valuation@azureandstone.com",
+      "officeAddress": "Cannes, French Riviera",
+      "availability": "Monday - Friday, 9:00 - 18:00 CET"
+    }
+  },
+  "metadata": {
+    "typicalTimeline": "7-10 business days",
+    "pricingInfo": "Valuation fees from €1,200-€3,000 depending on villa size",
+    "serviceArea": "Super Cannes and Cannes hillside properties",
+    "availability": "Monday-Friday 9:00-18:00",
+    "emergencyAvailable": false,
+    "languagesSpoken": ["English", "French", "Italian", "German", "Russian"],
+    "targetClient": "Super Cannes villa owners, luxury property buyers, investors seeking panoramic properties"
+  }
+}

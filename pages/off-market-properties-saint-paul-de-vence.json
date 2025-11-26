@@ -1,0 +1,212 @@
+{
+  "id": "off-market-properties-saint-paul-de-vence",
+  "service": "Off-Market Properties",
+  "serviceSlug": "off-market-properties",
+  "location": "Saint-Paul-de-Vence",
+  "locationSlug": "saint-paul-de-vence",
+  "serviceNiche": "Luxury Real Estate",
+  "businessName": "Azure & Stone",
+  "seo": {
+    "pageTitle": "Off-Market Properties in Saint-Paul-de-Vence | Exclusive Access | Azure & Stone",
+    "metaDescription": "Exclusive access to unlisted luxury properties in Saint-Paul-de-Vence. Art heritage and prestige. Ultra-discreet private sales.",
+    "keywords": [
+      "off-market Saint-Paul-de-Vence",
+      "exclusive Saint-Paul-de-Vence properties",
+      "private luxury estates"
+    ],
+    "localKeywords": [
+      "off-market Saint-Paul-de-Vence",
+      "exclusive properties Saint-Paul-de-Vence"
+    ],
+    "ogImage": "https://images.unsplash.com/photo-1651376589881-0e5a7eb15ae4",
+    "schema": "Service"
+  },
+  "hero": {
+    "headline": "Exclusive Off-Market Properties in Saint-Paul-de-Vence",
+    "subheadline": "Access Saint-Paul-de-Vence's most prestigious unlisted properties",
+    "backgroundImage": {
+      "url": "https://images.unsplash.com/photo-1651376589881-0e5a7eb15ae4",
+      "alt": "Luxury estate in Saint-Paul-de-Vence",
+      "caption": "Exclusive off-market property in Saint-Paul-de-Vence"
+    },
+    "ctaPrimary": "Request Private Access",
+    "ctaSecondary": "Schedule Consultation"
+  },
+  "introduction": {
+    "heading": "Access Saint-Paul-de-Vence's Most Sought-After Unlisted Properties",
+    "description": "Saint-Paul-de-Vence is a legendary artists' village with Fondation Maeght and art galleries. The finest properties here rarely reach the public market, changing hands through discreet private channels.\n\nAzure & Stone's relationships within Saint-Paul-de-Vence's luxury market provide qualified buyers with exclusive access to extraordinary unlisted opportunities. Through decades of connections with property owners and estate managers, we unlock properties available only through private networks.\n\nOur off-market service in Saint-Paul-de-Vence connects buyers with rare opportunities: Historic houses, artist residences. These transactions occur in absolute confidentiality, protecting privacy while providing access to Saint-Paul-de-Vence's most exceptional properties.",
+    "shortDescription": "Exclusive access to unlisted luxury properties in Saint-Paul-de-Vence. Historic houses, artist residences available only through private channels."
+  },
+  "benefits": {
+    "heading": "The Advantage of Off-Market Access in Saint-Paul-de-Vence",
+    "benefitsList": [
+      {
+        "title": "First Access",
+        "description": "See Saint-Paul-de-Vence's finest properties before they reach public market.",
+        "icon": "key"
+      },
+      {
+        "title": "Absolute Privacy",
+        "description": "Complete confidentiality protects your identity and financial details.",
+        "icon": "shield-check"
+      },
+      {
+        "title": "Reduced Competition",
+        "description": "Minimal competition results in favorable negotiating positions.",
+        "icon": "users-minus"
+      },
+      {
+        "title": "Reluctant Sellers",
+        "description": "Access Saint-Paul-de-Vence properties owners prefer not to list publicly.",
+        "icon": "handshake"
+      },
+      {
+        "title": "Exceptional Properties",
+        "description": "Off-market opportunities represent Saint-Paul-de-Vence's finest addresses.",
+        "icon": "star"
+      }
+    ]
+  },
+  "process": {
+    "heading": "Our Process for Saint-Paul-de-Vence",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Confidential Profile",
+        "description": "Private consultation to understand your requirements.",
+        "icon": "user-shield",
+        "timeline": "1 hour"
+      },
+      {
+        "step": 2,
+        "title": "Network Activation",
+        "description": "We discreetly inquire about unlisted properties.",
+        "icon": "network",
+        "timeline": "Ongoing"
+      },
+      {
+        "step": 3,
+        "title": "Property Presentation",
+        "description": "You receive detailed information under confidentiality.",
+        "icon": "presentation",
+        "timeline": "As opportunities arise"
+      },
+      {
+        "step": 4,
+        "title": "Private Viewings",
+        "description": "Discreet viewings without competing buyers.",
+        "icon": "eye",
+        "timeline": "Flexible"
+      },
+      {
+        "step": 5,
+        "title": "Negotiation",
+        "description": "We manage negotiations with market expertise.",
+        "icon": "balance-scale",
+        "timeline": "1-4 weeks"
+      },
+      {
+        "step": 6,
+        "title": "Transaction",
+        "description": "Coordinate completion maintaining confidentiality.",
+        "icon": "lock",
+        "timeline": "2-3 months"
+      }
+    ]
+  },
+  "expertise": {
+    "heading": "Why Azure & Stone for Saint-Paul-de-Vence",
+    "qualifications": [
+      "15+ years with Saint-Paul-de-Vence property owners",
+      "Trusted by international clients",
+      "Member of luxury property networks"
+    ],
+    "yearsExperience": "15+ years facilitating confidential transactions",
+    "propertiesSold": "200+ off-market properties transacted",
+    "clientSatisfaction": "100% discretion maintained"
+  },
+  "locationInsights": {
+    "heading": "Saint-Paul-de-Vence's Exclusive Property Landscape",
+    "description": "Saint-Paul-de-Vence is legendary artists' village with Fondation Maeght and art galleries. Off-market opportunities include Historic houses, artist residences. These represent Saint-Paul-de-Vence's most exceptional properties.",
+    "highlights": [
+      "Fondation Maeght",
+      "Art galleries",
+      "La Colombe d'Or"
+    ],
+    "averagePropertyPrices": "€2M - €10M+ for premium Saint-Paul-de-Vence properties",
+    "marketTrends": "Strong demand from international buyers."
+  },
+  "testimonials": [
+    {
+      "quote": "Azure & Stone delivered perfectly for our Saint-Paul-de-Vence search. Absolute discretion.",
+      "author": "Anonymous Client",
+      "location": "Switzerland",
+      "service": "Off-Market Properties",
+      "rating": 5
+    }
+  ],
+  "faq": {
+    "heading": "Saint-Paul-de-Vence Off-Market Questions",
+    "questions": [
+      {
+        "question": "Why sell off-market in Saint-Paul-de-Vence?",
+        "answer": "Privacy, security, and discretion. Off-market sales protect seller identity."
+      },
+      {
+        "question": "How is confidentiality maintained?",
+        "answer": "Confidentiality agreements, private viewings, secure communications."
+      }
+    ]
+  },
+  "relatedServices": [
+    {
+      "serviceName": "Property Search & Acquisition",
+      "serviceSlug": "property-search",
+      "shortDescription": "Comprehensive search in Saint-Paul-de-Vence"
+    }
+  ],
+  "gallery": {
+    "heading": "Exclusive Saint-Paul-de-Vence Properties",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1651376589881-0e5a7eb15ae4",
+        "alt": "Villa in Saint-Paul-de-Vence",
+        "caption": "Estate in Saint-Paul-de-Vence",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1680012590952-df33ea34a855",
+        "alt": "Hillside property",
+        "caption": "Private villa",
+        "category": "property"
+      }
+    ]
+  },
+  "callToAction": {
+    "heading": "Access Saint-Paul-de-Vence's Hidden Market",
+    "description": "Discover off-market properties in Saint-Paul-de-Vence. Schedule a confidential consultation.",
+    "ctaPrimary": "Request Consultation",
+    "ctaSecondary": "Register for Alerts",
+    "contactInfo": {
+      "phone": "+33 (0)4 93 XX XX XX",
+      "email": "confidential@azureandstone.com",
+      "officeAddress": "Saint-Paul-de-Vence, French Riviera",
+      "availability": "By appointment"
+    }
+  },
+  "metadata": {
+    "typicalTimeline": "Ongoing search",
+    "pricingInfo": "Commission discussed during consultation",
+    "serviceArea": "Saint-Paul-de-Vence and surrounding areas",
+    "availability": "For qualified buyers",
+    "emergencyAvailable": false,
+    "languagesSpoken": [
+      "English",
+      "French",
+      "Italian",
+      "German",
+      "Russian"
+    ],
+    "targetClient": "High-net-worth individuals seeking privacy in Saint-Paul-de-Vence"
+  }
+}

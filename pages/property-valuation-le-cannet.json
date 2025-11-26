@@ -1,0 +1,164 @@
+{
+  "id": "property-valuation-le-cannet",
+  "service": "Property Valuation",
+  "serviceSlug": "property-valuation",
+  "location": "Le Cannet",
+  "locationSlug": "le-cannet",
+  "serviceNiche": "Luxury Real Estate",
+  "businessName": "Azure & Stone",
+  "seo": {
+    "pageTitle": "Property Valuation Le Cannet | Expert Market Analysis",
+    "metaDescription": "Professional property valuation in Le Cannet. Hilltop town above Cannes with Bonnard Museum and residential calm. Accurate assessment by Azure & Stone.",
+    "keywords": [
+      "property valuation Le Cannet",
+      "Le Cannet real estate valuation",
+      "property appraisal"
+    ],
+    "localKeywords": [
+      "Le Cannet property valuation",
+      "real estate assessment Le Cannet"
+    ],
+    "ogImage": "https://images.unsplash.com/photo-1694175015319?ixlib=rb-4.0.3&w=1200&q=80",
+    "schema": "Service"
+  },
+  "hero": {
+    "headline": "Property Valuation in Le Cannet",
+    "subheadline": "Expert market analysis and accurate property assessment",
+    "backgroundImage": {
+      "url": "https://images.unsplash.com/photo-1670589953882?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Property in Le Cannet",
+      "caption": "Professional valuation services in Le Cannet"
+    },
+    "ctaPrimary": "Request Valuation",
+    "ctaSecondary": "Market Report"
+  },
+  "introduction": {
+    "heading": "Expert Property Valuation in Le Cannet",
+    "description": "Hilltop town above Cannes with Bonnard Museum and residential calm. Azure & Stone provides professional property valuation services in Le Cannet, combining deep local market knowledge with rigorous analysis and expert assessment. Whether you're preparing to sell, considering a purchase, or require valuation for financial purposes, our comprehensive service delivers the accurate market analysis you need. We understand Le Cannet's unique market characteristics and value drivers, ensuring precise valuations that reflect current market conditions and property-specific factors.",
+    "shortDescription": "Professional property valuation in Le Cannet providing expert market analysis and accurate assessment."
+  },
+  "benefits": {
+    "heading": "Professional Valuation Excellence",
+    "benefitsList": [
+      {
+        "title": "Le Cannet Market Expertise",
+        "description": "Deep knowledge of Le Cannet's property market including value drivers, pricing trends, and buyer demand patterns.",
+        "icon": "expertise"
+      },
+      {
+        "title": "Comprehensive Analysis",
+        "description": "Rigorous comparable sales analysis, current market trends, and professional property assessment for Le Cannet properties.",
+        "icon": "analysis"
+      },
+      {
+        "title": "Detailed Reporting",
+        "description": "Clear, comprehensive valuation reports suitable for any purpose including sale, purchase, financing, or planning.",
+        "icon": "report"
+      },
+      {
+        "title": "Accurate Assessment",
+        "description": "Professional property inspection and valuation methodology ensuring accurate, defensible market values.",
+        "icon": "accuracy"
+      }
+    ]
+  },
+  "locationInsights": {
+    "heading": "Le Cannet Property Market",
+    "description": "Hilltop town above Cannes with Bonnard Museum and residential calm The property market here offers distinct characteristics and appeal. Property values reflect local amenities, location benefits, buyer demand, and property-specific features. Our valuations account for all Le Cannet-specific factors.",
+    "highlights": [
+      "Pierre Bonnard Museum",
+      "Views over Cannes",
+      "Residential family-friendly",
+      "Proximity to Cannes center"
+    ],
+    "averagePropertyPrices": "€700K - €3M",
+    "marketTrends": "Market dynamics reflect location characteristics and buyer demand"
+  },
+  "testimonials": [
+    {
+      "quote": "Professional valuation service with excellent knowledge of Le Cannet's market. Clear reporting and accurate assessment.",
+      "author": "Property Owner",
+      "location": "Le Cannet",
+      "service": "Property Valuation",
+      "rating": 5
+    }
+  ],
+  "faq": {
+    "heading": "Property Valuation Questions",
+    "questions": [
+      {
+        "question": "How long does property valuation take?",
+        "answer": "Standard valuations typically take 5-7 business days from initial consultation to comprehensive written report delivery. Timeline includes market research, property inspection, analysis, and detailed report preparation."
+      },
+      {
+        "question": "What's included in the valuation report?",
+        "answer": "Comprehensive reports include property description and assessment, comparable sales analysis, market conditions overview, location factors, methodology explanation, and professional valuation opinion with supporting documentation."
+      },
+      {
+        "question": "How much does property valuation cost?",
+        "answer": "Valuation fees typically range €800-€2,500 depending on property type, size, and complexity. We provide clear fee quotes during initial consultation before proceeding."
+      }
+    ]
+  },
+  "relatedServices": [
+    {
+      "serviceName": "Property Sales & Marketing",
+      "serviceSlug": "property-sales",
+      "shortDescription": "Expert marketing and sales services for Le Cannet properties"
+    },
+    {
+      "serviceName": "Investment Advisory",
+      "serviceSlug": "investment-advisory",
+      "shortDescription": "Strategic guidance on Le Cannet property investment"
+    }
+  ],
+  "gallery": {
+    "heading": "Property Valuation Excellence",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1694175015319?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Property in Le Cannet",
+        "caption": "Professional valuation in Le Cannet",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Luxury property assessment",
+        "caption": "Expert property valuation services",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1448630360428-65456885c650?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Property market analysis",
+        "caption": "Comprehensive market analysis and reporting",
+        "category": "property"
+      }
+    ]
+  },
+  "callToAction": {
+    "heading": "Request Le Cannet Property Valuation",
+    "description": "Expert property valuation services in Le Cannet providing accurate market analysis for informed decisions.",
+    "ctaPrimary": "Request Valuation",
+    "ctaSecondary": "Schedule Consultation",
+    "contactInfo": {
+      "phone": "+33 (0)4 93 XX XX XX",
+      "email": "valuation@azureandstone.com",
+      "officeAddress": "Le Cannet, French Riviera",
+      "availability": "Monday - Friday, 9:00 - 18:00 CET"
+    }
+  },
+  "metadata": {
+    "typicalTimeline": "5-7 business days",
+    "pricingInfo": "Valuation fees from €800-€2,500",
+    "serviceArea": "Le Cannet and surrounding areas",
+    "availability": "Monday-Friday 9:00-18:00",
+    "emergencyAvailable": false,
+    "languagesSpoken": [
+      "English",
+      "French",
+      "Italian",
+      "German"
+    ],
+    "targetClient": "Le Cannet property owners, buyers, and investors"
+  }
+}

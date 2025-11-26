@@ -1,0 +1,212 @@
+{
+  "id": "off-market-properties-sophia-antipolis",
+  "service": "Off-Market Properties",
+  "serviceSlug": "off-market-properties",
+  "location": "Sophia Antipolis",
+  "locationSlug": "sophia-antipolis",
+  "serviceNiche": "Luxury Real Estate",
+  "businessName": "Azure & Stone",
+  "seo": {
+    "pageTitle": "Off-Market Properties in Sophia Antipolis | Exclusive Access | Azure & Stone",
+    "metaDescription": "Exclusive access to unlisted luxury properties in Sophia Antipolis. Technology hub with international community. Ultra-discreet private sales.",
+    "keywords": [
+      "off-market Sophia Antipolis",
+      "exclusive Sophia Antipolis properties",
+      "private luxury estates"
+    ],
+    "localKeywords": [
+      "off-market Sophia Antipolis",
+      "exclusive properties Sophia Antipolis"
+    ],
+    "ogImage": "https://images.unsplash.com/photo-1651376589881-0e5a7eb15ae4",
+    "schema": "Service"
+  },
+  "hero": {
+    "headline": "Exclusive Off-Market Properties in Sophia Antipolis",
+    "subheadline": "Access Sophia Antipolis's most prestigious unlisted properties",
+    "backgroundImage": {
+      "url": "https://images.unsplash.com/photo-1651376589881-0e5a7eb15ae4",
+      "alt": "Luxury estate in Sophia Antipolis",
+      "caption": "Exclusive off-market property in Sophia Antipolis"
+    },
+    "ctaPrimary": "Request Private Access",
+    "ctaSecondary": "Schedule Consultation"
+  },
+  "introduction": {
+    "heading": "Access Sophia Antipolis's Most Sought-After Unlisted Properties",
+    "description": "Sophia Antipolis is a Europe's first technology park with international companies and modern residential areas. The finest properties here rarely reach the public market, changing hands through discreet private channels.\n\nAzure & Stone's relationships within Sophia Antipolis's luxury market provide qualified buyers with exclusive access to extraordinary unlisted opportunities. Through decades of connections with property owners and estate managers, we unlock properties available only through private networks.\n\nOur off-market service in Sophia Antipolis connects buyers with rare opportunities: Modern apartments, contemporary villas. These transactions occur in absolute confidentiality, protecting privacy while providing access to Sophia Antipolis's most exceptional properties.",
+    "shortDescription": "Exclusive access to unlisted luxury properties in Sophia Antipolis. Modern apartments, contemporary villas available only through private channels."
+  },
+  "benefits": {
+    "heading": "The Advantage of Off-Market Access in Sophia Antipolis",
+    "benefitsList": [
+      {
+        "title": "First Access",
+        "description": "See Sophia Antipolis's finest properties before they reach public market.",
+        "icon": "key"
+      },
+      {
+        "title": "Absolute Privacy",
+        "description": "Complete confidentiality protects your identity and financial details.",
+        "icon": "shield-check"
+      },
+      {
+        "title": "Reduced Competition",
+        "description": "Minimal competition results in favorable negotiating positions.",
+        "icon": "users-minus"
+      },
+      {
+        "title": "Reluctant Sellers",
+        "description": "Access Sophia Antipolis properties owners prefer not to list publicly.",
+        "icon": "handshake"
+      },
+      {
+        "title": "Exceptional Properties",
+        "description": "Off-market opportunities represent Sophia Antipolis's finest addresses.",
+        "icon": "star"
+      }
+    ]
+  },
+  "process": {
+    "heading": "Our Process for Sophia Antipolis",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Confidential Profile",
+        "description": "Private consultation to understand your requirements.",
+        "icon": "user-shield",
+        "timeline": "1 hour"
+      },
+      {
+        "step": 2,
+        "title": "Network Activation",
+        "description": "We discreetly inquire about unlisted properties.",
+        "icon": "network",
+        "timeline": "Ongoing"
+      },
+      {
+        "step": 3,
+        "title": "Property Presentation",
+        "description": "You receive detailed information under confidentiality.",
+        "icon": "presentation",
+        "timeline": "As opportunities arise"
+      },
+      {
+        "step": 4,
+        "title": "Private Viewings",
+        "description": "Discreet viewings without competing buyers.",
+        "icon": "eye",
+        "timeline": "Flexible"
+      },
+      {
+        "step": 5,
+        "title": "Negotiation",
+        "description": "We manage negotiations with market expertise.",
+        "icon": "balance-scale",
+        "timeline": "1-4 weeks"
+      },
+      {
+        "step": 6,
+        "title": "Transaction",
+        "description": "Coordinate completion maintaining confidentiality.",
+        "icon": "lock",
+        "timeline": "2-3 months"
+      }
+    ]
+  },
+  "expertise": {
+    "heading": "Why Azure & Stone for Sophia Antipolis",
+    "qualifications": [
+      "15+ years with Sophia Antipolis property owners",
+      "Trusted by international clients",
+      "Member of luxury property networks"
+    ],
+    "yearsExperience": "15+ years facilitating confidential transactions",
+    "propertiesSold": "200+ off-market properties transacted",
+    "clientSatisfaction": "100% discretion maintained"
+  },
+  "locationInsights": {
+    "heading": "Sophia Antipolis's Exclusive Property Landscape",
+    "description": "Sophia Antipolis is Europe's first technology park with international companies and modern residential areas. Off-market opportunities include Modern apartments, contemporary villas. These represent Sophia Antipolis's most exceptional properties.",
+    "highlights": [
+      "Technology hub",
+      "International community",
+      "Modern infrastructure"
+    ],
+    "averagePropertyPrices": "€1M - €4M for premium Sophia Antipolis properties",
+    "marketTrends": "Strong demand from international buyers."
+  },
+  "testimonials": [
+    {
+      "quote": "Azure & Stone delivered perfectly for our Sophia Antipolis search. Absolute discretion.",
+      "author": "Anonymous Client",
+      "location": "Switzerland",
+      "service": "Off-Market Properties",
+      "rating": 5
+    }
+  ],
+  "faq": {
+    "heading": "Sophia Antipolis Off-Market Questions",
+    "questions": [
+      {
+        "question": "Why sell off-market in Sophia Antipolis?",
+        "answer": "Privacy, security, and discretion. Off-market sales protect seller identity."
+      },
+      {
+        "question": "How is confidentiality maintained?",
+        "answer": "Confidentiality agreements, private viewings, secure communications."
+      }
+    ]
+  },
+  "relatedServices": [
+    {
+      "serviceName": "Property Search & Acquisition",
+      "serviceSlug": "property-search",
+      "shortDescription": "Comprehensive search in Sophia Antipolis"
+    }
+  ],
+  "gallery": {
+    "heading": "Exclusive Sophia Antipolis Properties",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1651376589881-0e5a7eb15ae4",
+        "alt": "Villa in Sophia Antipolis",
+        "caption": "Estate in Sophia Antipolis",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1680012590952-df33ea34a855",
+        "alt": "Hillside property",
+        "caption": "Private villa",
+        "category": "property"
+      }
+    ]
+  },
+  "callToAction": {
+    "heading": "Access Sophia Antipolis's Hidden Market",
+    "description": "Discover off-market properties in Sophia Antipolis. Schedule a confidential consultation.",
+    "ctaPrimary": "Request Consultation",
+    "ctaSecondary": "Register for Alerts",
+    "contactInfo": {
+      "phone": "+33 (0)4 93 XX XX XX",
+      "email": "confidential@azureandstone.com",
+      "officeAddress": "Sophia Antipolis, French Riviera",
+      "availability": "By appointment"
+    }
+  },
+  "metadata": {
+    "typicalTimeline": "Ongoing search",
+    "pricingInfo": "Commission discussed during consultation",
+    "serviceArea": "Sophia Antipolis and surrounding areas",
+    "availability": "For qualified buyers",
+    "emergencyAvailable": false,
+    "languagesSpoken": [
+      "English",
+      "French",
+      "Italian",
+      "German",
+      "Russian"
+    ],
+    "targetClient": "High-net-worth individuals seeking privacy in Sophia Antipolis"
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "id": "investment-advisory-beaulieu-sur-mer",
+  "service": "Investment Advisory",
+  "serviceSlug": "investment-advisory",
+  "location": "Beaulieu-sur-Mer",
+  "locationSlug": "beaulieu-sur-mer",
+  "serviceNiche": "Luxury Real Estate",
+  "businessName": "Azure & Stone",
+  "seo": {
+    "pageTitle": "Investment Advisory Beaulieu-sur-Mer | Azure & Stone",
+    "metaDescription": "Strategic property investment guidance in Beaulieu-sur-Mer. Villa Kérylos microclimate elegance with 7-10% appreciation. Expert French Riviera returns.",
+    "keywords": [
+      "property investment",
+      "Beaulieu-sur-Mer real estate",
+      "investment advisory"
+    ],
+    "localKeywords": [
+      "invest Beaulieu-sur-Mer",
+      "Beaulieu-sur-Mer property",
+      "Beaulieu-sur-Mer returns"
+    ],
+    "ogImage": "https://images.unsplash.com/photo-1757264119016-7e6b568b810d?ixlib=rb-4.0.3&w=1920&q=80"
+  },
+  "hero": {
+    "headline": "Investment Opportunities in Beaulieu-sur-Mer",
+    "subheadline": "Villa Kérylos microclimate elegance - strategic guidance maximizing returns",
+    "backgroundImage": {
+      "url": "https://images.unsplash.com/photo-1757439402101-55d1da381e70?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Beaulieu-sur-Mer investment property",
+      "caption": "Beaulieu-sur-Mer investment opportunities"
+    },
+    "ctaPrimary": "Schedule Consultation",
+    "ctaSecondary": "Request Analysis"
+  },
+  "introduction": {
+    "heading": "Beaulieu-sur-Mer Investment Advisory",
+    "description": "Beaulieu-sur-Mer offers compelling investment opportunities within the French Riviera luxury market, combining villa kérylos microclimate elegance with 7-10% annual appreciation and Elegance seekers €8,000-€35,000/week rental potential.\n\nAzure & Stone's specialized investment advisory provides comprehensive market analysis and strategic guidance ensuring optimal risk-adjusted returns. Our local expertise identifies opportunities aligned with your investment objectives.",
+    "shortDescription": "Expert investment advisory for Beaulieu-sur-Mer properties delivering strategic guidance and market intelligence."
+  },
+  "benefits": {
+    "heading": "Investment Benefits",
+    "benefitsList": [
+      {
+        "title": "Villa Kérylos Microclimate Elegance",
+        "description": "Properties benefit from 7-10% appreciation with villa kérylos microclimate elegance driving sustained demand.",
+        "icon": "chart-up"
+      },
+      {
+        "title": "Rental Income",
+        "description": "Elegance seekers €8,000-€35,000/week providing income alongside appreciation.",
+        "icon": "currency"
+      },
+      {
+        "title": "Market Intelligence",
+        "description": "Proprietary market data and analysis for informed decisions.",
+        "icon": "analytics"
+      },
+      {
+        "title": "Risk Management",
+        "description": "Comprehensive due diligence and financial modeling.",
+        "icon": "shield"
+      },
+      {
+        "title": "Full Support",
+        "description": "End-to-end guidance from analysis to management.",
+        "icon": "support"
+      }
+    ]
+  },
+  "process": {
+    "heading": "Investment Process",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Strategy",
+        "description": "Develop investment strategy for Beaulieu-sur-Mer",
+        "icon": "target",
+        "timeline": "Initial"
+      },
+      {
+        "step": 2,
+        "title": "Identification",
+        "description": "Identify properties matching criteria",
+        "icon": "search",
+        "timeline": "1-3 weeks"
+      },
+      {
+        "step": 3,
+        "title": "Analysis",
+        "description": "Financial modeling and projections",
+        "icon": "calculator",
+        "timeline": "Analysis"
+      },
+      {
+        "step": 4,
+        "title": "Due Diligence",
+        "description": "Property inspections and verification",
+        "icon": "check",
+        "timeline": "3-4 weeks"
+      },
+      {
+        "step": 5,
+        "title": "Acquisition",
+        "description": "Negotiation and purchase",
+        "icon": "key",
+        "timeline": "2-3 months"
+      },
+      {
+        "step": 6,
+        "title": "Management",
+        "description": "Ongoing optimization",
+        "icon": "chart",
+        "timeline": "Ongoing"
+      }
+    ]
+  },
+  "expertise": {
+    "heading": "Expertise",
+    "qualifications": [
+      "Beaulieu-sur-Mer Specialists",
+      "15+ Years Experience",
+      "FNAIM Certified"
+    ],
+    "yearsExperience": "15+ years",
+    "clientSatisfaction": "95%"
+  },
+  "locationInsights": {
+    "heading": "Market Analysis",
+    "description": "Beaulieu-sur-Mer presents investment fundamentals with 7-10% appreciation, €2.5M - €15M positioning, and elegance seekers €8,000-€35,000/week demand.",
+    "highlights": [
+      "Appreciation: 7-10%",
+      "Range: €2.5M - €15M",
+      "Rentals: Elegance seekers €8,000-€35,000/week"
+    ],
+    "averagePropertyPrices": "€2.5M - €15M",
+    "marketTrends": "7-10% appreciation; steady demand"
+  },
+  "testimonials": [
+    {
+      "quote": "Excellent Beaulieu-sur-Mer investment guidance. Property exceeded projections.",
+      "author": "Anonymous",
+      "location": "International",
+      "service": "Investment Advisory",
+      "rating": 5
+    }
+  ],
+  "faq": {
+    "heading": "FAQ",
+    "questions": [
+      {
+        "question": "What returns can I expect?",
+        "answer": "Beaulieu-sur-Mer typically delivers 7-12% total returns combining 7-10% appreciation and elegance seekers €8,000-€35,000/week rental income."
+      },
+      {
+        "question": "What are the risks?",
+        "answer": "Key risks include market timing, property selection, and management quality. Our due diligence mitigates these."
+      },
+      {
+        "question": "How do you find opportunities?",
+        "answer": "We track Beaulieu-sur-Mer transactions, analyze trends, and leverage relationships for early access."
+      }
+    ]
+  },
+  "relatedServices": [
+    {
+      "serviceName": "Property Search",
+      "serviceSlug": "property-search",
+      "shortDescription": "Find your Beaulieu-sur-Mer investment"
+    },
+    {
+      "serviceName": "Property Management",
+      "serviceSlug": "property-management",
+      "shortDescription": "Maximize returns"
+    },
+    {
+      "serviceName": "Property Valuation",
+      "serviceSlug": "property-valuation",
+      "shortDescription": "Accurate valuations"
+    }
+  ],
+  "gallery": {
+    "heading": "Properties",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1757264119016-7e6b568b810d?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Beaulieu-sur-Mer property",
+        "caption": "Investment opportunity",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1757439402101-55d1da381e70?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Luxury villa",
+        "caption": "Premium amenities",
+        "category": "property"
+      }
+    ]
+  },
+  "callToAction": {
+    "heading": "Invest in Beaulieu-sur-Mer",
+    "description": "Discover Beaulieu-sur-Mer opportunities. Schedule consultation.",
+    "ctaPrimary": "Schedule Meeting",
+    "ctaSecondary": "Request Data",
+    "contactInfo": {
+      "phone": "+33 (0)4 93 XX XX XX",
+      "email": "investment@azureandstone.fr",
+      "officeAddress": "French Riviera",
+      "availability": "Monday-Friday 9:00-18:00"
+    }
+  },
+  "metadata": {
+    "typicalTimeline": "2-6 months",
+    "pricingInfo": "Advisory included",
+    "serviceArea": "Beaulieu-sur-Mer and French Riviera",
+    "availability": "Monday-Friday",
+    "emergencyAvailable": false,
+    "languagesSpoken": [
+      "English",
+      "French"
+    ],
+    "targetClient": "Beaulieu-sur-Mer investors"
+  }
+}

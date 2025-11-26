@@ -1,0 +1,229 @@
+{
+  "id": "investment-advisory-chateauneuf-grasse",
+  "service": "Investment Advisory",
+  "serviceSlug": "investment-advisory",
+  "location": "Châteauneuf-Grasse",
+  "locationSlug": "chateauneuf-grasse",
+  "serviceNiche": "Luxury Real Estate",
+  "businessName": "Azure & Stone",
+  "seo": {
+    "pageTitle": "Investment Advisory Châteauneuf-Grasse | Property Returns",
+    "metaDescription": "Expert investment advisory for Châteauneuf-Grasse. Panoramic views and golf access with 5-7% annually appreciation. Strategic guidance maximizing French Riviera returns.",
+    "keywords": [
+      "property investment",
+      "Châteauneuf-Grasse real estate",
+      "investment returns",
+      "French Riviera advisory"
+    ],
+    "localKeywords": [
+      "invest Châteauneuf-Grasse",
+      "Châteauneuf-Grasse property",
+      "Châteauneuf-Grasse returns",
+      "Châteauneuf-Grasse advisory"
+    ],
+    "ogImage": "https://images.unsplash.com/photo-1757264119016-7e6b568b810d?ixlib=rb-4.0.3&w=1920&q=80"
+  },
+  "hero": {
+    "headline": "Strategic Investment in Châteauneuf-Grasse",
+    "subheadline": "Panoramic views and golf access - maximizing your French Riviera returns",
+    "backgroundImage": {
+      "url": "https://images.unsplash.com/photo-1757439402101-55d1da381e70?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Investment property in Châteauneuf-Grasse",
+      "caption": "Prime Châteauneuf-Grasse investment opportunities"
+    },
+    "ctaPrimary": "Schedule Investment Meeting",
+    "ctaSecondary": "Request Analysis"
+  },
+  "introduction": {
+    "heading": "Châteauneuf-Grasse Investment Advisory",
+    "description": "Châteauneuf-Grasse combines stunning panoramic views, golf course proximity, and village tranquility, offering mid-market luxury investment with consistent appreciation and quality tenant profile.\n\nAzure & Stone's specialized Châteauneuf-Grasse investment advisory delivers comprehensive market analysis, strategic property selection, and ongoing portfolio guidance ensuring your investment achieves optimal risk-adjusted returns. Our deep local knowledge and data-driven approach identify opportunities others miss.\n\nWhether prioritizing rental income, capital appreciation, or balanced strategies, we align Châteauneuf-Grasse opportunities with your specific investment objectives and risk tolerance.",
+    "shortDescription": "Expert investment advisory for Châteauneuf-Grasse properties, combining market intelligence with strategic guidance for superior French Riviera returns."
+  },
+  "benefits": {
+    "heading": "Châteauneuf-Grasse Investment Benefits",
+    "benefitsList": [
+      {
+        "title": "Panoramic views and golf access",
+        "description": "Châteauneuf-Grasse properties have demonstrated 5-7% annually average appreciation, with panoramic views and golf access driving sustained demand from discerning investors.",
+        "icon": "chart-line-up"
+      },
+      {
+        "title": "Rental Income Opportunities",
+        "description": "Golf and view enthusiasts €4,500-€15,000/week, providing income streams complementing capital appreciation for well-managed properties.",
+        "icon": "currency-dollar"
+      },
+      {
+        "title": "Market Intelligence",
+        "description": "Our proprietary Châteauneuf-Grasse database delivers investment insights and opportunity identification unavailable through standard channels.",
+        "icon": "database"
+      },
+      {
+        "title": "Risk Management",
+        "description": "Comprehensive due diligence and stress-tested financial modeling ensure informed decisions and optimal risk-adjusted returns.",
+        "icon": "shield-check"
+      },
+      {
+        "title": "End-to-End Support",
+        "description": "From initial analysis through acquisition and ongoing management, we provide continuous guidance maximizing investment performance.",
+        "icon": "handshake"
+      }
+    ]
+  },
+  "process": {
+    "heading": "Investment Process",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Strategy Development",
+        "description": "Understanding your investment goals and developing tailored strategy for Châteauneuf-Grasse opportunities aligned with objectives.",
+        "icon": "target",
+        "timeline": "Initial consultation"
+      },
+      {
+        "step": 2,
+        "title": "Property Identification",
+        "description": "Identifying Châteauneuf-Grasse properties matching criteria through comprehensive market analysis and proprietary intelligence.",
+        "icon": "search",
+        "timeline": "1-3 weeks"
+      },
+      {
+        "step": 3,
+        "title": "Financial Analysis",
+        "description": "Creating detailed financial models projecting returns, costs, financing, tax optimization, and scenarios.",
+        "icon": "calculator",
+        "timeline": "Detailed analysis"
+      },
+      {
+        "step": 4,
+        "title": "Due Diligence",
+        "description": "Conducting thorough property inspections, legal verification, and comprehensive risk assessment.",
+        "icon": "document-check",
+        "timeline": "3-4 weeks"
+      },
+      {
+        "step": 5,
+        "title": "Acquisition",
+        "description": "Managing negotiation, financing coordination, and acquisition protecting your interests.",
+        "icon": "key",
+        "timeline": "2-3 months"
+      },
+      {
+        "step": 6,
+        "title": "Portfolio Management",
+        "description": "Providing ongoing market monitoring, performance analysis, and strategic optimization guidance.",
+        "icon": "chart-growth",
+        "timeline": "Ongoing"
+      }
+    ]
+  },
+  "expertise": {
+    "heading": "Investment Expertise",
+    "qualifications": [
+      "Châteauneuf-Grasse Market Specialists",
+      "15+ Years French Riviera Experience",
+      "FNAIM Certified Advisors",
+      "Multilingual Investment Team"
+    ],
+    "yearsExperience": "15+ years advising property investors",
+    "clientSatisfaction": "95% satisfaction in outcomes"
+  },
+  "locationInsights": {
+    "heading": "Châteauneuf-Grasse Market Analysis",
+    "description": "Châteauneuf-Grasse presents compelling investment fundamentals: panoramic views and golf access, 5-7% annually historical appreciation, and €1.5M - €6M positioning. Recent market activity demonstrates consistent demand from golf and view enthusiasts buyers.\n\nSupply-demand dynamics favor property owners, with limited new construction and sustained buyer interest supporting values. Professional rental management optimizes income while appreciation builds long-term wealth.",
+    "highlights": [
+      "Average appreciation: 5-7% annually",
+      "Property range: €1.5M - €6M",
+      "Rental market: Golf and view enthusiasts",
+      "Strong fundamentals",
+      "French Riviera location benefits"
+    ],
+    "averagePropertyPrices": "€1.5M - €6M",
+    "marketTrends": "Consistent 5-7% annually appreciation; steady rental demand; increasing international interest"
+  },
+  "testimonials": [
+    {
+      "quote": "Azure & Stone's Châteauneuf-Grasse investment guidance proved invaluable. Our property performance exceeded projections.",
+      "author": "Anonymous Investor",
+      "location": "International",
+      "service": "Investment Advisory",
+      "rating": 5
+    }
+  ],
+  "faq": {
+    "heading": "Investment FAQ",
+    "questions": [
+      {
+        "question": "What returns can I expect from Châteauneuf-Grasse?",
+        "answer": "Châteauneuf-Grasse properties typically deliver 7-12% total annual returns combining 5-7% annually appreciation and rental income from golf and view enthusiasts €4,500-€15,000/week. Actual performance depends on property selection, management, and market conditions."
+      },
+      {
+        "question": "What are the key investment risks?",
+        "answer": "Key risks include market timing, property selection, management quality, economic cycles, and currency fluctuation. Our comprehensive due diligence and conservative modeling help identify and mitigate risks while maximizing returns."
+      },
+      {
+        "question": "How do you identify opportunities?",
+        "answer": "We track all Châteauneuf-Grasse transactions, analyze market trends, assess properties for value and potential, and leverage relationships for early access to opportunities before public marketing."
+      }
+    ]
+  },
+  "relatedServices": [
+    {
+      "serviceName": "Property Search",
+      "serviceSlug": "property-search",
+      "shortDescription": "Comprehensive search identifying your ideal Châteauneuf-Grasse investment"
+    },
+    {
+      "serviceName": "Property Management",
+      "serviceSlug": "property-management",
+      "shortDescription": "Professional management maximizing returns"
+    },
+    {
+      "serviceName": "Property Valuation",
+      "serviceSlug": "property-valuation",
+      "shortDescription": "Accurate valuations for investment decisions"
+    }
+  ],
+  "gallery": {
+    "heading": "Châteauneuf-Grasse Properties",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1757264119016-7e6b568b810d?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Châteauneuf-Grasse property",
+        "caption": "Premier Châteauneuf-Grasse investment",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1757439402101-55d1da381e70?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Luxury amenities",
+        "caption": "High-end features drive returns",
+        "category": "property"
+      }
+    ]
+  },
+  "callToAction": {
+    "heading": "Invest in Châteauneuf-Grasse",
+    "description": "Discover Châteauneuf-Grasse investment opportunities. Schedule consultation to explore how properties align with your objectives.",
+    "ctaPrimary": "Schedule Consultation",
+    "ctaSecondary": "Request Analysis",
+    "contactInfo": {
+      "phone": "+33 (0)4 93 XX XX XX",
+      "email": "investment@azureandstone.fr",
+      "officeAddress": "French Riviera",
+      "availability": "Monday - Friday, 9:00 - 18:00"
+    }
+  },
+  "metadata": {
+    "typicalTimeline": "2-6 months consultation to completion",
+    "pricingInfo": "Advisory included. Commission paid by seller.",
+    "serviceArea": "Châteauneuf-Grasse and French Riviera",
+    "availability": "Monday-Friday",
+    "emergencyAvailable": false,
+    "languagesSpoken": [
+      "English",
+      "French",
+      "Italian",
+      "German"
+    ],
+    "targetClient": "Investors seeking Châteauneuf-Grasse opportunities"
+  }
+}

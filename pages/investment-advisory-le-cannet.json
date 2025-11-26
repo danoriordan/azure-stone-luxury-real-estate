@@ -1,0 +1,229 @@
+{
+  "id": "investment-advisory-le-cannet",
+  "service": "Investment Advisory",
+  "serviceSlug": "investment-advisory",
+  "location": "Le Cannet",
+  "locationSlug": "le-cannet",
+  "serviceNiche": "Luxury Real Estate",
+  "businessName": "Azure & Stone",
+  "seo": {
+    "pageTitle": "Investment Advisory Le Cannet | Property Returns",
+    "metaDescription": "Expert investment advisory for Le Cannet. Residential calm above Cannes with 5-7% annually appreciation. Strategic guidance maximizing French Riviera returns.",
+    "keywords": [
+      "property investment",
+      "Le Cannet real estate",
+      "investment returns",
+      "French Riviera advisory"
+    ],
+    "localKeywords": [
+      "invest Le Cannet",
+      "Le Cannet property",
+      "Le Cannet returns",
+      "Le Cannet advisory"
+    ],
+    "ogImage": "https://images.unsplash.com/photo-1757264119016-7e6b568b810d?ixlib=rb-4.0.3&w=1920&q=80"
+  },
+  "hero": {
+    "headline": "Strategic Investment in Le Cannet",
+    "subheadline": "Residential calm above Cannes - maximizing your French Riviera returns",
+    "backgroundImage": {
+      "url": "https://images.unsplash.com/photo-1757439402101-55d1da381e70?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Investment property in Le Cannet",
+      "caption": "Prime Le Cannet investment opportunities"
+    },
+    "ctaPrimary": "Schedule Investment Meeting",
+    "ctaSecondary": "Request Analysis"
+  },
+  "introduction": {
+    "heading": "Le Cannet Investment Advisory",
+    "description": "Le Cannet offers excellent value positioning just above Cannes, combining accessibility to coastal attractions with residential tranquility, attracting families and long-term renters seeking quality-price balance.\n\nAzure & Stone's specialized Le Cannet investment advisory delivers comprehensive market analysis, strategic property selection, and ongoing portfolio guidance ensuring your investment achieves optimal risk-adjusted returns. Our deep local knowledge and data-driven approach identify opportunities others miss.\n\nWhether prioritizing rental income, capital appreciation, or balanced strategies, we align Le Cannet opportunities with your specific investment objectives and risk tolerance.",
+    "shortDescription": "Expert investment advisory for Le Cannet properties, combining market intelligence with strategic guidance for superior French Riviera returns."
+  },
+  "benefits": {
+    "heading": "Le Cannet Investment Benefits",
+    "benefitsList": [
+      {
+        "title": "Residential calm above Cannes",
+        "description": "Le Cannet properties have demonstrated 5-7% annually average appreciation, with residential calm above cannes driving sustained demand from discerning investors.",
+        "icon": "chart-line-up"
+      },
+      {
+        "title": "Rental Income Opportunities",
+        "description": "Family and long-term rentals €4,000-€12,000/month, providing income streams complementing capital appreciation for well-managed properties.",
+        "icon": "currency-dollar"
+      },
+      {
+        "title": "Market Intelligence",
+        "description": "Our proprietary Le Cannet database delivers investment insights and opportunity identification unavailable through standard channels.",
+        "icon": "database"
+      },
+      {
+        "title": "Risk Management",
+        "description": "Comprehensive due diligence and stress-tested financial modeling ensure informed decisions and optimal risk-adjusted returns.",
+        "icon": "shield-check"
+      },
+      {
+        "title": "End-to-End Support",
+        "description": "From initial analysis through acquisition and ongoing management, we provide continuous guidance maximizing investment performance.",
+        "icon": "handshake"
+      }
+    ]
+  },
+  "process": {
+    "heading": "Investment Process",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Strategy Development",
+        "description": "Understanding your investment goals and developing tailored strategy for Le Cannet opportunities aligned with objectives.",
+        "icon": "target",
+        "timeline": "Initial consultation"
+      },
+      {
+        "step": 2,
+        "title": "Property Identification",
+        "description": "Identifying Le Cannet properties matching criteria through comprehensive market analysis and proprietary intelligence.",
+        "icon": "search",
+        "timeline": "1-3 weeks"
+      },
+      {
+        "step": 3,
+        "title": "Financial Analysis",
+        "description": "Creating detailed financial models projecting returns, costs, financing, tax optimization, and scenarios.",
+        "icon": "calculator",
+        "timeline": "Detailed analysis"
+      },
+      {
+        "step": 4,
+        "title": "Due Diligence",
+        "description": "Conducting thorough property inspections, legal verification, and comprehensive risk assessment.",
+        "icon": "document-check",
+        "timeline": "3-4 weeks"
+      },
+      {
+        "step": 5,
+        "title": "Acquisition",
+        "description": "Managing negotiation, financing coordination, and acquisition protecting your interests.",
+        "icon": "key",
+        "timeline": "2-3 months"
+      },
+      {
+        "step": 6,
+        "title": "Portfolio Management",
+        "description": "Providing ongoing market monitoring, performance analysis, and strategic optimization guidance.",
+        "icon": "chart-growth",
+        "timeline": "Ongoing"
+      }
+    ]
+  },
+  "expertise": {
+    "heading": "Investment Expertise",
+    "qualifications": [
+      "Le Cannet Market Specialists",
+      "15+ Years French Riviera Experience",
+      "FNAIM Certified Advisors",
+      "Multilingual Investment Team"
+    ],
+    "yearsExperience": "15+ years advising property investors",
+    "clientSatisfaction": "95% satisfaction in outcomes"
+  },
+  "locationInsights": {
+    "heading": "Le Cannet Market Analysis",
+    "description": "Le Cannet presents compelling investment fundamentals: residential calm above cannes, 5-7% annually historical appreciation, and €1M - €5M positioning. Recent market activity demonstrates consistent demand from family and long-term rentals buyers.\n\nSupply-demand dynamics favor property owners, with limited new construction and sustained buyer interest supporting values. Professional rental management optimizes income while appreciation builds long-term wealth.",
+    "highlights": [
+      "Average appreciation: 5-7% annually",
+      "Property range: €1M - €5M",
+      "Rental market: Family and long-term rentals",
+      "Strong fundamentals",
+      "French Riviera location benefits"
+    ],
+    "averagePropertyPrices": "€1M - €5M",
+    "marketTrends": "Consistent 5-7% annually appreciation; steady rental demand; increasing international interest"
+  },
+  "testimonials": [
+    {
+      "quote": "Azure & Stone's Le Cannet investment guidance proved invaluable. Our property performance exceeded projections.",
+      "author": "Anonymous Investor",
+      "location": "International",
+      "service": "Investment Advisory",
+      "rating": 5
+    }
+  ],
+  "faq": {
+    "heading": "Investment FAQ",
+    "questions": [
+      {
+        "question": "What returns can I expect from Le Cannet?",
+        "answer": "Le Cannet properties typically deliver 7-12% total annual returns combining 5-7% annually appreciation and rental income from family and long-term rentals €4,000-€12,000/month. Actual performance depends on property selection, management, and market conditions."
+      },
+      {
+        "question": "What are the key investment risks?",
+        "answer": "Key risks include market timing, property selection, management quality, economic cycles, and currency fluctuation. Our comprehensive due diligence and conservative modeling help identify and mitigate risks while maximizing returns."
+      },
+      {
+        "question": "How do you identify opportunities?",
+        "answer": "We track all Le Cannet transactions, analyze market trends, assess properties for value and potential, and leverage relationships for early access to opportunities before public marketing."
+      }
+    ]
+  },
+  "relatedServices": [
+    {
+      "serviceName": "Property Search",
+      "serviceSlug": "property-search",
+      "shortDescription": "Comprehensive search identifying your ideal Le Cannet investment"
+    },
+    {
+      "serviceName": "Property Management",
+      "serviceSlug": "property-management",
+      "shortDescription": "Professional management maximizing returns"
+    },
+    {
+      "serviceName": "Property Valuation",
+      "serviceSlug": "property-valuation",
+      "shortDescription": "Accurate valuations for investment decisions"
+    }
+  ],
+  "gallery": {
+    "heading": "Le Cannet Properties",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1757264119016-7e6b568b810d?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Le Cannet property",
+        "caption": "Premier Le Cannet investment",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1757439402101-55d1da381e70?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Luxury amenities",
+        "caption": "High-end features drive returns",
+        "category": "property"
+      }
+    ]
+  },
+  "callToAction": {
+    "heading": "Invest in Le Cannet",
+    "description": "Discover Le Cannet investment opportunities. Schedule consultation to explore how properties align with your objectives.",
+    "ctaPrimary": "Schedule Consultation",
+    "ctaSecondary": "Request Analysis",
+    "contactInfo": {
+      "phone": "+33 (0)4 93 XX XX XX",
+      "email": "investment@azureandstone.fr",
+      "officeAddress": "French Riviera",
+      "availability": "Monday - Friday, 9:00 - 18:00"
+    }
+  },
+  "metadata": {
+    "typicalTimeline": "2-6 months consultation to completion",
+    "pricingInfo": "Advisory included. Commission paid by seller.",
+    "serviceArea": "Le Cannet and French Riviera",
+    "availability": "Monday-Friday",
+    "emergencyAvailable": false,
+    "languagesSpoken": [
+      "English",
+      "French",
+      "Italian",
+      "German"
+    ],
+    "targetClient": "Investors seeking Le Cannet opportunities"
+  }
+}

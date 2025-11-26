@@ -1,0 +1,212 @@
+{
+  "id": "off-market-properties-villeneuve-loubet",
+  "service": "Off-Market Properties",
+  "serviceSlug": "off-market-properties",
+  "location": "Villeneuve-Loubet",
+  "locationSlug": "villeneuve-loubet",
+  "serviceNiche": "Luxury Real Estate",
+  "businessName": "Azure & Stone",
+  "seo": {
+    "pageTitle": "Off-Market Properties in Villeneuve-Loubet | Exclusive Access | Azure & Stone",
+    "metaDescription": "Exclusive access to unlisted luxury properties in Villeneuve-Loubet. Modern marina lifestyle. Ultra-discreet private sales.",
+    "keywords": [
+      "off-market Villeneuve-Loubet",
+      "exclusive Villeneuve-Loubet properties",
+      "private luxury estates"
+    ],
+    "localKeywords": [
+      "off-market Villeneuve-Loubet",
+      "exclusive properties Villeneuve-Loubet"
+    ],
+    "ogImage": "https://images.unsplash.com/photo-1651376589881-0e5a7eb15ae4",
+    "schema": "Service"
+  },
+  "hero": {
+    "headline": "Exclusive Off-Market Properties in Villeneuve-Loubet",
+    "subheadline": "Access Villeneuve-Loubet's most prestigious unlisted properties",
+    "backgroundImage": {
+      "url": "https://images.unsplash.com/photo-1651376589881-0e5a7eb15ae4",
+      "alt": "Luxury estate in Villeneuve-Loubet",
+      "caption": "Exclusive off-market property in Villeneuve-Loubet"
+    },
+    "ctaPrimary": "Request Private Access",
+    "ctaSecondary": "Schedule Consultation"
+  },
+  "introduction": {
+    "heading": "Access Villeneuve-Loubet's Most Sought-After Unlisted Properties",
+    "description": "Villeneuve-Loubet is a marina town with Marina Baie des Anges and modern architecture. The finest properties here rarely reach the public market, changing hands through discreet private channels.\n\nAzure & Stone's relationships within Villeneuve-Loubet's luxury market provide qualified buyers with exclusive access to extraordinary unlisted opportunities. Through decades of connections with property owners and estate managers, we unlock properties available only through private networks.\n\nOur off-market service in Villeneuve-Loubet connects buyers with rare opportunities: Marina apartments, beachfront condos. These transactions occur in absolute confidentiality, protecting privacy while providing access to Villeneuve-Loubet's most exceptional properties.",
+    "shortDescription": "Exclusive access to unlisted luxury properties in Villeneuve-Loubet. Marina apartments, beachfront condos available only through private channels."
+  },
+  "benefits": {
+    "heading": "The Advantage of Off-Market Access in Villeneuve-Loubet",
+    "benefitsList": [
+      {
+        "title": "First Access",
+        "description": "See Villeneuve-Loubet's finest properties before they reach public market.",
+        "icon": "key"
+      },
+      {
+        "title": "Absolute Privacy",
+        "description": "Complete confidentiality protects your identity and financial details.",
+        "icon": "shield-check"
+      },
+      {
+        "title": "Reduced Competition",
+        "description": "Minimal competition results in favorable negotiating positions.",
+        "icon": "users-minus"
+      },
+      {
+        "title": "Reluctant Sellers",
+        "description": "Access Villeneuve-Loubet properties owners prefer not to list publicly.",
+        "icon": "handshake"
+      },
+      {
+        "title": "Exceptional Properties",
+        "description": "Off-market opportunities represent Villeneuve-Loubet's finest addresses.",
+        "icon": "star"
+      }
+    ]
+  },
+  "process": {
+    "heading": "Our Process for Villeneuve-Loubet",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Confidential Profile",
+        "description": "Private consultation to understand your requirements.",
+        "icon": "user-shield",
+        "timeline": "1 hour"
+      },
+      {
+        "step": 2,
+        "title": "Network Activation",
+        "description": "We discreetly inquire about unlisted properties.",
+        "icon": "network",
+        "timeline": "Ongoing"
+      },
+      {
+        "step": 3,
+        "title": "Property Presentation",
+        "description": "You receive detailed information under confidentiality.",
+        "icon": "presentation",
+        "timeline": "As opportunities arise"
+      },
+      {
+        "step": 4,
+        "title": "Private Viewings",
+        "description": "Discreet viewings without competing buyers.",
+        "icon": "eye",
+        "timeline": "Flexible"
+      },
+      {
+        "step": 5,
+        "title": "Negotiation",
+        "description": "We manage negotiations with market expertise.",
+        "icon": "balance-scale",
+        "timeline": "1-4 weeks"
+      },
+      {
+        "step": 6,
+        "title": "Transaction",
+        "description": "Coordinate completion maintaining confidentiality.",
+        "icon": "lock",
+        "timeline": "2-3 months"
+      }
+    ]
+  },
+  "expertise": {
+    "heading": "Why Azure & Stone for Villeneuve-Loubet",
+    "qualifications": [
+      "15+ years with Villeneuve-Loubet property owners",
+      "Trusted by international clients",
+      "Member of luxury property networks"
+    ],
+    "yearsExperience": "15+ years facilitating confidential transactions",
+    "propertiesSold": "200+ off-market properties transacted",
+    "clientSatisfaction": "100% discretion maintained"
+  },
+  "locationInsights": {
+    "heading": "Villeneuve-Loubet's Exclusive Property Landscape",
+    "description": "Villeneuve-Loubet is marina town with Marina Baie des Anges and modern architecture. Off-market opportunities include Marina apartments, beachfront condos. These represent Villeneuve-Loubet's most exceptional properties.",
+    "highlights": [
+      "Marina Baie des Anges",
+      "Beaches",
+      "Modern living"
+    ],
+    "averagePropertyPrices": "€1M - €5M for premium Villeneuve-Loubet properties",
+    "marketTrends": "Strong demand from international buyers."
+  },
+  "testimonials": [
+    {
+      "quote": "Azure & Stone delivered perfectly for our Villeneuve-Loubet search. Absolute discretion.",
+      "author": "Anonymous Client",
+      "location": "Switzerland",
+      "service": "Off-Market Properties",
+      "rating": 5
+    }
+  ],
+  "faq": {
+    "heading": "Villeneuve-Loubet Off-Market Questions",
+    "questions": [
+      {
+        "question": "Why sell off-market in Villeneuve-Loubet?",
+        "answer": "Privacy, security, and discretion. Off-market sales protect seller identity."
+      },
+      {
+        "question": "How is confidentiality maintained?",
+        "answer": "Confidentiality agreements, private viewings, secure communications."
+      }
+    ]
+  },
+  "relatedServices": [
+    {
+      "serviceName": "Property Search & Acquisition",
+      "serviceSlug": "property-search",
+      "shortDescription": "Comprehensive search in Villeneuve-Loubet"
+    }
+  ],
+  "gallery": {
+    "heading": "Exclusive Villeneuve-Loubet Properties",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1651376589881-0e5a7eb15ae4",
+        "alt": "Villa in Villeneuve-Loubet",
+        "caption": "Estate in Villeneuve-Loubet",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1680012590952-df33ea34a855",
+        "alt": "Hillside property",
+        "caption": "Private villa",
+        "category": "property"
+      }
+    ]
+  },
+  "callToAction": {
+    "heading": "Access Villeneuve-Loubet's Hidden Market",
+    "description": "Discover off-market properties in Villeneuve-Loubet. Schedule a confidential consultation.",
+    "ctaPrimary": "Request Consultation",
+    "ctaSecondary": "Register for Alerts",
+    "contactInfo": {
+      "phone": "+33 (0)4 93 XX XX XX",
+      "email": "confidential@azureandstone.com",
+      "officeAddress": "Villeneuve-Loubet, French Riviera",
+      "availability": "By appointment"
+    }
+  },
+  "metadata": {
+    "typicalTimeline": "Ongoing search",
+    "pricingInfo": "Commission discussed during consultation",
+    "serviceArea": "Villeneuve-Loubet and surrounding areas",
+    "availability": "For qualified buyers",
+    "emergencyAvailable": false,
+    "languagesSpoken": [
+      "English",
+      "French",
+      "Italian",
+      "German",
+      "Russian"
+    ],
+    "targetClient": "High-net-worth individuals seeking privacy in Villeneuve-Loubet"
+  }
+}

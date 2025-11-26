@@ -1,0 +1,295 @@
+{
+  "id": "relocation-services-saint-jean-cap-ferrat",
+  "service": "Relocation Services",
+  "serviceSlug": "relocation-services",
+  "location": "Saint-Jean-Cap-Ferrat",
+  "locationSlug": "saint-jean-cap-ferrat",
+  "serviceNiche": "Luxury Real Estate",
+  "businessName": "Azure & Stone",
+  "seo": {
+    "pageTitle": "Relocation Services Saint-Jean-Cap-Ferrat | Expert Assistance | Azure & Stone",
+    "metaDescription": "Seamless relocation to Saint-Jean-Cap-Ferrat on the French Riviera. International schools, expat community, property finding, complete settlement support.",
+    "keywords": [
+      "relocation services",
+      "move to Saint-Jean-Cap-Ferrat",
+      "French Riviera relocation",
+      "expat services"
+    ],
+    "localKeywords": [
+      "relocating to Saint-Jean-Cap-Ferrat",
+      "moving to Saint-Jean-Cap-Ferrat",
+      "Saint-Jean-Cap-Ferrat expat",
+      "international schools Saint-Jean-Cap-Ferrat"
+    ],
+    "ogImage": "https://images.unsplash.com/photo-1587579785043-eccb9f70391d?ixlib=rb-4.0.3&w=1200&q=80",
+    "schema": "Service"
+  },
+  "hero": {
+    "headline": "Seamless Relocation to Saint-Jean-Cap-Ferrat",
+    "subheadline": "White-glove assistance for your move to the French Riviera",
+    "backgroundImage": {
+      "url": "https://images.unsplash.com/photo-1587579785043-eccb9f70391d?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Beautiful Saint-Jean-Cap-Ferrat on the French Riviera",
+      "caption": "Saint-Jean-Cap-Ferrat - Your new home on the Côte d'Azur"
+    },
+    "ctaPrimary": "Schedule Relocation Consultation",
+    "ctaSecondary": "Download Saint-Jean-Cap-Ferrat Guide"
+  },
+  "introduction": {
+    "heading": "Your Trusted Partner for Relocating to Saint-Jean-Cap-Ferrat",
+    "description": "Relocating to Saint-Jean-Cap-Ferrat on the French Riviera represents an exciting new chapter. Ultra-exclusive peninsula with Villa Ephrussi de Rothschild, billionaire estates, and ultimate privacy. Azure & Stone's comprehensive relocation services ensure your transition is seamless, stress-free, and perfectly tailored to your family's needs.\n\nOur relocation specialists understand the specific needs of international executives, entrepreneurs, and families moving to this beautiful area. From finding the perfect home to enrolling children in excellent international schools, we handle every detail of your move with expertise and care.\n\nOur white-glove approach begins before you arrive and continues long after you've settled, ensuring you feel at home in Saint-Jean-Cap-Ferrat from day one. With deep local connections and years of experience assisting international families, we transform what could be an overwhelming process into an exciting journey to your new French Riviera lifestyle.",
+    "shortDescription": "Expert relocation services for Saint-Jean-Cap-Ferrat, offering complete support from property finding to school enrollment and local integration for international families."
+  },
+  "benefits": {
+    "heading": "Why Choose Azure & Stone for Your Saint-Jean-Cap-Ferrat Relocation",
+    "benefitsList": [
+      {
+        "title": "Complete Property Finding & Settlement",
+        "description": "We identify the perfect home for your family in Saint-Jean-Cap-Ferrat, whether purchasing or renting, handling all aspects to secure ideal accommodation.",
+        "icon": "home"
+      },
+      {
+        "title": "International School Placement",
+        "description": "We guide you through selecting and enrolling in excellent French Riviera international schools including Mougins School and ISN.",
+        "icon": "school"
+      },
+      {
+        "title": "Immigration & Administrative Support",
+        "description": "We coordinate with immigration lawyers, assist with visas, residency permits, social security, and all official documentation.",
+        "icon": "document"
+      },
+      {
+        "title": "Local Integration & Expat Community",
+        "description": "We introduce you to the international community in Saint-Jean-Cap-Ferrat, connecting you with expat networks, clubs, and cultural activities.",
+        "icon": "community"
+      },
+      {
+        "title": "Lifestyle Services Coordination",
+        "description": "From utilities to healthcare providers, domestic staff, and recreation, we coordinate every practical aspect of daily life.",
+        "icon": "concierge"
+      },
+      {
+        "title": "Ongoing Support Post-Relocation",
+        "description": "Our relationship continues after move-in, providing ongoing support for your long-term success in Saint-Jean-Cap-Ferrat.",
+        "icon": "support"
+      }
+    ]
+  },
+  "process": {
+    "heading": "Our Comprehensive Relocation Process",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Initial Consultation",
+        "description": "Detailed consultation understanding your needs, timeline, and priorities for Saint-Jean-Cap-Ferrat.",
+        "icon": "consultation",
+        "timeline": "Pre-move"
+      },
+      {
+        "step": 2,
+        "title": "Property Search",
+        "description": "Identify suitable properties in Saint-Jean-Cap-Ferrat with viewings and negotiations.",
+        "icon": "search",
+        "timeline": "2-6 months before"
+      },
+      {
+        "step": 3,
+        "title": "School Enrollment",
+        "description": "Comprehensive school guidance, visits, applications, and enrollment support.",
+        "icon": "school",
+        "timeline": "3-6 months before"
+      },
+      {
+        "step": 4,
+        "title": "Immigration Coordination",
+        "description": "Manage visa applications, work permits, and residency documentation.",
+        "icon": "legal",
+        "timeline": "3-6 months before"
+      },
+      {
+        "step": 5,
+        "title": "Pre-Arrival Preparation",
+        "description": "Property preparation, utilities, internet, and furnishing coordination.",
+        "icon": "checklist",
+        "timeline": "1-2 months before"
+      },
+      {
+        "step": 6,
+        "title": "Arrival & Settlement",
+        "description": "Comprehensive Saint-Jean-Cap-Ferrat orientation, banking, registration, and essential services.",
+        "icon": "welcome",
+        "timeline": "First month"
+      },
+      {
+        "step": 7,
+        "title": "Integration & Support",
+        "description": "Community introductions, language classes, activities, and ongoing support.",
+        "icon": "community",
+        "timeline": "Ongoing"
+      }
+    ]
+  },
+  "expertise": {
+    "heading": "Saint-Jean-Cap-Ferrat Relocation Expertise",
+    "qualifications": [
+      "Specialized International Relocation Team",
+      "Network of Schools and Service Providers",
+      "Multilingual Support",
+      "French Property Professionals Member"
+    ],
+    "yearsExperience": "15+ years assisting international relocations to French Riviera",
+    "clientSatisfaction": "98% client satisfaction rating"
+  },
+  "locationInsights": {
+    "heading": "Why Saint-Jean-Cap-Ferrat Attracts International Families",
+    "description": "Ultra-exclusive peninsula with Villa Ephrussi de Rothschild, billionaire estates, and ultimate privacy. The area offers exceptional quality of life with Mediterranean climate, proximity to Nice Airport, excellent infrastructure, and welcoming international community.\n\nSaint-Jean-Cap-Ferrat provides the perfect balance of authentic French Riviera lifestyle and modern amenities. With outstanding healthcare, excellent schools nearby, safe environment, and year-round sunshine, Saint-Jean-Cap-Ferrat offers an exceptional living environment for international families.",
+    "highlights": [
+      "Beautiful Saint-Jean-Cap-Ferrat setting",
+      "International schools nearby",
+      "Thriving expat community",
+      "Mediterranean climate",
+      "Close to Nice Airport",
+      "Safe environment",
+      "Outstanding healthcare",
+      "Cultural activities",
+      "Beach and mountain access",
+      "High quality of life"
+    ],
+    "averagePropertyPrices": "Varies by property type; detailed guidance during consultation",
+    "marketTrends": "Consistent demand from international relocators"
+  },
+  "testimonials": [
+    {
+      "quote": "Azure & Stone made our relocation to Saint-Jean-Cap-Ferrat stress-free and seamless.",
+      "author": "International Family",
+      "location": "London → Saint-Jean-Cap-Ferrat",
+      "service": "Family Relocation",
+      "rating": 5
+    },
+    {
+      "quote": "Outstanding local expertise and professional service throughout.",
+      "author": "Relocating Executive",
+      "location": "Geneva → Saint-Jean-Cap-Ferrat",
+      "service": "Executive Relocation",
+      "rating": 5
+    },
+    {
+      "quote": "Their ongoing support has been invaluable for our family.",
+      "author": "Expat Family",
+      "location": "New York → Saint-Jean-Cap-Ferrat",
+      "service": "International Relocation",
+      "rating": 5
+    }
+  ],
+  "faq": {
+    "heading": "Relocation FAQ",
+    "questions": [
+      {
+        "question": "How long does relocation take?",
+        "answer": "We recommend 4-6 months for complete planning."
+      },
+      {
+        "question": "What schools are available?",
+        "answer": "Mougins School, International School of Nice, and French schools with international sections."
+      },
+      {
+        "question": "Is there an expat community?",
+        "answer": "Yes, large active international communities throughout the French Riviera."
+      },
+      {
+        "question": "Do I need French?",
+        "answer": "Not essential initially, though learning French enhances integration."
+      },
+      {
+        "question": "What about healthcare?",
+        "answer": "Excellent healthcare with many English-speaking doctors."
+      },
+      {
+        "question": "How is pricing structured?",
+        "answer": "Tailored packages with transparent pricing after consultation."
+      },
+      {
+        "question": "Can you help with temporary housing?",
+        "answer": "Yes, we arrange short-term rentals during your search."
+      },
+      {
+        "question": "What ongoing support?",
+        "answer": "Lifestyle concierge and ongoing local partnership."
+      }
+    ]
+  },
+  "relatedServices": [
+    {
+      "serviceName": "Property Search & Acquisition",
+      "serviceSlug": "property-search",
+      "shortDescription": "Find your home in Saint-Jean-Cap-Ferrat"
+    },
+    {
+      "serviceName": "Luxury Rentals",
+      "serviceSlug": "luxury-rentals",
+      "shortDescription": "Rental properties in Saint-Jean-Cap-Ferrat"
+    },
+    {
+      "serviceName": "Lifestyle Concierge",
+      "serviceSlug": "lifestyle-concierge",
+      "shortDescription": "Ongoing lifestyle support"
+    }
+  ],
+  "gallery": {
+    "heading": "Life in Saint-Jean-Cap-Ferrat",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1587579785043-eccb9f70391d?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Saint-Jean-Cap-Ferrat",
+        "caption": "Beautiful Saint-Jean-Cap-Ferrat",
+        "category": "location"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1604948559069-3287d5c5a6e5?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Riviera lifestyle",
+        "caption": "Mediterranean lifestyle",
+        "category": "lifestyle"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Luxury property",
+        "caption": "Exceptional properties",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Schools",
+        "caption": "Excellent schools",
+        "category": "lifestyle"
+      }
+    ]
+  },
+  "callToAction": {
+    "heading": "Begin Your Saint-Jean-Cap-Ferrat Relocation",
+    "description": "Let Azure & Stone guide your move to Saint-Jean-Cap-Ferrat. Schedule a consultation today.",
+    "ctaPrimary": "Schedule Consultation",
+    "ctaSecondary": "Download Saint-Jean-Cap-Ferrat Guide",
+    "contactInfo": {
+      "phone": "+33 (0)4 93 XX XX XX",
+      "email": "relocation@azurestone.fr",
+      "officeAddress": "Saint-Jean-Cap-Ferrat, French Riviera",
+      "availability": "Monday - Friday, 9:00 - 18:00 CET"
+    }
+  },
+  "metadata": {
+    "typicalTimeline": "4-6 months recommended",
+    "pricingInfo": "Customized packages. Complimentary consultation.",
+    "serviceArea": "Saint-Jean-Cap-Ferrat and surrounding areas",
+    "availability": "Monday-Friday with flexible scheduling",
+    "emergencyAvailable": true,
+    "languagesSpoken": [
+      "English",
+      "French",
+      "Italian",
+      "German",
+      "Russian",
+      "Spanish"
+    ],
+    "targetClient": "International families relocating to Saint-Jean-Cap-Ferrat"
+  }
+}

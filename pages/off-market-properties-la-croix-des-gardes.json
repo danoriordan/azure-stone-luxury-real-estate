@@ -1,0 +1,214 @@
+{
+  "id": "off-market-properties-la-croix-des-gardes",
+  "service": "Off-Market Properties",
+  "serviceSlug": "off-market-properties",
+  "location": "La Croix des Gardes",
+  "locationSlug": "la-croix-des-gardes",
+  "serviceNiche": "Luxury Real Estate",
+  "businessName": "Azure & Stone",
+  "seo": {
+    "pageTitle": "Off-Market Properties in La Croix des Gardes | Cannes Forest Villas | Azure & Stone",
+    "metaDescription": "Exclusive access to unlisted villas in La Croix des Gardes, Cannes' leafiest neighborhood with protected forest park and classic Provençal architecture.",
+    "keywords": ["off-market Croix des Gardes", "exclusive forest villas Cannes", "private Provençal properties", "unlisted Cannes estates"],
+    "localKeywords": ["off-market La Croix des Gardes", "exclusive Croix des Gardes villas", "private forest properties Cannes", "unlisted garden estates"],
+    "ogImage": "https://images.unsplash.com/photo-1651376589881-0e5a7eb15ae4",
+    "schema": "Service"
+  },
+  "hero": {
+    "headline": "Exclusive Off-Market Properties in La Croix des Gardes",
+    "subheadline": "Access Cannes' leafiest neighborhood - classic villas in protected forest setting",
+    "backgroundImage": {
+      "url": "https://images.unsplash.com/photo-1651376589881-0e5a7eb15ae4",
+      "alt": "Villa with gardens in La Croix des Gardes",
+      "caption": "Exclusive off-market estate in leafy La Croix des Gardes, Cannes"
+    },
+    "ctaPrimary": "Request Private Access",
+    "ctaSecondary": "Schedule Consultation"
+  },
+  "introduction": {
+    "heading": "Access La Croix des Gardes' Most Sought-After Unlisted Villas",
+    "description": "La Croix des Gardes stands as Cannes' most tranquil and verdant neighborhood, featuring a protected forest park and classic Provençal villas surrounded by Mediterranean gardens. This exclusive enclave combines greenery and peace with proximity to La Croisette beaches - just minutes away yet feeling worlds apart.\n\nAzure & Stone's relationships within La Croix des Gardes provide qualified buyers with access to exceptional unlisted properties. These classic villas, bourgeois residences, and family estates rarely reach public market, changing hands through private networks among families who value the neighborhood's unique character.\n\nOur off-market service connects discerning buyers with properties that embody La Croix des Gardes' special appeal: mature gardens with century-old trees, classic architecture with original details, peaceful settings with birdsong replacing traffic noise, yet walking distance to Cannes' beaches, restaurants, and amenities. These opportunities are available only through discreet private channels.",
+    "shortDescription": "Exclusive access to unlisted villas in La Croix des Gardes, Cannes' leafiest neighborhood with protected forest and classic Provençal architecture."
+  },
+  "benefits": {
+    "heading": "The Advantage of Off-Market Access in La Croix des Gardes",
+    "benefitsList": [
+      {
+        "title": "Protected Forest Setting",
+        "description": "La Croix des Gardes features a protected forest park providing greenery, tranquility, and nature rare in Cannes. Properties bordering or near the forest offer exceptional privacy and natural beauty.",
+        "icon": "tree"
+      },
+      {
+        "title": "Family Estate Access",
+        "description": "Many properties have been owned by the same families for generations. When circumstances change, these families prefer private sales protecting their privacy and the home's legacy.",
+        "icon": "home-heart"
+      },
+      {
+        "title": "Classic Architecture & Gardens",
+        "description": "La Croix des Gardes properties feature classic Provençal and bourgeois architecture with mature Mediterranean gardens, century-old trees, and established landscaping impossible to replicate quickly.",
+        "icon": "landmark"
+      },
+      {
+        "title": "Proximity to La Croisette",
+        "description": "Despite the peaceful forest setting, La Croisette beaches, restaurants, and shopping are just 5-10 minutes away. This combination of tranquility and convenience is highly sought-after.",
+        "icon": "location-dot"
+      },
+      {
+        "title": "Reduced Competition",
+        "description": "Without public exposure, you face minimal buyer competition for these exceptional properties. Private access provides superior negotiating positions.",
+        "icon": "users"
+      },
+      {
+        "title": "Complete Privacy",
+        "description": "La Croix des Gardes residents value discretion. Off-market transactions protect both buyer and seller privacy throughout the process.",
+        "icon": "shield"
+      }
+    ]
+  },
+  "process": {
+    "heading": "Our Confidential Process for La Croix des Gardes Properties",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Private Consultation",
+        "description": "We discuss your La Croix des Gardes requirements: property style, garden size, forest proximity, renovation appetite, and budget. This establishes our exclusive search parameters.",
+        "icon": "handshake",
+        "timeline": "90 minutes"
+      },
+      {
+        "step": 2,
+        "title": "Network Intelligence",
+        "description": "Leveraging relationships with local families, estate agents, notaires, and property managers, we identify unlisted properties matching your profile.",
+        "icon": "network",
+        "timeline": "Ongoing"
+      },
+      {
+        "step": 3,
+        "title": "Property Presentation",
+        "description": "We present suitable opportunities with comprehensive details, garden information, proximity to forest, and renovation requirements if applicable.",
+        "icon": "presentation",
+        "timeline": "As opportunities arise"
+      },
+      {
+        "step": 4,
+        "title": "Private Viewings",
+        "description": "We arrange discreet viewings allowing you to explore properties, gardens, and the peaceful neighborhood character without competing buyers.",
+        "icon": "eye",
+        "timeline": "Flexible scheduling"
+      },
+      {
+        "step": 5,
+        "title": "Negotiation",
+        "description": "We handle negotiations with sensitivity to family estate situations, leveraging our market knowledge to achieve fair outcomes for all parties.",
+        "icon": "balance",
+        "timeline": "2-4 weeks"
+      },
+      {
+        "step": 6,
+        "title": "Transaction Completion",
+        "description": "We coordinate completion with trusted professionals, maintaining confidentiality while ensuring proper due diligence and smooth handover.",
+        "icon": "check",
+        "timeline": "2-3 months"
+      }
+    ]
+  },
+  "expertise": {
+    "heading": "Why Azure & Stone for La Croix des Gardes Properties",
+    "qualifications": [
+      "Established relationships with La Croix des Gardes families",
+      "Deep knowledge of neighborhood's protected status and regulations",
+      "Experience with classic Provençal property transactions",
+      "Trusted by buyers seeking tranquil Cannes addresses",
+      "Understanding of garden and forest-bordering properties"
+    ],
+    "yearsExperience": "15+ years in Cannes luxury real estate including La Croix des Gardes",
+    "propertiesSold": "30+ La Croix des Gardes properties successfully transacted",
+    "clientSatisfaction": "100% discretion maintained"
+  },
+  "locationInsights": {
+    "heading": "La Croix des Gardes' Unique Appeal",
+    "description": "La Croix des Gardes occupies a special place in Cannes real estate, offering something increasingly rare: tranquility, nature, and greenery combined with proximity to beaches and urban amenities. The protected forest park ensures this character is preserved, making properties here even more valuable.\n\nThe neighborhood attracts families, retirees, and buyers who prioritize peaceful living while maintaining access to Cannes' glamorous lifestyle. Properties range from classic Provençal villas to bourgeois residences, typically featuring mature Mediterranean gardens with established trees, terraces, and outdoor entertaining spaces. Many properties have been owned by the same families for generations, creating a stable, residential community.\n\nOff-market opportunities in La Croix des Gardes often involve family estates where owners are downsizing, relocating, or managing inheritances. These properties may require updating or renovation, presenting opportunities for buyers to create their ideal home while preserving the neighborhood's classic character. The combination of protected forest, established gardens, classic architecture, and proximity to La Croisette makes La Croix des Gardes properties highly sought-after.",
+    "highlights": [
+      "Protected forest park with walking trails",
+      "Classic Provençal and bourgeois architecture",
+      "Mature Mediterranean gardens",
+      "5-10 minutes to La Croisette beaches",
+      "Peaceful residential community",
+      "Sea views from elevated properties"
+    ],
+    "averagePropertyPrices": "€2M - €8M for La Croix des Gardes villas",
+    "marketTrends": "Sustained demand for peaceful, green properties near beaches. Off-market access provides opportunities on family estates."
+  },
+  "testimonials": [
+    {
+      "quote": "We wanted tranquility without sacrificing proximity to Cannes' beaches and restaurants. Azure & Stone found us a beautiful villa in La Croix des Gardes with a magnificent garden that was never publicly listed. Perfect outcome.",
+      "author": "The Martin Family",
+      "location": "Paris, France",
+      "service": "Off-Market Properties",
+      "rating": 5
+    }
+  ],
+  "faq": {
+    "heading": "La Croix des Gardes Off-Market Questions",
+    "questions": [
+      {
+        "question": "Why are La Croix des Gardes properties sold off-market?",
+        "answer": "Many properties are family estates owned for generations. When selling, families prefer privacy and discretion rather than public marketing. Additionally, the neighborhood's peaceful character attracts residents who value privacy. Off-market sales protect seller identity and maintain the discreet nature of the community."
+      },
+      {
+        "question": "Do La Croix des Gardes properties require renovation?",
+        "answer": "Some properties are impeccably maintained; others may need updating or renovation. Family estates sometimes require modernization of kitchens, bathrooms, or systems while preserving classic architectural features. We provide honest assessments of property condition and can connect you with trusted architects and contractors experienced in La Croix des Gardes properties."
+      }
+    ]
+  },
+  "relatedServices": [
+    {
+      "serviceName": "Property Search & Acquisition",
+      "serviceSlug": "property-search",
+      "shortDescription": "Comprehensive Cannes property search including all neighborhoods"
+    },
+    {
+      "serviceName": "Property Management",
+      "serviceSlug": "property-management",
+      "shortDescription": "Estate management including garden maintenance for La Croix des Gardes properties"
+    }
+  ],
+  "gallery": {
+    "heading": "La Croix des Gardes Properties",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1651376589881-0e5a7eb15ae4",
+        "alt": "Villa with garden in La Croix des Gardes",
+        "caption": "Classic villa with Mediterranean garden in La Croix des Gardes",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1682942367404-4782cbdb0b94",
+        "alt": "House on hillside with greenery",
+        "caption": "Peaceful La Croix des Gardes property surrounded by nature",
+        "category": "property"
+      }
+    ]
+  },
+  "callToAction": {
+    "heading": "Access La Croix des Gardes' Hidden Property Market",
+    "description": "Discover exceptional villas in Cannes' most tranquil neighborhood. Schedule a confidential consultation to discuss current off-market opportunities in La Croix des Gardes.",
+    "ctaPrimary": "Request Confidential Access",
+    "ctaSecondary": "Register for Alerts",
+    "contactInfo": {
+      "phone": "+33 (0)4 93 XX XX XX",
+      "email": "confidential@azureandstone.com",
+      "officeAddress": "Cannes, French Riviera",
+      "availability": "By appointment"
+    }
+  },
+  "metadata": {
+    "typicalTimeline": "Ongoing search - opportunities based on family circumstances",
+    "pricingInfo": "Commission discussed during consultation. Properties typically €2M+",
+    "serviceArea": "La Croix des Gardes, Cannes",
+    "availability": "Available for qualified buyers",
+    "emergencyAvailable": false,
+    "languagesSpoken": ["English", "French", "Italian", "German"],
+    "targetClient": "Families and individuals seeking peaceful, green Cannes living with beach proximity"
+  }
+}

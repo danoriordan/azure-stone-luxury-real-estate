@@ -1,0 +1,254 @@
+{
+  "id": "investment-advisory-opio",
+  "service": "Investment Advisory",
+  "serviceSlug": "investment-advisory",
+  "location": "Opio",
+  "locationSlug": "opio",
+  "serviceNiche": "Luxury Real Estate",
+  "businessName": "Azure & Stone",
+  "seo": {
+    "pageTitle": "Investment Advisory Opio | Azure & Stone",
+    "metaDescription": "Strategic property investment guidance in Opio. Golf and countryside tranquility with 5-7% annually appreciation. Expert market analysis and returns optimization.",
+    "keywords": [
+      "property investment",
+      "Opio real estate",
+      "investment advisory",
+      "French Riviera investment"
+    ],
+    "localKeywords": [
+      "invest Opio",
+      "Opio property",
+      "Opio rental income",
+      "Opio returns"
+    ],
+    "ogImage": "https://images.unsplash.com/photo-1757264119016-7e6b568b810d?ixlib=rb-4.0.3&w=1920&q=80"
+  },
+  "hero": {
+    "headline": "Strategic Property Investment in Opio",
+    "subheadline": "Golf and countryside tranquility - expert guidance maximizing returns",
+    "backgroundImage": {
+      "url": "https://images.unsplash.com/photo-1757264119016-7e6b568b810d?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Luxury investment property in Opio",
+      "caption": "Premier investment opportunities in Opio"
+    },
+    "ctaPrimary": "Schedule Investment Consultation",
+    "ctaSecondary": "Download Market Analysis"
+  },
+  "introduction": {
+    "heading": "Opio Investment Advisory",
+    "description": "Opio provides exceptional value within the French Riviera luxury market, offering spacious properties with land, golf course access, and peaceful countryside setting. This charming village attracts investors seeking strong appreciation potential at entry-level luxury pricing.\n\nAt Azure & Stone, our specialized Opio investment advisory combines comprehensive market analysis with strategic guidance tailored to your investment objectives. Whether seeking rental income, capital appreciation, or lifestyle benefits alongside financial returns, we identify opportunities aligned with your goals.\n\nOur deep knowledge of Opio's unique market dynamics, property types, and buyer profiles enables precise investment recommendations backed by data and local expertise.",
+    "shortDescription": "Expert investment advisory for Opio luxury properties, delivering strategic guidance and comprehensive market intelligence for superior returns."
+  },
+  "benefits": {
+    "heading": "Why Invest in Opio",
+    "benefitsList": [
+      {
+        "title": "Golf and countryside tranquility",
+        "description": "Properties in Opio benefit from 5-7% annually average annual appreciation, driven by golf and countryside tranquility and sustained demand from discerning international buyers.",
+        "icon": "chart-growth"
+      },
+      {
+        "title": "Strong Rental Income Potential",
+        "description": "Golf enthusiasts and families €5,000-€15,000/week, providing excellent income alongside capital appreciation for well-positioned and professionally managed properties.",
+        "icon": "currency-euro"
+      },
+      {
+        "title": "Comprehensive Market Intelligence",
+        "description": "Our proprietary Opio market database tracks sales, rentals, and trends, providing investment analysis and opportunity identification unavailable elsewhere.",
+        "icon": "chart-analytics"
+      },
+      {
+        "title": "Risk-Optimized Strategies",
+        "description": "We identify properties in Opio offering optimal risk-adjusted returns, conducting thorough due diligence and stress-testing projections under various market scenarios.",
+        "icon": "shield-dollar"
+      },
+      {
+        "title": "End-to-End Advisory Support",
+        "description": "From initial analysis through acquisition and ongoing portfolio management, we provide continuous guidance ensuring your investment achieves its full potential.",
+        "icon": "handshake-heart"
+      }
+    ]
+  },
+  "process": {
+    "heading": "Our Investment Advisory Process",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Objectives & Strategy Development",
+        "description": "We begin by understanding your investment goals, risk tolerance, and preferences specific to Opio opportunities, developing a tailored strategy aligned with your objectives.",
+        "icon": "target-arrow",
+        "timeline": "Initial consultation"
+      },
+      {
+        "step": 2,
+        "title": "Market Analysis & Property Identification",
+        "description": "Using our comprehensive Opio market intelligence, we identify properties matching your criteria, analyzing comparable sales, rental potential, and appreciation prospects.",
+        "icon": "magnifying-glass-chart",
+        "timeline": "1-3 weeks"
+      },
+      {
+        "step": 3,
+        "title": "Financial Modeling & Returns Projection",
+        "description": "We create detailed financial models projecting returns, including purchase costs, financing options, rental income scenarios, operating expenses, tax optimization, and exit strategies.",
+        "icon": "calculator-simple",
+        "timeline": "Comprehensive analysis"
+      },
+      {
+        "step": 4,
+        "title": "Due Diligence & Risk Assessment",
+        "description": "Before commitment, we conduct thorough property inspections, legal verification, structural assessments, and comprehensive risk analysis ensuring informed investment decisions.",
+        "icon": "document-check",
+        "timeline": "3-4 weeks"
+      },
+      {
+        "step": 5,
+        "title": "Acquisition & Negotiation Strategy",
+        "description": "We develop data-driven negotiation approaches, coordinate financing if required, and manage the acquisition process protecting your interests and maximizing value.",
+        "icon": "handshake",
+        "timeline": "2-3 months"
+      },
+      {
+        "step": 6,
+        "title": "Portfolio Management & Optimization",
+        "description": "Post-acquisition, we provide ongoing Opio market monitoring, performance analysis, rental management coordination, and strategic guidance for portfolio optimization.",
+        "icon": "chart-pyramid",
+        "timeline": "Ongoing advisory"
+      }
+    ]
+  },
+  "expertise": {
+    "heading": "Investment Expertise",
+    "qualifications": [
+      "Specialized Opio Market Analysts",
+      "15+ Years French Riviera Experience",
+      "FNAIM Certified Investment Advisors",
+      "Multilingual International Team"
+    ],
+    "yearsExperience": "15+ years advising French Riviera investors",
+    "clientSatisfaction": "95% satisfaction in investment outcomes"
+  },
+  "locationInsights": {
+    "heading": "Opio Investment Market Analysis",
+    "description": "Opio presents compelling investment fundamentals combining golf and countryside tranquility, proven appreciation trends, and strong rental demand. Recent market data shows properties in this location demonstrating 5-7% annually average annual appreciation, outperforming many comparable French Riviera markets.\n\nThe rental market benefits from diverse demand sources: golf enthusiasts and families €5,000-€15,000/week, providing multiple income opportunities depending on property type and owner strategy. Well-positioned properties achieve strong occupancy rates through professional management.\n\nSupply constraints and sustained international buyer interest support long-term value appreciation, while the area's unique characteristics create differentiation from competing markets.",
+    "highlights": [
+      "Golf course access",
+      "Olive groves",
+      "Panoramic views",
+      "Rural charm",
+      "Value positioning",
+      "Average appreciation: 5-7% annually",
+      "Typical property range: €2M - €6M",
+      "Strong international buyer demand",
+      "Professional rental management available"
+    ],
+    "averagePropertyPrices": "€2M - €6M",
+    "marketTrends": "Consistent appreciation with 5-7% annually historical performance; strong rental demand; increasing international buyer interest"
+  },
+  "testimonials": [
+    {
+      "quote": "Azure & Stone's Opio investment analysis was exceptional. Our property has performed beyond projections in both appreciation and rental income. Their expertise proved invaluable.",
+      "author": "Anonymous Client",
+      "location": "International Investor",
+      "service": "Investment Advisory",
+      "rating": 5
+    }
+  ],
+  "faq": {
+    "heading": "Investment Advisory FAQ",
+    "questions": [
+      {
+        "question": "What returns can I expect from Opio property investment?",
+        "answer": "Well-selected Opio properties typically deliver total returns (rental income plus appreciation) ranging 8-14% annually. Golf enthusiasts and families €5,000-€15,000/week, while capital appreciation has averaged 5-7% annually over recent years. Actual returns depend on property selection, management quality, market timing, and investment strategy. Our detailed financial modeling provides scenario-specific projections for properties under consideration."
+      },
+      {
+        "question": "How does Opio compare to other French Riviera locations?",
+        "answer": "Opio offers distinct advantages: golf and countryside tranquility, 5-7% annually appreciation rates, and €2M - €6M entry points. Compared to premium locations like Cannes Croisette, Opio may offer better value or different lifestyle attributes depending on investor priorities. We provide comparative analysis across French Riviera markets helping you select the optimal location for your investment objectives and risk profile."
+      },
+      {
+        "question": "What are the tax implications for property investors?",
+        "answer": "French property investors face property tax (taxe foncière), potential wealth tax (IFI above €1.3M), income tax on rental earnings, and capital gains tax on sale with holding-period allowances. However, tax treaties often prevent double taxation. We work with specialized tax advisors who structure Opio investments tax-efficiently and ensure compliance. Proper structuring can significantly enhance net returns while minimizing tax exposure."
+      },
+      {
+        "question": "What ongoing management does a Opio investment require?",
+        "answer": "Investment properties require tenant sourcing, rental management, maintenance coordination, financial reporting, and tax compliance. Most investors, particularly non-residents, engage professional property managers providing comprehensive services. We connect clients with trusted management companies in the area. Management fees typically run 8-12% of rental income but often deliver higher returns through superior tenant quality, pricing optimization, and property maintenance."
+      },
+      {
+        "question": "How do you identify the best investment opportunities?",
+        "answer": "Our process combines quantitative analysis and local expertise. We track all Opio transactions building comprehensive pricing and performance databases. We analyze location factors, assess property condition and improvement potential, evaluate rental demand patterns, and identify mispriced opportunities. Our relationships often provide early access to properties before public marketing, giving our clients first opportunity on the best investments."
+      }
+    ]
+  },
+  "relatedServices": [
+    {
+      "serviceName": "Property Search & Acquisition",
+      "serviceSlug": "property-search",
+      "shortDescription": "Comprehensive search service identifying your ideal Opio investment property"
+    },
+    {
+      "serviceName": "Property Management",
+      "serviceSlug": "property-management",
+      "shortDescription": "Professional management maximizing returns on your Opio investment"
+    },
+    {
+      "serviceName": "Property Valuation",
+      "serviceSlug": "property-valuation",
+      "shortDescription": "Accurate market valuations for investment analysis and portfolio review"
+    }
+  ],
+  "gallery": {
+    "heading": "Opio Investment Properties",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1757264119016-7e6b568b810d?ixlib=rb-4.0.3&w=1920&q=80",
+        "alt": "Luxury property in Opio",
+        "caption": "Premier Opio investment opportunity",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1757439402101-55d1da381e70?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Luxury villa with pool",
+        "caption": "High-end amenities drive rental returns",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1757439402214-2311405d70bd?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Modern luxury outdoor living",
+        "caption": "Contemporary design attracts premium tenants",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1604948559069-3287d5c5a6e5?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "French Riviera coastal views",
+        "caption": "Mediterranean lifestyle enhances investment appeal",
+        "category": "location"
+      }
+    ]
+  },
+  "callToAction": {
+    "heading": "Start Your Opio Investment Journey",
+    "description": "Discover how strategic property investment in Opio can deliver exceptional returns. Schedule a confidential consultation with our investment advisors to explore opportunities aligned with your objectives.",
+    "ctaPrimary": "Schedule Investment Consultation",
+    "ctaSecondary": "Request Market Analysis",
+    "contactInfo": {
+      "phone": "+33 (0)4 93 XX XX XX",
+      "email": "investment@azureandstone.fr",
+      "officeAddress": "French Riviera",
+      "availability": "Monday - Friday, 9:00 - 18:00 CET"
+    }
+  },
+  "metadata": {
+    "typicalTimeline": "2-6 months from consultation to acquisition",
+    "pricingInfo": "Investment advisory included in comprehensive service. Commission paid by seller per French market practice.",
+    "serviceArea": "Opio and surrounding French Riviera locations",
+    "availability": "Monday-Friday with flexible scheduling",
+    "emergencyAvailable": false,
+    "languagesSpoken": [
+      "English",
+      "French",
+      "Italian",
+      "German",
+      "Russian"
+    ],
+    "targetClient": "Property investors seeking Opio opportunities with strong returns and French Riviera lifestyle"
+  }
+}

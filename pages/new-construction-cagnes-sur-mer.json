@@ -1,0 +1,249 @@
+{
+  "id": "new-construction-cagnes-sur-mer",
+  "service": "New Construction Consultation",
+  "serviceSlug": "new-construction",
+  "location": "Cagnes-sur-Mer",
+  "locationSlug": "cagnes-sur-mer",
+  "serviceNiche": "Luxury Real Estate",
+  "businessName": "Azure & Stone",
+  "seo": {
+    "pageTitle": "New Construction Cagnes-sur-Mer | Modern Luxury Developments",
+    "metaDescription": "Expert new construction consultation in Cagnes-sur-Mer. Access quality developments, modern villas, and custom homes. Azure & Stone guidance throughout.",
+    "keywords": [
+      "new construction Cagnes-sur-Mer",
+      "modern homes",
+      "new development",
+      "custom villas",
+      "luxury building"
+    ],
+    "localKeywords": [
+      "new build Cagnes-sur-Mer",
+      "Cagnes-sur-Mer development",
+      "modern villas Cagnes-sur-Mer",
+      "construction Cagnes-sur-Mer"
+    ],
+    "ogImage": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c",
+    "schema": "Service"
+  },
+  "hero": {
+    "headline": "New Construction Consultation in Cagnes-sur-Mer",
+    "subheadline": "Expert guidance on developments in this coastal town with medieval Haut-de-Cagnes, Renoir Museum, and beaches",
+    "backgroundImage": {
+      "url": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Modern development in Cagnes-sur-Mer",
+      "caption": "Contemporary new construction in Cagnes-sur-Mer"
+    },
+    "ctaPrimary": "View Developments",
+    "ctaSecondary": "Schedule Tour"
+  },
+  "introduction": {
+    "heading": "New Construction in Cagnes-sur-Mer",
+    "description": "Cagnes-sur-Mer, a coastal town with medieval Haut-de-Cagnes, Renoir Museum, and beaches, offers new construction opportunities for buyers seeking modern French Riviera homes. Azure & Stone provides access to quality developments, customization guidance, and comprehensive construction oversight.\n\nOur consultation service connects you with reputable developers in Cagnes-sur-Mer, navigates French construction contracts, and ensures your home is built to specifications. From selection through handover, we provide expert support.\n\nNew developments feature contemporary design, energy-efficient construction, modern amenities, and smart home technology. Whether for residence or investment, we guide you to the right opportunity in Cagnes-sur-Mer.",
+    "shortDescription": "Expert consultation on new construction in Cagnes-sur-Mer, providing development access, customization guidance, and construction oversight."
+  },
+  "benefits": {
+    "heading": "Azure & Stone Advantage in Cagnes-sur-Mer",
+    "benefitsList": [
+      {
+        "title": "Development Access",
+        "description": "Early access to Cagnes-sur-Mer developments through established developer relationships.",
+        "icon": "access"
+      },
+      {
+        "title": "Customization Support",
+        "description": "Guidance on floor plans, finishes, and technology integration for your ideal home.",
+        "icon": "customize"
+      },
+      {
+        "title": "Contract Expertise",
+        "description": "Expert VEFA contract review and negotiation ensuring comprehensive buyer protection.",
+        "icon": "legal"
+      },
+      {
+        "title": "Quality Oversight",
+        "description": "Regular construction monitoring and specification verification throughout the building process.",
+        "icon": "quality"
+      },
+      {
+        "title": "Market Knowledge",
+        "description": "Deep understanding of Cagnes-sur-Mer market conditions and value considerations.",
+        "icon": "expertise"
+      }
+    ]
+  },
+  "process": {
+    "heading": "Our Consultation Process",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Consultation",
+        "description": "Understand your requirements for Cagnes-sur-Mer living.",
+        "icon": "consultation",
+        "timeline": "1-2 hours"
+      },
+      {
+        "step": 2,
+        "title": "Selection",
+        "description": "Present developments in Cagnes-sur-Mer with site tours.",
+        "icon": "selection",
+        "timeline": "1-3 days"
+      },
+      {
+        "step": 3,
+        "title": "Customization",
+        "description": "Work with developers to customize specifications.",
+        "icon": "design",
+        "timeline": "3-6 weeks"
+      },
+      {
+        "step": 4,
+        "title": "Contracting",
+        "description": "Negotiate favorable VEFA contract terms.",
+        "icon": "contract",
+        "timeline": "2-3 weeks"
+      },
+      {
+        "step": 5,
+        "title": "Monitoring",
+        "description": "Oversight throughout construction period.",
+        "icon": "monitor",
+        "timeline": "18-30 months"
+      },
+      {
+        "step": 6,
+        "title": "Handover",
+        "description": "Pre-delivery inspection and coordinated handover.",
+        "icon": "keys",
+        "timeline": "Final weeks"
+      }
+    ]
+  },
+  "expertise": {
+    "heading": "Trusted Expertise in Cagnes-sur-Mer",
+    "qualifications": [
+      "15+ years French Riviera new construction experience",
+      "Established relationships with Cagnes-sur-Mer developers",
+      "Expert knowledge of French construction contracts",
+      "Network of architects and specialists",
+      "Multilingual international client service"
+    ],
+    "yearsExperience": "15+ years specializing in French Riviera construction",
+    "propertiesSold": "200+ new construction properties delivered",
+    "clientSatisfaction": "98% satisfaction rating"
+  },
+  "locationInsights": {
+    "heading": "Cagnes-sur-Mer: Market Insights",
+    "description": "Cagnes-sur-Mer, known for coastal town with medieval Haut-de-Cagnes, Renoir Museum, and beaches, offers new construction combining modern specifications with French Riviera character. Developments feature Renoir Museum, Medieval village and attract buyers seeking quality homes in authentic settings.\n\nNew construction emphasizes open layouts, energy efficiency, modern amenities, and outdoor living spaces.",
+    "highlights": [
+      "Renoir Museum",
+      "Medieval village",
+      "Beaches",
+      "Accessibility"
+    ],
+    "averagePropertyPrices": "€1.2M - €5M for new construction",
+    "marketTrends": "Growing interest in Cagnes-sur-Mer for modern homes with character."
+  },
+  "testimonials": [
+    {
+      "quote": "Azure & Stone made our Cagnes-sur-Mer new construction experience seamless and professional.",
+      "author": "Satisfied Client",
+      "location": "International",
+      "service": "New Construction Consultation",
+      "rating": 5
+    }
+  ],
+  "faq": {
+    "heading": "Frequently Asked Questions",
+    "questions": [
+      {
+        "question": "Why choose new construction in Cagnes-sur-Mer?",
+        "answer": "Modern specifications, energy efficiency, customization, reduced maintenance, latest technology, and reduced notaire fees in Cagnes-sur-Mer."
+      },
+      {
+        "question": "Construction timeline?",
+        "answer": "Typically 18-30 months from reservation to completion."
+      },
+      {
+        "question": "VEFA contract protections?",
+        "answer": "Staged payments, completion guarantees, deposit protection, comprehensive warranties."
+      },
+      {
+        "question": "International buyers?",
+        "answer": "Yes, no restrictions. We provide comprehensive international buyer support."
+      }
+    ]
+  },
+  "relatedServices": [
+    {
+      "serviceName": "Property Search & Acquisition",
+      "serviceSlug": "property-search",
+      "shortDescription": "Property search in Cagnes-sur-Mer"
+    },
+    {
+      "serviceName": "Investment Advisory",
+      "serviceSlug": "investment-advisory",
+      "shortDescription": "Investment analysis for Cagnes-sur-Mer"
+    },
+    {
+      "serviceName": "Property Management",
+      "serviceSlug": "property-management",
+      "shortDescription": "Management for Cagnes-sur-Mer properties"
+    }
+  ],
+  "gallery": {
+    "heading": "Cagnes-sur-Mer New Construction",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Villa Cagnes-sur-Mer",
+        "caption": "Modern architecture",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1670589953903-b4e2f17a70a9?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Pool villa",
+        "caption": "Outdoor living",
+        "category": "lifestyle"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1628012209120-d9db7abf7eab?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Contemporary home",
+        "caption": "Contemporary design",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1581784878214-8d5596b98a01?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Interior",
+        "caption": "Modern interiors",
+        "category": "property"
+      }
+    ]
+  },
+  "callToAction": {
+    "heading": "Discover Cagnes-sur-Mer Developments",
+    "description": "Explore new construction opportunities in Cagnes-sur-Mer. Schedule a consultation today.",
+    "ctaPrimary": "Schedule Consultation",
+    "ctaSecondary": "Download Guide",
+    "contactInfo": {
+      "phone": "+33 (0)4 93 XX XX XX",
+      "email": "newconstruction@azureandstone.com",
+      "officeAddress": "French Riviera",
+      "availability": "Monday - Saturday, 9:00 - 18:00 CET"
+    }
+  },
+  "metadata": {
+    "typicalTimeline": "18-30 months from reservation to completion",
+    "pricingInfo": "Cagnes-sur-Mer new construction: €5,000-€10,000/sqm. Projects €1.2M - €5M.",
+    "serviceArea": "Cagnes-sur-Mer and surrounding areas",
+    "availability": "Monday - Saturday, tours by appointment",
+    "emergencyAvailable": false,
+    "languagesSpoken": [
+      "English",
+      "French",
+      "Italian",
+      "German",
+      "Russian"
+    ],
+    "targetClient": "Buyers seeking modern homes in Cagnes-sur-Mer"
+  }
+}

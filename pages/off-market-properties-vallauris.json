@@ -1,0 +1,212 @@
+{
+  "id": "off-market-properties-vallauris",
+  "service": "Off-Market Properties",
+  "serviceSlug": "off-market-properties",
+  "location": "Vallauris",
+  "locationSlug": "vallauris",
+  "serviceNiche": "Luxury Real Estate",
+  "businessName": "Azure & Stone",
+  "seo": {
+    "pageTitle": "Off-Market Properties in Vallauris | Exclusive Access | Azure & Stone",
+    "metaDescription": "Exclusive access to unlisted luxury properties in Vallauris. Artistic heritage with beach access. Ultra-discreet private sales.",
+    "keywords": [
+      "off-market Vallauris",
+      "exclusive Vallauris properties",
+      "private luxury estates"
+    ],
+    "localKeywords": [
+      "off-market Vallauris",
+      "exclusive properties Vallauris"
+    ],
+    "ogImage": "https://images.unsplash.com/photo-1651376589881-0e5a7eb15ae4",
+    "schema": "Service"
+  },
+  "hero": {
+    "headline": "Exclusive Off-Market Properties in Vallauris",
+    "subheadline": "Access Vallauris's most prestigious unlisted properties",
+    "backgroundImage": {
+      "url": "https://images.unsplash.com/photo-1651376589881-0e5a7eb15ae4",
+      "alt": "Luxury estate in Vallauris",
+      "caption": "Exclusive off-market property in Vallauris"
+    },
+    "ctaPrimary": "Request Private Access",
+    "ctaSecondary": "Schedule Consultation"
+  },
+  "introduction": {
+    "heading": "Access Vallauris's Most Sought-After Unlisted Properties",
+    "description": "Vallauris is a pottery town where Picasso worked, known for ceramics. The finest properties here rarely reach the public market, changing hands through discreet private channels.\n\nAzure & Stone's relationships within Vallauris's luxury market provide qualified buyers with exclusive access to extraordinary unlisted opportunities. Through decades of connections with property owners and estate managers, we unlock properties available only through private networks.\n\nOur off-market service in Vallauris connects buyers with rare opportunities: Beach properties, artist studios. These transactions occur in absolute confidentiality, protecting privacy while providing access to Vallauris's most exceptional properties.",
+    "shortDescription": "Exclusive access to unlisted luxury properties in Vallauris. Beach properties, artist studios available only through private channels."
+  },
+  "benefits": {
+    "heading": "The Advantage of Off-Market Access in Vallauris",
+    "benefitsList": [
+      {
+        "title": "First Access",
+        "description": "See Vallauris's finest properties before they reach public market.",
+        "icon": "key"
+      },
+      {
+        "title": "Absolute Privacy",
+        "description": "Complete confidentiality protects your identity and financial details.",
+        "icon": "shield-check"
+      },
+      {
+        "title": "Reduced Competition",
+        "description": "Minimal competition results in favorable negotiating positions.",
+        "icon": "users-minus"
+      },
+      {
+        "title": "Reluctant Sellers",
+        "description": "Access Vallauris properties owners prefer not to list publicly.",
+        "icon": "handshake"
+      },
+      {
+        "title": "Exceptional Properties",
+        "description": "Off-market opportunities represent Vallauris's finest addresses.",
+        "icon": "star"
+      }
+    ]
+  },
+  "process": {
+    "heading": "Our Process for Vallauris",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Confidential Profile",
+        "description": "Private consultation to understand your requirements.",
+        "icon": "user-shield",
+        "timeline": "1 hour"
+      },
+      {
+        "step": 2,
+        "title": "Network Activation",
+        "description": "We discreetly inquire about unlisted properties.",
+        "icon": "network",
+        "timeline": "Ongoing"
+      },
+      {
+        "step": 3,
+        "title": "Property Presentation",
+        "description": "You receive detailed information under confidentiality.",
+        "icon": "presentation",
+        "timeline": "As opportunities arise"
+      },
+      {
+        "step": 4,
+        "title": "Private Viewings",
+        "description": "Discreet viewings without competing buyers.",
+        "icon": "eye",
+        "timeline": "Flexible"
+      },
+      {
+        "step": 5,
+        "title": "Negotiation",
+        "description": "We manage negotiations with market expertise.",
+        "icon": "balance-scale",
+        "timeline": "1-4 weeks"
+      },
+      {
+        "step": 6,
+        "title": "Transaction",
+        "description": "Coordinate completion maintaining confidentiality.",
+        "icon": "lock",
+        "timeline": "2-3 months"
+      }
+    ]
+  },
+  "expertise": {
+    "heading": "Why Azure & Stone for Vallauris",
+    "qualifications": [
+      "15+ years with Vallauris property owners",
+      "Trusted by international clients",
+      "Member of luxury property networks"
+    ],
+    "yearsExperience": "15+ years facilitating confidential transactions",
+    "propertiesSold": "200+ off-market properties transacted",
+    "clientSatisfaction": "100% discretion maintained"
+  },
+  "locationInsights": {
+    "heading": "Vallauris's Exclusive Property Landscape",
+    "description": "Vallauris is pottery town where Picasso worked, known for ceramics. Off-market opportunities include Beach properties, artist studios. These represent Vallauris's most exceptional properties.",
+    "highlights": [
+      "Picasso ceramics",
+      "Pottery tradition",
+      "Beaches"
+    ],
+    "averagePropertyPrices": "€800K - €3M for premium Vallauris properties",
+    "marketTrends": "Strong demand from international buyers."
+  },
+  "testimonials": [
+    {
+      "quote": "Azure & Stone delivered perfectly for our Vallauris search. Absolute discretion.",
+      "author": "Anonymous Client",
+      "location": "Switzerland",
+      "service": "Off-Market Properties",
+      "rating": 5
+    }
+  ],
+  "faq": {
+    "heading": "Vallauris Off-Market Questions",
+    "questions": [
+      {
+        "question": "Why sell off-market in Vallauris?",
+        "answer": "Privacy, security, and discretion. Off-market sales protect seller identity."
+      },
+      {
+        "question": "How is confidentiality maintained?",
+        "answer": "Confidentiality agreements, private viewings, secure communications."
+      }
+    ]
+  },
+  "relatedServices": [
+    {
+      "serviceName": "Property Search & Acquisition",
+      "serviceSlug": "property-search",
+      "shortDescription": "Comprehensive search in Vallauris"
+    }
+  ],
+  "gallery": {
+    "heading": "Exclusive Vallauris Properties",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1651376589881-0e5a7eb15ae4",
+        "alt": "Villa in Vallauris",
+        "caption": "Estate in Vallauris",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1680012590952-df33ea34a855",
+        "alt": "Hillside property",
+        "caption": "Private villa",
+        "category": "property"
+      }
+    ]
+  },
+  "callToAction": {
+    "heading": "Access Vallauris's Hidden Market",
+    "description": "Discover off-market properties in Vallauris. Schedule a confidential consultation.",
+    "ctaPrimary": "Request Consultation",
+    "ctaSecondary": "Register for Alerts",
+    "contactInfo": {
+      "phone": "+33 (0)4 93 XX XX XX",
+      "email": "confidential@azureandstone.com",
+      "officeAddress": "Vallauris, French Riviera",
+      "availability": "By appointment"
+    }
+  },
+  "metadata": {
+    "typicalTimeline": "Ongoing search",
+    "pricingInfo": "Commission discussed during consultation",
+    "serviceArea": "Vallauris and surrounding areas",
+    "availability": "For qualified buyers",
+    "emergencyAvailable": false,
+    "languagesSpoken": [
+      "English",
+      "French",
+      "Italian",
+      "German",
+      "Russian"
+    ],
+    "targetClient": "High-net-worth individuals seeking privacy in Vallauris"
+  }
+}

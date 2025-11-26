@@ -1,0 +1,256 @@
+{
+  "businessName": "Azure & Stone",
+  "tagline": "Bespoke Luxury Real Estate Experience on the French Riviera",
+  "description": "Azure & Stone is a distinguished luxury real estate agency specializing in exceptional properties across Valbonne, Mougins, Cannes, Opio and the surrounding communes of the French Riviera. We offer a truly bespoke experience for discerning private clients seeking to acquire prestigious villas, estates, and residences in one of the world's most sought-after luxury property markets. Our personalized approach combines deep local market expertise with white-glove service to ensure every client finds their perfect Mediterranean retreat.",
+  "foundedYear": "2024",
+  "location": "French Riviera, France",
+  "headquarters": "Valbonne, France",
+  "serviceAreas": [
+    "Valbonne",
+    "Mougins",
+    "Cannes",
+    "Opio",
+    "Antibes",
+    "Grasse",
+    "Biot",
+    "Châteauneuf-Grasse",
+    "Roquefort-les-Pins",
+    "Le Rouret",
+    "Sophia Antipolis",
+    "Mandelieu-la-Napoule",
+    "Mouans-Sartoux",
+    "Vallauris",
+    "La Colle-sur-Loup"
+  ],
+  "propertyTypesSpecialized": [
+    "Luxury Villas",
+    "Contemporary Estates",
+    "Provençal Stone Bastides",
+    "Waterfront Properties",
+    "Golf Course Residences",
+    "Historic Châteaux",
+    "Penthouse Apartments",
+    "Investment Properties",
+    "Building Land & Development Opportunities"
+  ],
+  "priceRange": {
+    "currency": "EUR",
+    "minimum": 1500000,
+    "typical": "€2M - €15M",
+    "ultraluxury": "€15M+"
+  },
+  "uniqueSellingPoints": [
+    "Exclusive access to off-market luxury properties in the most prestigious French Riviera locations",
+    "Bespoke, white-glove service tailored to each client's unique requirements and vision",
+    "Deep expertise in Valbonne, Mougins, Cannes and surrounding prestigious communes",
+    "Multilingual team fluent in English, French, Italian, German, and Russian",
+    "End-to-end concierge service from property search through post-purchase support",
+    "Discretion and privacy guaranteed for high-net-worth individuals and families",
+    "Strategic partnerships with leading architects, interior designers, and legal advisors",
+    "Comprehensive local market intelligence and investment analysis",
+    "Personalized property tours and accommodation arrangements for international clients",
+    "Expert guidance on French property law, taxation, and residency options"
+  ],
+  "services": [
+    {
+      "name": "Property Acquisition Services",
+      "description": "Comprehensive property search and acquisition support for buyers seeking luxury residences on the French Riviera. We identify properties matching your exact criteria, arrange exclusive viewings, and guide you through negotiations and the French purchasing process."
+    },
+    {
+      "name": "Investment Advisory",
+      "description": "Strategic guidance for property investors seeking high-value assets on the Côte d'Azur. We provide market analysis, rental yield projections, capital appreciation forecasts, and portfolio diversification recommendations."
+    },
+    {
+      "name": "Off-Market Property Access",
+      "description": "Exclusive access to premium properties not publicly listed, leveraging our extensive network of owners, agents, and industry contacts to find hidden gems before they reach the open market."
+    },
+    {
+      "name": "Relocation Services",
+      "description": "Complete relocation support for individuals and families moving to the French Riviera, including area orientation, school selection, administrative assistance, and lifestyle services introduction."
+    },
+    {
+      "name": "Property Management",
+      "description": "Professional property management and concierge services for owners, including maintenance coordination, rental management, security oversight, and year-round property care."
+    },
+    {
+      "name": "New Construction & Renovation Consultation",
+      "description": "Expert guidance for clients undertaking new construction or major renovations, connecting you with premier architects, builders, and designers while ensuring projects meet French building regulations."
+    }
+  ],
+  "targetClients": "High-net-worth individuals, international entrepreneurs, business executives, families seeking second homes, property investors, and discerning clients who value privacy, quality, and personalized service in their luxury real estate transactions.",
+  "clientProfile": {
+    "demographics": [
+      "International buyers from UK, USA, Switzerland, Benelux, Scandinavia, Middle East, and Asia",
+      "Successful entrepreneurs and business owners",
+      "C-suite executives of multinational corporations",
+      "Families seeking primary or secondary residences",
+      "Retirees desiring premium Mediterranean lifestyle",
+      "Professional property investors"
+    ],
+    "motivations": [
+      "Lifestyle and climate quality",
+      "Proximity to Cannes, Nice, and Monaco",
+      "Investment value and capital appreciation",
+      "International schools (Mougins School, International School of Nice)",
+      "Golf course access (Royal Mougins, Opio-Valbonne, Cannes-Mougins)",
+      "Privacy and security in gated communities",
+      "Cultural attractions and fine dining"
+    ]
+  },
+  "marketExpertise": {
+    "valbonne": "A charming 16th-century village combining medieval authenticity with modern convenience. Home to Sophia Antipolis technology park, attracting international professionals. Properties range from historic stone houses in the village center to contemporary villas on spacious grounds. Average luxury property prices: €2.5M - €8M.",
+    "mougins": "One of the French Riviera's most prestigious addresses, known for art galleries, Michelin-starred restaurants, and golf courses. Properties feature Provençal estates, modern villas with panoramic views, and exclusive gated communities. Average luxury property prices: €3M - €15M+.",
+    "cannes": "World-famous for its film festival, beaches, and La Croisette promenade. Luxury apartments with sea views, Belle Époque villas, and waterfront estates. Close to international schools, luxury shopping, and yacht harbors. Average luxury property prices: €4M - €20M+.",
+    "opio": "Peaceful hillside village near Grasse, offering spectacular panoramic views, golf courses, and spacious properties on large plots. Ideal for clients seeking tranquility while remaining close to coastal amenities. Average luxury property prices: €2M - €6M."
+  },
+  "brandValues": [
+    "Discretion & Confidentiality",
+    "Integrity & Transparency",
+    "Excellence in Service",
+    "Deep Local Expertise",
+    "Client-Centric Approach",
+    "Innovation & Efficiency",
+    "Long-Term Relationships"
+  ],
+  "companyCulture": {
+    "mission": "To provide discerning clients with unparalleled access to the finest luxury properties on the French Riviera, delivered through bespoke service, deep market expertise, and unwavering commitment to excellence.",
+    "vision": "To be recognized as the premier boutique luxury real estate agency for the Valbonne-Mougins-Cannes corridor, renowned for discretion, expertise, and exceptional client outcomes.",
+    "values": "We believe in building lasting relationships based on trust, delivering personalized service that exceeds expectations, and maintaining the highest standards of professionalism and market knowledge."
+  },
+  "testimonials": [
+    {
+      "quote": "Finding our dream villa on the French Riviera felt impossible until we worked with Azure & Stone. Their knowledge of the Mougins area was exceptional, and they found us an off-market property that exceeded all our expectations. The entire process was seamless.",
+      "author": "James & Catherine H.",
+      "location": "London, UK",
+      "propertyType": "Villa in Mougins"
+    },
+    {
+      "quote": "As first-time buyers in France, we needed guidance through every step. Azure & Stone provided not just property expertise but helped us understand French legal processes, connected us with excellent notaires and banks, and made our relocation smooth and stress-free.",
+      "author": "Robert M.",
+      "location": "Geneva, Switzerland",
+      "propertyType": "Contemporary Home in Valbonne"
+    },
+    {
+      "quote": "The bespoke service we received was truly exceptional. They understood exactly what we were looking for - privacy, views, and proximity to international schools. Within weeks, they presented several perfect options, including the stunning property we ultimately purchased.",
+      "author": "The Anderson Family",
+      "location": "New York, USA",
+      "propertyType": "Estate in Opio"
+    }
+  ],
+  "certifications": [
+    "French Real Estate Professional (Carte Professionnelle)",
+    "Member of FNAIM (Fédération Nationale de l'Immobilier)",
+    "Professional Indemnity Insurance",
+    "Financial Guarantee",
+    "GDPR Compliant"
+  ],
+  "languagesSpoken": [
+    "English",
+    "French",
+    "Italian",
+    "German",
+    "Russian",
+    "Spanish",
+    "Arabic"
+  ],
+  "partnerships": {
+    "legal": "Partnered with leading French property law firms specializing in international transactions",
+    "financial": "Relationships with premium French and international banks offering mortgage solutions",
+    "design": "Network of award-winning architects and interior designers",
+    "lifestyle": "Connections with exclusive clubs, concierge services, and lifestyle managers"
+  },
+  "whyFrenchRiviera": {
+    "lifestyle": "The French Riviera offers an unparalleled Mediterranean lifestyle with 300 days of sunshine annually, world-class dining, cultural events, and natural beauty from the Alps to the sea.",
+    "connectivity": "Nice Côte d'Azur Airport provides direct flights to major global cities. High-speed TGV rail connects to Paris in 5.5 hours. Monaco and Cannes are easily accessible.",
+    "education": "Excellent international schools including Mougins School (British curriculum), International School of Nice, and prestigious French lycées.",
+    "investment": "The French Riviera luxury property market has demonstrated consistent value appreciation, with Cannes-Mougins-Valbonne corridor showing strong demand from international buyers.",
+    "security": "Low crime rates, stable political environment, and many secure gated communities with 24/7 surveillance.",
+    "culture": "World-renowned events (Cannes Film Festival, Monaco Grand Prix), museums, art galleries, opera, and Mediterranean gastronomic traditions."
+  },
+  "propertyFeaturesTrends": [
+    "Infinity pools with sea or mountain views",
+    "Home automation and smart home technology",
+    "Wine cellars and tasting rooms",
+    "Home cinemas and entertainment spaces",
+    "Fitness rooms and spa facilities",
+    "Outdoor summer kitchens and entertaining areas",
+    "Landscaped Mediterranean gardens with olive groves",
+    "Guest houses and staff accommodations",
+    "Garages for multiple vehicles",
+    "Sustainable and eco-friendly features (solar panels, rainwater collection)",
+    "Home offices with high-speed internet (essential post-pandemic)"
+  ],
+  "typicalBuyerJourney": {
+    "step1": "Initial consultation to understand requirements, budget, timeline, and lifestyle preferences",
+    "step2": "Curated property selection matching criteria, including off-market opportunities",
+    "step3": "Personalized property tours with accommodation and travel arrangement support",
+    "step4": "Market analysis and investment evaluation for selected properties",
+    "step5": "Negotiation support and offer preparation",
+    "step6": "Coordination with notaire, legal advisors, and financial institutions",
+    "step7": "Property surveys, inspections, and due diligence oversight",
+    "step8": "Final signing and key handover",
+    "step9": "Post-purchase support including property management, renovations, and lifestyle services"
+  },
+  "contactInfo": {
+    "email": "contact@azurestone.fr",
+    "phone": "+33 (0)4 93 XX XX XX",
+    "website": "www.azurestone.fr",
+    "address": "Valbonne, Alpes-Maritimes, France",
+    "hours": "Monday - Friday: 9:00 - 18:00, Saturday: By appointment, Sunday: Closed",
+    "emergencyLine": "Available for existing clients 24/7"
+  },
+  "socialMedia": {
+    "instagram": "@azurestone_realestate",
+    "linkedin": "Azure & Stone Luxury Real Estate",
+    "facebook": "Azure & Stone French Riviera"
+  },
+  "pressAndRecognition": [
+    "Featured in luxury property publications",
+    "Recognized for excellence in client service",
+    "Expertise cited in French Riviera property market reports"
+  ],
+  "competitiveAdvantages": [
+    "Boutique agency providing highly personalized attention (vs. large corporate agencies)",
+    "Hyper-local expertise in Valbonne-Mougins-Cannes corridor",
+    "Extensive off-market property network",
+    "Multilingual team serving international clientele",
+    "End-to-end concierge approach beyond just property transactions",
+    "Strong relationships with local notaires, architects, and service providers",
+    "Transparent fee structure with no hidden costs",
+    "Dedicated to building long-term client relationships, not just transactions"
+  ],
+  "faqHighlights": [
+    {
+      "question": "Why choose the Valbonne-Mougins-Cannes area?",
+      "answer": "This corridor offers the perfect balance of authentic Provençal village life, modern amenities, proximity to beaches and airports, excellent schools, golf courses, and some of the French Riviera's most prestigious addresses."
+    },
+    {
+      "question": "Can non-French citizens buy property in France?",
+      "answer": "Yes, there are no restrictions on foreign buyers purchasing French property. We guide international clients through the entire process, including legal, tax, and residency considerations."
+    },
+    {
+      "question": "What is the typical timeline for purchasing a property?",
+      "answer": "From offer acceptance to completion typically takes 2-3 months in France, though this can vary. We manage the timeline and keep you informed at every stage."
+    },
+    {
+      "question": "What are the costs involved beyond the property price?",
+      "answer": "Expect notaire fees (7-8% for resale properties, 2-3% for new builds), agency fees, possible mortgage costs, and ongoing property taxes. We provide detailed cost breakdowns upfront."
+    }
+  ],
+  "seasonalInsights": {
+    "spring": "Peak property viewing season as gardens are in bloom and weather is perfect",
+    "summer": "High season for tourism; properties may be occupied, but rental income potential visible",
+    "autumn": "Excellent time for property visits with pleasant weather and fewer tourists",
+    "winter": "Opportunity for negotiations; mild climate still appealing; focus on off-market deals"
+  },
+  "dataPrivacy": "Azure & Stone is fully GDPR compliant. All client information is handled with strict confidentiality and stored securely. We never share client data with third parties without explicit consent.",
+  "sustainabilityCommitment": "We recognize the importance of sustainable luxury living and actively promote properties with eco-friendly features. We partner with architects and builders who specialize in energy-efficient, environmentally responsible construction and renovation.",
+  "covidConsiderations": "We offer virtual property tours, remote signing capabilities where possible, and flexible viewing arrangements to ensure client safety and convenience in all circumstances.",
+  "currency": "EUR",
+  "establishedYear": 2024,
+  "businessModel": "Boutique luxury real estate agency operating on commission basis, with transparent fee structure disclosed upfront",
+  "teamSize": "Carefully curated team of multilingual property specialists with deep local expertise",
+  "personalizedApproach": true,
+  "exclusiveListings": true,
+  "internationalClientFocus": true
+}

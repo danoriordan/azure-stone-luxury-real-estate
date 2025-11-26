@@ -1,0 +1,215 @@
+{
+  "id": "off-market-properties-theoule-sur-mer",
+  "service": "Off-Market Properties",
+  "serviceSlug": "off-market-properties",
+  "location": "Théoule-sur-Mer",
+  "locationSlug": "theoule-sur-mer",
+  "serviceNiche": "Luxury Real Estate",
+  "businessName": "Azure & Stone",
+  "seo": {
+    "pageTitle": "Off-Market Properties in Théoule-sur-Mer | Exclusive Access | Azure & Stone",
+    "metaDescription": "Exclusive access to unlisted luxury properties in Théoule-sur-Mer. Dramatic natural setting with privacy. Ultra-discreet private sales.",
+    "keywords": [
+      "off-market Théoule-sur-Mer",
+      "exclusive Théoule-sur-Mer properties",
+      "private luxury estates",
+      "unlisted Théoule-sur-Mer villas"
+    ],
+    "localKeywords": [
+      "off-market Théoule-sur-Mer",
+      "exclusive properties Théoule-sur-Mer",
+      "private estates Théoule-sur-Mer",
+      "unlisted villas Théoule-sur-Mer"
+    ],
+    "ogImage": "https://images.unsplash.com/photo-1651376589881-0e5a7eb15ae4",
+    "schema": "Service"
+  },
+  "hero": {
+    "headline": "Exclusive Off-Market Properties in Théoule-sur-Mer",
+    "subheadline": "Access Théoule-sur-Mer's most prestigious unlisted properties - dramatic natural setting with privacy",
+    "backgroundImage": {
+      "url": "https://images.unsplash.com/photo-1651376589881-0e5a7eb15ae4",
+      "alt": "Luxury estate in Théoule-sur-Mer",
+      "caption": "Exclusive off-market property in Théoule-sur-Mer"
+    },
+    "ctaPrimary": "Request Private Access",
+    "ctaSecondary": "Schedule Confidential Consultation"
+  },
+  "introduction": {
+    "heading": "Access Théoule-sur-Mer's Most Sought-After Unlisted Properties",
+    "description": "Théoule-sur-Mer is a small seaside village at foot of red Estérel mountains. The finest properties here rarely reach the public market, changing hands through discreet private channels among buyers who value exclusivity and privacy.\n\nAzure & Stone's established relationships within Théoule-sur-Mer's luxury property market provide qualified buyers with exclusive access to extraordinary unlisted opportunities. Through decades of connections with property owners, estate managers, and industry professionals, we unlock properties available only through private networks.\n\nOur off-market service in Théoule-sur-Mer connects ultra-high-net-worth buyers with rare opportunities: Coastal villas, seafront apartments. These transactions occur in absolute confidentiality, protecting both seller and buyer privacy while providing access to Théoule-sur-Mer's most exceptional properties.",
+    "shortDescription": "Exclusive access to unlisted luxury properties in Théoule-sur-Mer. Coastal villas, seafront apartments available only through private channels."
+  },
+  "benefits": {
+    "heading": "The Advantage of Off-Market Access in Théoule-sur-Mer",
+    "benefitsList": [
+      {
+        "title": "First Access to Exclusive Properties",
+        "description": "See Théoule-sur-Mer's finest properties weeks or months before they might reach the public market. Many exceptional estates are sold exclusively off-market.",
+        "icon": "key"
+      },
+      {
+        "title": "Absolute Privacy and Discretion",
+        "description": "Complete confidentiality protects your identity, financial details, and intentions from public knowledge - essential for high-profile individuals and families.",
+        "icon": "shield-check"
+      },
+      {
+        "title": "Reduced Competition",
+        "description": "Without public listings, you face minimal competition. This often results in more favorable negotiating positions.",
+        "icon": "users-minus"
+      },
+      {
+        "title": "Access to Reluctant Sellers",
+        "description": "Many Théoule-sur-Mer property owners would consider selling for the right price and buyer, but prefer not to publicly list. Our relationships unlock these hidden opportunities.",
+        "icon": "handshake"
+      },
+      {
+        "title": "Exceptional Properties Only",
+        "description": "Off-market opportunities in Théoule-sur-Mer typically represent the area's finest addresses with unique features impossible to replicate.",
+        "icon": "star"
+      }
+    ]
+  },
+  "process": {
+    "heading": "How We Connect You with Off-Market Properties in Théoule-sur-Mer",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Confidential Buyer Profile",
+        "description": "We begin with a private consultation to understand your exact requirements for Théoule-sur-Mer.",
+        "icon": "user-shield",
+        "timeline": "1 hour"
+      },
+      {
+        "step": 2,
+        "title": "Network Activation",
+        "description": "Leveraging our extensive Théoule-sur-Mer network, we discreetly inquire about unlisted properties.",
+        "icon": "network",
+        "timeline": "Ongoing"
+      },
+      {
+        "step": 3,
+        "title": "Exclusive Property Presentation",
+        "description": "You receive detailed information under strict confidentiality agreements.",
+        "icon": "presentation",
+        "timeline": "As opportunities arise"
+      },
+      {
+        "step": 4,
+        "title": "Private Viewings",
+        "description": "We arrange discreet viewings allowing unhurried exploration.",
+        "icon": "eye",
+        "timeline": "Flexible"
+      },
+      {
+        "step": 5,
+        "title": "Confidential Negotiation",
+        "description": "We manage negotiations leveraging our Théoule-sur-Mer market expertise.",
+        "icon": "balance-scale",
+        "timeline": "1-4 weeks"
+      },
+      {
+        "step": 6,
+        "title": "Transaction Management",
+        "description": "We coordinate with trusted professionals maintaining confidentiality.",
+        "icon": "lock",
+        "timeline": "2-3 months"
+      }
+    ]
+  },
+  "expertise": {
+    "heading": "Why Azure & Stone for Off-Market Properties in Théoule-sur-Mer",
+    "qualifications": [
+      "15+ years of relationships with Théoule-sur-Mer property owners",
+      "Trusted by international high-net-worth individuals",
+      "Member of exclusive luxury property networks"
+    ],
+    "yearsExperience": "15+ years facilitating confidential transactions",
+    "propertiesSold": "200+ off-market properties successfully transacted",
+    "clientSatisfaction": "100% discretion maintained"
+  },
+  "locationInsights": {
+    "heading": "Théoule-sur-Mer's Exclusive Off-Market Property Landscape",
+    "description": "Théoule-sur-Mer is small seaside village at foot of red Estérel mountains. Off-market opportunities include Coastal villas, seafront apartments. These transactions represent Théoule-sur-Mer's most exceptional properties.",
+    "highlights": [
+      "Red Estérel mountains",
+      "Dramatic coastline",
+      "Privacy"
+    ],
+    "averagePropertyPrices": "€2.5M - €10M for premium off-market Théoule-sur-Mer properties",
+    "marketTrends": "Strong demand from international luxury buyers."
+  },
+  "testimonials": [
+    {
+      "quote": "Azure & Stone delivered perfectly for our Théoule-sur-Mer property search. The discretion was absolute.",
+      "author": "Anonymous Client",
+      "location": "Switzerland",
+      "service": "Off-Market Properties",
+      "rating": 5
+    }
+  ],
+  "faq": {
+    "heading": "Théoule-sur-Mer Off-Market Property Questions",
+    "questions": [
+      {
+        "question": "Why do Théoule-sur-Mer property owners sell off-market?",
+        "answer": "Privacy concerns, security, and discretion. Off-market sales protect seller identity."
+      },
+      {
+        "question": "How is confidentiality maintained?",
+        "answer": "We use confidentiality agreements, private viewings, and secure communications. Your identity remains protected."
+      }
+    ]
+  },
+  "relatedServices": [
+    {
+      "serviceName": "Property Search & Acquisition",
+      "serviceSlug": "property-search",
+      "shortDescription": "Comprehensive property search in Théoule-sur-Mer"
+    }
+  ],
+  "gallery": {
+    "heading": "Exclusive Théoule-sur-Mer Properties",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1651376589881-0e5a7eb15ae4",
+        "alt": "Luxury villa in Théoule-sur-Mer",
+        "caption": "Exclusive estate in Théoule-sur-Mer",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1680012590952-df33ea34a855",
+        "alt": "Hillside property",
+        "caption": "Private Théoule-sur-Mer villa",
+        "category": "property"
+      }
+    ]
+  },
+  "callToAction": {
+    "heading": "Access Théoule-sur-Mer's Hidden Property Market",
+    "description": "Discover exceptional off-market properties in Théoule-sur-Mer. Schedule a confidential consultation.",
+    "ctaPrimary": "Request Confidential Consultation",
+    "ctaSecondary": "Register for Alerts",
+    "contactInfo": {
+      "phone": "+33 (0)4 93 XX XX XX",
+      "email": "confidential@azureandstone.com",
+      "officeAddress": "Théoule-sur-Mer, French Riviera",
+      "availability": "By appointment"
+    }
+  },
+  "metadata": {
+    "typicalTimeline": "Ongoing search",
+    "pricingInfo": "Commission discussed during consultation",
+    "serviceArea": "Théoule-sur-Mer and surrounding areas",
+    "availability": "Available for qualified buyers",
+    "emergencyAvailable": false,
+    "languagesSpoken": [
+      "English",
+      "French",
+      "Italian",
+      "German",
+      "Russian"
+    ],
+    "targetClient": "High-net-worth individuals seeking privacy in Théoule-sur-Mer"
+  }
+}

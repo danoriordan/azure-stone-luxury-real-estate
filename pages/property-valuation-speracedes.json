@@ -1,0 +1,163 @@
+{
+  "id": "property-valuation-speracedes",
+  "service": "Property Valuation",
+  "serviceSlug": "property-valuation",
+  "location": "Spéracèdes",
+  "locationSlug": "speracedes",
+  "serviceNiche": "Luxury Real Estate",
+  "businessName": "Azure & Stone",
+  "seo": {
+    "pageTitle": "Property Valuation Spéracèdes | Expert Assessment",
+    "metaDescription": "Professional property valuation in Spéracèdes. Small hilltop village with authentic Provençal character. Accurate market analysis by Azure & Stone.",
+    "keywords": [
+      "property valuation Spéracèdes",
+      "Spéracèdes real estate valuation",
+      "market analysis"
+    ],
+    "localKeywords": [
+      "Spéracèdes property valuation",
+      "real estate assessment Spéracèdes"
+    ],
+    "ogImage": "https://images.unsplash.com/photo-1661884238187?ixlib=rb-4.0.3&w=1200&q=80",
+    "schema": "Service"
+  },
+  "hero": {
+    "headline": "Property Valuation Spéracèdes",
+    "subheadline": "Expert market analysis and professional assessment",
+    "backgroundImage": {
+      "url": "https://images.unsplash.com/photo-1650575588466?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Property in Spéracèdes",
+      "caption": "Professional valuation in Spéracèdes"
+    },
+    "ctaPrimary": "Request Valuation",
+    "ctaSecondary": "Market Insights"
+  },
+  "introduction": {
+    "heading": "Professional Property Valuation in Spéracèdes",
+    "description": "Small hilltop village with authentic Provençal character. Azure & Stone provides expert property valuation services in Spéracèdes, combining comprehensive local market knowledge with professional assessment methodology. Whether preparing to sell, considering a purchase, or requiring valuation for financial or estate planning purposes, our service delivers accurate, defensible valuations based on thorough market analysis and property inspection. We understand Spéracèdes's unique characteristics and ensure our valuations reflect current market conditions and location-specific value drivers.",
+    "shortDescription": "Expert property valuation in Spéracèdes with accurate market analysis and professional assessment."
+  },
+  "benefits": {
+    "heading": "Professional Valuation Services",
+    "benefitsList": [
+      {
+        "title": "Spéracèdes Market Knowledge",
+        "description": "Deep understanding of Spéracèdes's property market, value drivers, and pricing trends ensuring accurate valuations.",
+        "icon": "market-expert"
+      },
+      {
+        "title": "Comprehensive Analysis",
+        "description": "Rigorous comparable sales analysis, market trend assessment, and professional property inspection.",
+        "icon": "analysis-comprehensive"
+      },
+      {
+        "title": "Detailed Reporting",
+        "description": "Clear, professional valuation reports suitable for sale, purchase, financing, or estate planning purposes.",
+        "icon": "report-detailed"
+      },
+      {
+        "title": "Accurate Assessment",
+        "description": "Professional methodology ensuring defensible, accurate property valuations reflecting true market value.",
+        "icon": "assessment-accurate"
+      }
+    ]
+  },
+  "locationInsights": {
+    "heading": "Spéracèdes Property Market",
+    "description": "Small hilltop village with authentic Provençal character Property values in Spéracèdes reflect local characteristics, amenities, and market demand. Our valuations account for location-specific factors ensuring accurate assessment.",
+    "highlights": [
+      "Authentic village",
+      "Panoramic views",
+      "Tranquility"
+    ],
+    "averagePropertyPrices": "€400K - €1.5M",
+    "marketTrends": "Market reflects local characteristics and buyer demand patterns"
+  },
+  "testimonials": [
+    {
+      "quote": "Professional valuation service with excellent Spéracèdes market knowledge. Clear reporting and accurate assessment.",
+      "author": "Property Owner",
+      "location": "Spéracèdes",
+      "service": "Property Valuation",
+      "rating": 5
+    }
+  ],
+  "faq": {
+    "heading": "Valuation Questions",
+    "questions": [
+      {
+        "question": "How long does valuation take?",
+        "answer": "Standard valuations typically take 5-7 business days including market research, property inspection, analysis, and comprehensive report preparation."
+      },
+      {
+        "question": "What's included in the report?",
+        "answer": "Comprehensive reports include property assessment, comparable sales analysis, market overview, methodology explanation, and professional valuation opinion with documentation."
+      },
+      {
+        "question": "What does valuation cost?",
+        "answer": "Fees typically range €800-€2,500 depending on property type and complexity. Clear quotes provided during consultation."
+      }
+    ]
+  },
+  "relatedServices": [
+    {
+      "serviceName": "Property Sales & Marketing",
+      "serviceSlug": "property-sales",
+      "shortDescription": "Expert marketing for Spéracèdes properties"
+    },
+    {
+      "serviceName": "Investment Advisory",
+      "serviceSlug": "investment-advisory",
+      "shortDescription": "Strategic property investment guidance"
+    }
+  ],
+  "gallery": {
+    "heading": "Property Valuation",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1661884238187?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Property valuation services",
+        "caption": "Professional property assessment",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Luxury property",
+        "caption": "Expert valuation services",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1448630360428-65456885c650?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Market analysis",
+        "caption": "Comprehensive market analysis",
+        "category": "property"
+      }
+    ]
+  },
+  "callToAction": {
+    "heading": "Request Spéracèdes Valuation",
+    "description": "Professional property valuation services in Spéracèdes for informed decision-making.",
+    "ctaPrimary": "Request Valuation",
+    "ctaSecondary": "Schedule Consultation",
+    "contactInfo": {
+      "phone": "+33 (0)4 93 XX XX XX",
+      "email": "valuation@azureandstone.com",
+      "officeAddress": "French Riviera",
+      "availability": "Monday - Friday, 9:00 - 18:00 CET"
+    }
+  },
+  "metadata": {
+    "typicalTimeline": "5-7 business days",
+    "pricingInfo": "Fees from €800-€2,500",
+    "serviceArea": "Spéracèdes and surrounding areas",
+    "availability": "Monday-Friday 9:00-18:00",
+    "emergencyAvailable": false,
+    "languagesSpoken": [
+      "English",
+      "French",
+      "Italian",
+      "German"
+    ],
+    "targetClient": "Spéracèdes property owners, buyers, and investors"
+  }
+}

@@ -1,0 +1,249 @@
+{
+  "id": "new-construction-cabris",
+  "service": "New Construction Consultation",
+  "serviceSlug": "new-construction",
+  "location": "Cabris",
+  "locationSlug": "cabris",
+  "serviceNiche": "Luxury Real Estate",
+  "businessName": "Azure & Stone",
+  "seo": {
+    "pageTitle": "New Construction Cabris | Modern Developments",
+    "metaDescription": "New construction consultation in Cabris. Access developments, modern homes, and custom villas. Azure & Stone expertise.",
+    "keywords": [
+      "new construction Cabris",
+      "modern homes",
+      "new development",
+      "custom villas",
+      "building"
+    ],
+    "localKeywords": [
+      "new build Cabris",
+      "Cabris development",
+      "homes Cabris",
+      "construction Cabris"
+    ],
+    "ogImage": "https://images.unsplash.com/photo-1628012209120-d9db7abf7eab",
+    "schema": "Service"
+  },
+  "hero": {
+    "headline": "New Construction in Cabris",
+    "subheadline": "Expert guidance on developments in hilltop village with exceptional sea and Estérel views, artistic community",
+    "backgroundImage": {
+      "url": "https://images.unsplash.com/photo-1628012209120-d9db7abf7eab?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Development in Cabris",
+      "caption": "New construction in Cabris"
+    },
+    "ctaPrimary": "View Developments",
+    "ctaSecondary": "Schedule Tour"
+  },
+  "introduction": {
+    "heading": "New Construction in Cabris",
+    "description": "Cabris, hilltop village with exceptional sea and Estérel views, artistic community, offers new construction for modern French Riviera living. Azure & Stone provides development access, customization guidance, and construction oversight.\n\nWe connect you with developers, navigate contracts, and ensure quality. Expert support from selection through handover.\n\nNew developments feature contemporary design, efficiency, modern amenities, and technology.",
+    "shortDescription": "New construction consultation in Cabris with development access and oversight."
+  },
+  "benefits": {
+    "heading": "Our Service",
+    "benefitsList": [
+      {
+        "title": "Development Access",
+        "description": "Access to Cabris developments.",
+        "icon": "access"
+      },
+      {
+        "title": "Customization",
+        "description": "Customization guidance.",
+        "icon": "customize"
+      },
+      {
+        "title": "Contracts",
+        "description": "VEFA expertise.",
+        "icon": "legal"
+      },
+      {
+        "title": "Quality",
+        "description": "Construction monitoring.",
+        "icon": "quality"
+      },
+      {
+        "title": "Knowledge",
+        "description": "Market expertise.",
+        "icon": "expertise"
+      }
+    ]
+  },
+  "process": {
+    "heading": "Process",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Consultation",
+        "description": "Requirements.",
+        "icon": "consultation",
+        "timeline": "1-2 hours"
+      },
+      {
+        "step": 2,
+        "title": "Selection",
+        "description": "Developments.",
+        "icon": "selection",
+        "timeline": "1-3 days"
+      },
+      {
+        "step": 3,
+        "title": "Customization",
+        "description": "Specifications.",
+        "icon": "design",
+        "timeline": "3-6 weeks"
+      },
+      {
+        "step": 4,
+        "title": "Contracting",
+        "description": "Contracts.",
+        "icon": "contract",
+        "timeline": "2-3 weeks"
+      },
+      {
+        "step": 5,
+        "title": "Monitoring",
+        "description": "Oversight.",
+        "icon": "monitor",
+        "timeline": "18-30 months"
+      },
+      {
+        "step": 6,
+        "title": "Handover",
+        "description": "Delivery.",
+        "icon": "keys",
+        "timeline": "Final weeks"
+      }
+    ]
+  },
+  "expertise": {
+    "heading": "Expertise",
+    "qualifications": [
+      "15+ years experience",
+      "Cabris connections",
+      "Contract expertise",
+      "Specialist network",
+      "International service"
+    ],
+    "yearsExperience": "15+ years",
+    "propertiesSold": "200+ delivered",
+    "clientSatisfaction": "98% satisfaction"
+  },
+  "locationInsights": {
+    "heading": "Cabris",
+    "description": "Cabris offers new construction with Sea views, Estérel panoramas. Modern developments attracting quality-focused buyers.",
+    "highlights": [
+      "Sea views",
+      "Estérel panoramas",
+      "Artist community",
+      "Medieval ruins"
+    ],
+    "averagePropertyPrices": "€1M - €3.5M",
+    "marketTrends": "Growing Cabris interest."
+  },
+  "testimonials": [
+    {
+      "quote": "Professional service in Cabris.",
+      "author": "Client",
+      "location": "International",
+      "service": "New Construction Consultation",
+      "rating": 5
+    }
+  ],
+  "faq": {
+    "heading": "FAQ",
+    "questions": [
+      {
+        "question": "Why new?",
+        "answer": "Modern, efficient, customizable."
+      },
+      {
+        "question": "Timeline?",
+        "answer": "18-30 months."
+      },
+      {
+        "question": "Protections?",
+        "answer": "Payments, guarantees, warranties."
+      },
+      {
+        "question": "International?",
+        "answer": "Yes, full support."
+      }
+    ]
+  },
+  "relatedServices": [
+    {
+      "serviceName": "Property Search & Acquisition",
+      "serviceSlug": "property-search",
+      "shortDescription": "Property search"
+    },
+    {
+      "serviceName": "Investment Advisory",
+      "serviceSlug": "investment-advisory",
+      "shortDescription": "Investment analysis"
+    },
+    {
+      "serviceName": "Property Management",
+      "serviceSlug": "property-management",
+      "shortDescription": "Management"
+    }
+  ],
+  "gallery": {
+    "heading": "Cabris",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1628012209120-d9db7abf7eab?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Villa",
+        "caption": "Modern",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1670589953903-b4e2f17a70a9?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Pool",
+        "caption": "Outdoor",
+        "category": "lifestyle"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Contemporary",
+        "caption": "Contemporary",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1681880269224-6320b2ee8299?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Interior",
+        "caption": "Interior",
+        "category": "property"
+      }
+    ]
+  },
+  "callToAction": {
+    "heading": "Cabris",
+    "description": "Explore Cabris. Schedule consultation.",
+    "ctaPrimary": "Schedule",
+    "ctaSecondary": "Guide",
+    "contactInfo": {
+      "phone": "+33 (0)4 93 XX XX XX",
+      "email": "newconstruction@azureandstone.com",
+      "officeAddress": "French Riviera",
+      "availability": "Monday - Saturday, 9:00 - 18:00"
+    }
+  },
+  "metadata": {
+    "typicalTimeline": "18-30 months",
+    "pricingInfo": "€4,500-€8,000/sqm. €1M - €3.5M.",
+    "serviceArea": "Cabris",
+    "availability": "Monday - Saturday",
+    "emergencyAvailable": false,
+    "languagesSpoken": [
+      "English",
+      "French",
+      "Italian",
+      "German",
+      "Russian"
+    ],
+    "targetClient": "Cabris buyers"
+  }
+}

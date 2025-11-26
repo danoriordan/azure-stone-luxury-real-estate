@@ -1,0 +1,277 @@
+{
+  "id": "new-construction-valbonne",
+  "service": "New Construction Consultation",
+  "serviceSlug": "new-construction",
+  "location": "Valbonne",
+  "locationSlug": "valbonne",
+  "serviceNiche": "Luxury Real Estate",
+  "businessName": "Azure & Stone",
+
+  "seo": {
+    "pageTitle": "New Construction Valbonne | Modern Luxury Developments",
+    "metaDescription": "Expert consultation on new construction projects in Valbonne. Access premium developments, customize your dream home, and secure early-bird pricing with Azure & Stone.",
+    "keywords": ["new construction Valbonne", "new development", "modern villas", "luxury construction", "custom homes"],
+    "localKeywords": ["new build Valbonne", "construction Valbonne", "Valbonne new homes", "Sophia Antipolis development", "modern villa Valbonne"],
+    "ogImage": "https://images.unsplash.com/photo-1670589953903-b4e2f17a70a9",
+    "schema": "Service"
+  },
+
+  "hero": {
+    "headline": "New Construction Consultation in Valbonne",
+    "subheadline": "Expert guidance on premium developments featuring modern amenities and custom design options",
+    "backgroundImage": {
+      "url": "https://images.unsplash.com/photo-1670589953903-b4e2f17a70a9?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Modern luxury villa under construction in Valbonne",
+      "caption": "Contemporary new construction with infinity pool"
+    },
+    "ctaPrimary": "Schedule Development Tour",
+    "ctaSecondary": "View New Projects"
+  },
+
+  "introduction": {
+    "heading": "Your Gateway to Valbonne's Newest Luxury Developments",
+    "description": "Valbonne's prestigious location between Cannes and Sophia Antipolis makes it one of the French Riviera's most sought-after areas for new construction. Azure & Stone provides exclusive access to premium developments offering modern architecture, smart home technology, and customization opportunities that resale properties simply cannot match.\n\nOur new construction consultation service connects you with Valbonne's finest developers before projects reach the public market. Whether you're seeking a contemporary villa near the medieval village center or a state-of-the-art residence in the Sophia Antipolis technology corridor, we guide you through every stage—from selecting the perfect development and customizing floor plans to navigating French construction contracts and securing advantageous payment terms.\n\nNew construction in Valbonne offers distinct advantages: energy-efficient building standards, modern open-concept layouts, smart home integration, reduced maintenance costs, and often favorable tax treatment. Our expertise ensures you maximize these benefits while avoiding common pitfalls that catch inexperienced buyers.",
+    "shortDescription": "Expert consultation on new construction projects in Valbonne, providing access to premium developments, customization guidance, and comprehensive support throughout the building process."
+  },
+
+  "benefits": {
+    "heading": "Why Choose New Construction in Valbonne with Azure & Stone",
+    "benefitsList": [
+      {
+        "title": "Early Access to Premium Developments",
+        "description": "Our established relationships with Valbonne's leading developers provide clients with pre-launch access to new projects. This means first choice of plots, orientations, and views, plus early-bird pricing that can represent significant savings compared to later release phases.",
+        "icon": "key"
+      },
+      {
+        "title": "Comprehensive Customization Guidance",
+        "description": "New construction offers unprecedented personalization opportunities. We guide you through selecting finishes, modifying floor plans, choosing kitchen and bathroom specifications, and incorporating smart home technology—ensuring your villa reflects your exact vision and lifestyle requirements.",
+        "icon": "palette"
+      },
+      {
+        "title": "Modern Building Standards & Energy Efficiency",
+        "description": "New Valbonne developments meet France's latest RT 2020 environmental regulations, delivering exceptional insulation, energy efficiency, and reduced utility costs. Many projects incorporate solar panels, heat pumps, and sustainable materials, combining luxury with environmental responsibility.",
+        "icon": "leaf"
+      },
+      {
+        "title": "Favorable Payment Terms & Guarantees",
+        "description": "French construction contracts offer buyer protections including staged payments tied to construction milestones, completion guarantees, and defects liability periods. We negotiate optimal payment schedules and ensure all legal protections are in place.",
+        "icon": "shield-check"
+      },
+      {
+        "title": "Expert Navigation of French Building Regulations",
+        "description": "Valbonne's building codes, architectural guidelines, and approval processes can be complex. Our team manages all regulatory aspects, from permis de construire verification to final conformity certificates, ensuring smooth project progression without delays.",
+        "icon": "document-check"
+      }
+    ]
+  },
+
+  "process": {
+    "heading": "Our New Construction Consultation Process",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Requirements & Vision Consultation",
+        "description": "We begin by understanding your lifestyle, aesthetic preferences, budget, and timeline. Do you prefer contemporary minimalism or Provençal elegance? Proximity to Sophia Antipolis or the village center? Pool, home office, guest quarters? This detailed consultation shapes our development recommendations.",
+        "icon": "consultation",
+        "timeline": "1-2 hours"
+      },
+      {
+        "step": 2,
+        "title": "Development Selection & Site Tours",
+        "description": "We present curated new construction opportunities matching your criteria, including off-market pre-launch projects. Site visits allow you to assess locations, orientations, views, and surrounding neighborhoods. We provide honest assessments of each development's quality, developer reputation, and completion likelihood.",
+        "icon": "map",
+        "timeline": "1-3 days"
+      },
+      {
+        "step": 3,
+        "title": "Customization Planning & Design Review",
+        "description": "Once you've selected a development, we facilitate customization discussions with architects and developers. Review floor plan modifications, select finish packages, specify kitchen and bathroom details, plan outdoor spaces, and integrate smart home systems. We ensure your vision is technically and contractually feasible.",
+        "icon": "blueprint",
+        "timeline": "2-4 weeks"
+      },
+      {
+        "step": 4,
+        "title": "Contract Negotiation & Legal Review",
+        "description": "French construction contracts (VEFA - Vente en l'État Futur d'Achèvement) require careful review. We negotiate pricing, payment schedules, completion dates, penalty clauses, and specification guarantees. Our legal partners ensure full contract protection including completion guarantees and deposit insurance.",
+        "icon": "document-sign",
+        "timeline": "2-3 weeks"
+      },
+      {
+        "step": 5,
+        "title": "Construction Monitoring & Progress Updates",
+        "description": "Throughout construction, we provide regular site visit reports, verify milestone completion before payments, identify any deviation from specifications, and liaise with developers on your behalf. This oversight ensures your project proceeds as contracted.",
+        "icon": "monitoring",
+        "timeline": "12-24 months"
+      },
+      {
+        "step": 6,
+        "title": "Pre-Delivery Inspection & Handover",
+        "description": "Before final completion, we conduct thorough pre-delivery inspections (réception des travaux), document any defects or unfinished items, ensure all specifications are met, and coordinate remedial work. We're present at formal handover to verify everything is perfect before you take possession.",
+        "icon": "check-circle",
+        "timeline": "Final weeks"
+      }
+    ]
+  },
+
+  "expertise": {
+    "heading": "Trusted New Construction Expertise in Valbonne",
+    "qualifications": [
+      "15+ years French Riviera new construction experience",
+      "Established relationships with premium Valbonne developers",
+      "Expert knowledge of French VEFA contracts and buyer protections",
+      "Network of architects, builders, and construction specialists",
+      "Multilingual team (English, French, Italian, German, Russian)"
+    ],
+    "yearsExperience": "15+ years specializing in luxury new construction",
+    "propertiesSold": "75+ new construction properties successfully delivered",
+    "clientSatisfaction": "98% client satisfaction rating"
+  },
+
+  "locationInsights": {
+    "heading": "New Construction Trends in Valbonne",
+    "description": "Valbonne has emerged as a premier location for luxury new construction on the French Riviera, driven by its strategic position between coastal glamour and the Sophia Antipolis technology hub. The commune balances strict architectural preservation in the medieval village center with progressive development zones on the periphery, creating opportunities for contemporary architectural excellence.\n\nCurrent construction trends favor eco-responsible designs meeting France's ambitious environmental standards, open-concept living spaces that maximize Mediterranean light, integration of smart home technology for security and energy management, and outdoor living areas with infinity pools and summer kitchens. Many developments incorporate concierge services, private fitness facilities, and secure parking.\n\nValbonne's proximity to international schools, championship golf courses, and major employers makes it particularly attractive to families and executives. New developments near Sophia Antipolis appeal to technology professionals, while projects closer to the village center attract those seeking authentic Provençal character with modern comfort. Average new construction prices range from €6,000-€12,000 per square meter depending on location, specifications, and developer prestige.",
+    "highlights": [
+      "Strategic location between Cannes (15km) and Nice Airport (20km)",
+      "Sophia Antipolis proximity attracting international professionals",
+      "Strict architectural guidelines ensuring quality developments",
+      "Medieval village center with protected heritage zone",
+      "Strong rental demand for modern properties with tech amenities",
+      "Access to international schools (Mougins School, CIV)",
+      "Golf courses, hiking trails, and outdoor lifestyle",
+      "Modern building codes delivering energy-efficient homes"
+    ],
+    "averagePropertyPrices": "€1.8M - €6M for new construction villas, depending on size and location",
+    "marketTrends": "Strong demand for new construction from international buyers seeking modern amenities with low maintenance. Pre-sales often complete before construction finishes."
+  },
+
+  "testimonials": [
+    {
+      "quote": "Azure & Stone's guidance on our new villa construction in Valbonne was invaluable. They helped us navigate the VEFA contract, customize the floor plan to our needs, and monitored construction quality throughout. We moved into a perfect home exactly as specified.",
+      "author": "Michael & Sophie R.",
+      "location": "Geneva, Switzerland",
+      "service": "New Construction Consultation",
+      "rating": 5
+    },
+    {
+      "quote": "As first-time new construction buyers, we relied heavily on Azure & Stone's expertise. They explained every stage, recommended excellent modifications to the developer's standard design, and ensured the finished product exceeded our expectations.",
+      "author": "The Peterson Family",
+      "location": "San Francisco, USA",
+      "service": "New Construction Consultation",
+      "rating": 5
+    },
+    {
+      "quote": "The early access to pre-launch developments that Azure & Stone provided was a game-changer. We secured the best plot with optimal views at launch pricing, saving significantly compared to later buyers. Their negotiation skills were exceptional.",
+      "author": "Anonymous Client",
+      "location": "London, UK",
+      "service": "New Construction Consultation",
+      "rating": 5
+    }
+  ],
+
+  "faq": {
+    "heading": "New Construction in Valbonne: Frequently Asked Questions",
+    "questions": [
+      {
+        "question": "What are the advantages of buying new construction versus resale in Valbonne?",
+        "answer": "New construction offers several distinct advantages: modern energy-efficient building standards that dramatically reduce utility costs, contemporary open floor plans designed for today's lifestyle, opportunity to customize finishes and layouts to your preferences, latest smart home technology integrated from the start, reduced maintenance costs in early years, favorable French tax treatment (reduced notaire fees of 2-3% vs 7-8% for resale), comprehensive warranties and guarantees, and often better security features and parking arrangements. However, new construction requires patience during the building phase and sometimes involves higher initial pricing per square meter."
+      },
+      {
+        "question": "How do VEFA contracts protect buyers in France?",
+        "answer": "VEFA (Vente en l'État Futur d'Achèvement) contracts offer substantial buyer protections under French law: staged payments tied to construction milestones (typically 5-35% deposit, remainder in stages), mandatory completion guarantee insurance from the developer, bank guarantee protecting deposits, 10-year structural guarantee (garantie décennale), 2-year equipment guarantee, 1-year finishing guarantee, and clear legal framework for delays or defects. Azure & Stone ensures all these protections are properly in place and enforced throughout your purchase."
+      },
+      {
+        "question": "How much customization is typically possible with new construction in Valbonne?",
+        "answer": "Customization possibilities depend on construction stage and developer flexibility, but typically include: choice of flooring materials (tiles, wood, stone), kitchen specifications (cabinets, appliances, countertops), bathroom fixtures and finishes, paint colors and wall treatments, electrical outlets and lighting positions, smart home system specifications, and sometimes floor plan modifications if construction hasn't begun. Earlier you purchase, more customization options are available. We guide you through feasible modifications and help negotiate customization terms with developers."
+      },
+      {
+        "question": "What is the typical timeline from purchase to move-in for new construction in Valbonne?",
+        "answer": "Timeline varies significantly based on project stage: if purchasing off-plan before construction begins, expect 18-24 months; if construction is underway, 12-18 months; if in finishing stages, 6-12 months. French construction can experience delays due to weather, permitting, or labor issues, so build flexibility into your timeline. VEFA contracts typically include penalty clauses for excessive delays. We monitor progress throughout and hold developers accountable to contractual deadlines."
+      },
+      {
+        "question": "Are there specific building regulations in Valbonne that affect new construction?",
+        "answer": "Yes, Valbonne has specific architectural guidelines to preserve the area's character: height restrictions in many zones, requirements for Provençal or contemporary architectural styles depending on location, landscaping and boundary wall specifications, parking requirements (typically 2-3 spaces for luxury villas), strict environmental standards (RT 2020 regulations), and protected zones near the medieval village center with additional restrictions. Reputable developers design projects in compliance, but we verify all regulatory approvals are in place before recommending any development."
+      },
+      {
+        "question": "Can Azure & Stone help with financing for new construction in Valbonne?",
+        "answer": "Yes, we work with leading French and international banks that specialize in new construction financing. New build mortgages differ from resale as funds are released in stages matching construction milestones. We can introduce you to mortgage specialists offering competitive rates for international buyers, guide you through French mortgage requirements, and coordinate the financial timeline with construction progress. Many of our clients secure favorable financing through our banking relationships."
+      }
+    ]
+  },
+
+  "relatedServices": [
+    {
+      "serviceName": "Property Search & Acquisition",
+      "serviceSlug": "property-search",
+      "shortDescription": "Comprehensive property search including both new construction and resale properties in Valbonne"
+    },
+    {
+      "serviceName": "Investment Advisory",
+      "serviceSlug": "investment-advisory",
+      "shortDescription": "Expert analysis of new construction as an investment opportunity with rental yield projections"
+    },
+    {
+      "serviceName": "Property Management",
+      "serviceSlug": "property-management",
+      "shortDescription": "Complete property management services for your new Valbonne home once construction is complete"
+    }
+  ],
+
+  "gallery": {
+    "heading": "New Construction Projects in Valbonne",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1670589953903-b4e2f17a70a9?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Modern villa with swimming pool in Valbonne",
+        "caption": "Contemporary new construction with infinity pool and Mediterranean landscaping",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1628012209120-d9db7abf7eab?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Modern white villa architecture",
+        "caption": "Clean architectural lines characteristic of new Valbonne developments",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Luxury villa with expansive terraces",
+        "caption": "New construction featuring indoor-outdoor living spaces",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1581784878214-8d5596b98a01?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Modern luxury interior living space",
+        "caption": "Contemporary interiors with premium finishes and smart home technology",
+        "category": "lifestyle"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Valbonne medieval village square",
+        "caption": "The charming village center - combining old-world charm with modern developments nearby",
+        "category": "location"
+      }
+    ]
+  },
+
+  "callToAction": {
+    "heading": "Discover Valbonne's Newest Luxury Developments",
+    "description": "Explore exclusive new construction opportunities in Valbonne with early access to premium developments. Schedule a consultation with our new construction specialists to discuss current and upcoming projects.",
+    "ctaPrimary": "Schedule Development Consultation",
+    "ctaSecondary": "Download New Projects Guide",
+    "contactInfo": {
+      "phone": "+33 (0)4 93 XX XX XX",
+      "email": "newconstruction@azureandstone.com",
+      "officeAddress": "Valbonne, French Riviera",
+      "availability": "Monday - Saturday, 9:00 - 18:00 CET"
+    }
+  },
+
+  "metadata": {
+    "typicalTimeline": "18-24 months from reservation to completion for off-plan purchases",
+    "pricingInfo": "New construction in Valbonne typically ranges from €6,000-€12,000 per square meter depending on location, specifications, and developer. Reduced notaire fees (2-3%) versus resale properties (7-8%).",
+    "serviceArea": "Valbonne, Sophia Antipolis, Opio, and surrounding areas",
+    "availability": "Monday - Saturday with development site tours arranged by appointment",
+    "emergencyAvailable": false,
+    "languagesSpoken": ["English", "French", "Italian", "German", "Russian"],
+    "targetClient": "International buyers and families seeking modern luxury homes with customization options, technology professionals, and investors preferring new construction benefits"
+  }
+}

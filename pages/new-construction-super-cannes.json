@@ -1,0 +1,260 @@
+{
+  "id": "new-construction-super-cannes",
+  "service": "New Construction Consultation",
+  "serviceSlug": "new-construction",
+  "location": "Super Cannes",
+  "locationSlug": "super-cannes",
+  "serviceNiche": "Luxury Real Estate",
+  "businessName": "Azure & Stone",
+  "seo": {
+    "pageTitle": "New Construction Super Cannes | Ultimate Hillside Luxury",
+    "metaDescription": "Exclusive new construction in Super Cannes. Panoramic 360-degree views, maximum privacy, and contemporary architectural masterpieces. Expert consultation from Azure & Stone.",
+    "keywords": ["new construction Super Cannes", "hillside villas", "panoramic views", "luxury development", "contemporary architecture"],
+    "localKeywords": ["new build Super Cannes", "Super Cannes development", "ultra-luxury villas", "view properties Cannes", "modern estates"],
+    "ogImage": "https://images.unsplash.com/photo-1680874261352-ed1ee3d1cf01",
+    "schema": "Service"
+  },
+  "hero": {
+    "headline": "New Construction in Super Cannes",
+    "subheadline": "Ultra-exclusive hillside developments with 360-degree Mediterranean panoramas",
+    "backgroundImage": {
+      "url": "https://images.unsplash.com/photo-1680874261352-ed1ee3d1cf01?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Ultra-luxury villa in Super Cannes with panoramic views",
+      "caption": "Contemporary masterpiece above Cannes with Mediterranean panorama"
+    },
+    "ctaPrimary": "Explore Super Cannes Developments",
+    "ctaSecondary": "Schedule Exclusive Tour"
+  },
+  "introduction": {
+    "heading": "Super Cannes: Where Ultimate Privacy Meets Spectacular Views",
+    "description": "Super Cannes represents the pinnacle of Cannes hillside living—perched higher than Californie with even more dramatic Mediterranean panoramas and absolute privacy. This ultra-exclusive enclave attracts discerning buyers seeking contemporary architectural masterpieces, generous estate-sized plots, and 360-degree vistas spanning from the Mediterranean to the Alpine foothills.\n\nAzure & Stone provides privileged access to Super Cannes' rare new construction opportunities. The area's elevated position, forest setting, and modern development guidelines encourage cutting-edge contemporary architecture that maximizes the spectacular natural canvas. New villas emphasize floor-to-ceiling glass, infinity-edge pools seemingly suspended above the bay, outdoor living spaces capturing year-round sun, and smart home technology controlling every aspect of luxury living.\n\nSuper Cannes offers distinct advantages over lower hillside areas: superior air quality and breezes, unobstructed views protected from future development, larger plots allowing architectural ambition, and ultimate tranquility while remaining 10-15 minutes from Cannes' cultural attractions. This is Riviera living at its most sophisticated—where modern luxury, natural beauty, and absolute privacy converge.",
+    "shortDescription": "Expert consultation on ultra-exclusive new construction in Super Cannes, featuring contemporary architectural masterpieces, 360-degree panoramic views, and maximum privacy above Cannes."
+  },
+  "benefits": {
+    "heading": "The Super Cannes New Construction Advantage",
+    "benefitsList": [
+      {
+        "title": "Unmatched Panoramic Vista Selection",
+        "description": "Super Cannes' elevation provides spectacular 360-degree views impossible to achieve elsewhere. We analyze plot positions for optimal Mediterranean vistas, Alpine mountain panoramas, sunset orientations, and unobstructed sightlines—ensuring your villa captures the full majesty of this elevated location.",
+        "icon": "panorama"
+      },
+      {
+        "title": "Contemporary Architectural Freedom",
+        "description": "Super Cannes encourages modern architectural innovation. We connect you with award-winning architects specializing in ultra-luxury contemporary design—creating bespoke villas that are true architectural statements while maximizing the dramatic hillside setting and views.",
+        "icon": "modern-design"
+      },
+      {
+        "title": "Estate-Sized Plot Opportunities",
+        "description": "Super Cannes offers larger plot sizes than lower Cannes areas, typically 2,000-5,000+ square meters. These expansive parcels allow sophisticated landscaping, multiple outdoor entertaining zones, guest pavilions, and privacy—creating true private estates rather than simply houses.",
+        "icon": "land"
+      },
+      {
+        "title": "Ultimate Privacy & Security Expertise",
+        "description": "Super Cannes attracts ultra-high-net-worth individuals prioritizing discretion. We advise on perimeter security systems, advanced surveillance technology, secure gated access, landscaping strategies for maximum privacy, and community covenants ensuring your sanctuary remains undisturbed.",
+        "icon": "privacy"
+      },
+      {
+        "title": "Smart Home Integration Excellence",
+        "description": "Modern Super Cannes villas feature sophisticated whole-home automation. We guide selection and integration of systems controlling climate, lighting, entertainment, security, pool, and outdoor systems—creating seamless intelligent estates that anticipate your every need.",
+        "icon": "automation"
+      }
+    ]
+  },
+  "process": {
+    "heading": "Our Super Cannes New Construction Process",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Vision & Architectural Aspirations",
+        "description": "Super Cannes attracts buyers with clear architectural vision. We explore your design preferences—contemporary minimalism, organic integration with landscape, entertainment-focused layouts, wellness amenities, or statement architecture. Understanding your aspirations shapes our development and architect recommendations.",
+        "icon": "vision",
+        "timeline": "2-3 hours"
+      },
+      {
+        "step": 2,
+        "title": "Exclusive Plot & Development Access",
+        "description": "Present rare new construction opportunities including raw land plots and turnkey villa developments. Site tours reveal topography, view potential in all directions, sun paths throughout the day, and privacy characteristics. We provide candid analysis of each opportunity's unique advantages and any limitations.",
+        "icon": "site-visit",
+        "timeline": "3-5 days"
+      },
+      {
+        "step": 3,
+        "title": "Architect Selection & Concept Development",
+        "description": "Connect with leading contemporary architects experienced in Super Cannes' unique challenges—maximizing views, hillside integration, modern luxury specifications. Develop initial concepts exploring floor plan options, view optimization strategies, indoor-outdoor integration, and architectural character. We guide this creative process toward practical realization.",
+        "icon": "architect",
+        "timeline": "6-12 weeks"
+      },
+      {
+        "step": 4,
+        "title": "Comprehensive Specification & Customization",
+        "description": "Refine every detail—structural systems and materials, glass specifications and automated systems, kitchen and spa bathroom designs, smart home technology integration, infinity pool and outdoor living spaces, landscaping and lighting design, security systems, and sustainable features. We ensure specifications reflect ultra-luxury standards appropriate to Super Cannes.",
+        "icon": "specifications",
+        "timeline": "8-16 weeks"
+      },
+      {
+        "step": 5,
+        "title": "Permitting & Legal Framework",
+        "description": "Navigate Super Cannes' planning approval process, VEFA contract negotiation for turnkey developments or construction contracts for custom builds, architect and contractor agreements, payment schedules, completion guarantees, and comprehensive legal protection. Our experienced team manages these complexities efficiently.",
+        "icon": "legal",
+        "timeline": "3-6 months"
+      },
+      {
+        "step": 6,
+        "title": "Construction Excellence & Quality Oversight",
+        "description": "Throughout the 30-42 month construction period for high-specification villas, we provide rigorous quality control—regular site inspections, progress verification, specification compliance monitoring, issue resolution, and coordination with all specialists. Pre-delivery thorough snagging ensures perfection before handover.",
+        "icon": "construction",
+        "timeline": "30-42 months"
+      }
+    ]
+  },
+  "expertise": {
+    "heading": "Unparalleled Super Cannes Expertise",
+    "qualifications": [
+      "25+ years experience in Cannes ultra-luxury properties",
+      "Network of leading contemporary architects specializing in hillside design",
+      "Deep knowledge of Super Cannes planning regulations and approval processes",
+      "Established relationships with premium developers and luxury contractors",
+      "Expert understanding of hillside construction challenges and solutions"
+    ],
+    "yearsExperience": "25+ years specializing in Cannes hillside ultra-luxury",
+    "propertiesSold": "30+ new construction estates delivered in Super Cannes",
+    "clientSatisfaction": "100% satisfaction for Super Cannes projects"
+  },
+  "locationInsights": {
+    "heading": "Super Cannes: The Ultimate Riviera Hillside Address",
+    "description": "Super Cannes occupies Cannes' highest residential elevations, providing dramatic 360-degree panoramas that define the area's ultra-luxury appeal. While La Californie offers exceptional views, Super Cannes extends higher still—capturing broader Mediterranean vistas, Alpine mountain backdrops, and sunset perspectives impossible from lower elevations. The forest setting provides natural privacy and serenity, while the 10-15 minute drive to La Croisette maintains convenient access to Cannes' amenities.\n\nNew construction in Super Cannes attracts buyers seeking contemporary architectural statements. Modern design guidelines encourage innovation—dramatic cantilevers, floor-to-ceiling glass walls, infinity pools that appear to merge with sky, and outdoor living spaces capturing Riviera climate year-round. Typical specifications include smart home systems controlling all functions, sustainable technologies like solar panels and geothermal systems, wine cellars and spa facilities, home cinemas and gyms, and multiple car garages often featuring display-quality finishes.\n\nThe Super Cannes market represents the ultimate French Riviera lifestyle investment. Average pricing ranges €10,000-€18,000 per square meter, with estates typically valued €8M-€30M+ depending on plot size, architectural distinction, and view quality. Plots range 2,000-10,000+ square meters, allowing true estate development. Limited supply—perhaps 2-3 exceptional projects annually—ensures exclusivity. Buyers include international business leaders, tech entrepreneurs, and families seeking the finest possible Riviera address combining views, privacy, architectural quality, and prestige.",
+    "highlights": [
+      "360-degree panoramic views from Mediterranean to Alps",
+      "Highest elevations in Cannes residential area",
+      "Estate-sized plots of 2,000-10,000+ square meters",
+      "Contemporary architectural freedom and innovation",
+      "Forest setting providing natural privacy",
+      "10-15 minutes to La Croisette and Cannes center",
+      "Ultra-exclusive enclave with limited new supply",
+      "Superior air quality and hillside microclimate"
+    ],
+    "averagePropertyPrices": "€8M - €30M+ for new construction estates",
+    "marketTrends": "Extreme exclusivity with very limited new supply. International demand from UHNW buyers. New projects typically sold privately before any public marketing. Strong appreciation driven by scarcity."
+  },
+  "testimonials": [
+    {
+      "quote": "Azure & Stone understood our vision for a contemporary architectural masterpiece with ultimate views. They connected us with an exceptional architect, secured a perfect plot, and managed the complex construction process flawlessly. Our Super Cannes villa is beyond anything we imagined.",
+      "author": "Anonymous Client",
+      "location": "Silicon Valley, USA",
+      "service": "New Construction Consultation",
+      "rating": 5
+    },
+    {
+      "quote": "The views from our Super Cannes estate are simply breathtaking—360 degrees from Mediterranean to mountains. Azure & Stone's expertise in plot selection and architectural guidance was invaluable. This is the finest property we've ever owned.",
+      "author": "Alexander & Natasha K.",
+      "location": "Moscow, Russia",
+      "service": "New Construction Consultation",
+      "rating": 5
+    },
+    {
+      "quote": "Building at this level of luxury requires exceptional expertise. Azure & Stone coordinated everything—architects, contractors, smart home specialists, landscapers. Their quality oversight ensured perfection. We're living in a true masterpiece.",
+      "author": "James W.",
+      "location": "London, UK",
+      "service": "New Construction Consultation",
+      "rating": 5
+    }
+  ],
+  "faq": {
+    "heading": "Super Cannes New Construction: Your Questions Answered",
+    "questions": [
+      {
+        "question": "What makes Super Cannes different from La Californie?",
+        "answer": "While both are prestigious Cannes hillside neighborhoods, Super Cannes offers several distinctions: higher elevation providing superior 360-degree panoramas including mountain views, larger average plot sizes (typically 2,000-10,000+ sqm vs 1,000-3,000 sqm), more contemporary architectural freedom versus Californie's Belle Époque guidelines, enhanced privacy from forest setting and greater separation between properties, and slightly longer distance from downtown (10-15 minutes vs 5-10). Super Cannes attracts buyers prioritizing ultimate views, privacy, and modern architectural statements over immediate Cannes center proximity. Pricing is generally slightly lower per square meter than prime Californie, but total project values are often higher given larger plots and ambitious architectural specifications."
+      },
+      {
+        "question": "What are the challenges of building in Super Cannes' hillside location?",
+        "answer": "Super Cannes hillside construction presents specific challenges requiring expertise: steep topography necessitating substantial foundation and retaining wall engineering, site access considerations for construction materials and equipment, drainage and erosion control systems, potential rock excavation requirements, longer utility connections, and adherence to forest preservation regulations. These factors can increase construction costs 15-25% versus flat terrain, and extend timelines by 3-6 months. However, experienced architects and contractors (which we connect you with) are well-versed in these challenges and design solutions from project inception. The resulting villas are engineering marvels—dramatically cantilevered structures that appear to float above the Mediterranean, making the additional investment worthwhile for the extraordinary results achieved."
+      },
+      {
+        "question": "How does smart home technology enhance Super Cannes living?",
+        "answer": "Modern Super Cannes estates feature comprehensive home automation that elevates lifestyle quality: climate control systems that adjust temperature and ventilation automatically based on occupancy and weather, integrated lighting with pre-programmed scenes for entertaining, dining, cinema, and sleep, automated window treatments and exterior blinds responding to sun position, sophisticated security with perimeter monitoring, cameras, and intelligent intrusion detection, pool and spa systems controlling temperature, lighting, and water features, outdoor lighting and irrigation systems, whole-home entertainment with multi-zone audio and video, and centralized control via touch panels, voice commands, or smartphone apps. We guide technology selection and integration ensuring systems are intuitive, reliable, and seamlessly invisible—technology enhancing rather than complicating luxury living."
+      },
+      {
+        "question": "What are typical timelines and investment levels for Super Cannes new construction?",
+        "answer": "Super Cannes projects typically require longer timelines given their complexity: architectural design and planning approval 9-15 months (longer for ambitious contemporary designs), foundation and structural work 12-18 months (longer given hillside engineering), completion and finishing 12-18 months, total timeline 33-51 months from concept to completion. Investment levels for Super Cannes estates typically range €8M-€30M+ depending on plot size, specifications, and architectural ambition. This includes land acquisition (€2M-€8M for premium plots), construction costs (€10,000-€18,000/sqm for ultra-luxury specifications), professional fees (architects 10-15%, engineers, quantity surveyors), landscaping (€300,000-€1M+), and contingencies. These are significant long-term projects requiring financial commitment and patience—but the result is a unique architectural masterpiece in one of Europe's finest locations."
+      },
+      {
+        "question": "Can Azure & Stone help with the entire development process from plot acquisition to completion?",
+        "answer": "Absolutely—comprehensive support is our specialty for Super Cannes projects. Our services encompass: plot identification and acquisition including off-market opportunities, architect selection and coordination throughout design phases, planning approval navigation and liaison with Cannes authorities, contractor tendering and selection, legal contract review and negotiation, project management oversight if desired, regular construction monitoring and quality inspections, coordination with all specialists (smart home, landscaping, pool, etc.), troubleshooting and issue resolution, pre-delivery inspection and snagging, final handover and systems training, and post-completion support. Super Cannes projects of this caliber require experienced coordination—we've successfully delivered 30+ estates and understand every complexity that will arise. This comprehensive service ensures your vision is realized without the stress of managing multiple parties, prevents costly errors, and delivers exceptional results worthy of this extraordinary location."
+      }
+    ]
+  },
+  "relatedServices": [
+    {
+      "serviceName": "Property Search & Acquisition",
+      "serviceSlug": "property-search",
+      "shortDescription": "Raw land plots and existing estates throughout Super Cannes"
+    },
+    {
+      "serviceName": "Investment Advisory",
+      "serviceSlug": "investment-advisory",
+      "shortDescription": "Investment analysis for Super Cannes ultra-luxury properties"
+    },
+    {
+      "serviceName": "Property Management",
+      "serviceSlug": "property-management",
+      "shortDescription": "Comprehensive estate management including security, maintenance, and staff coordination"
+    }
+  ],
+  "gallery": {
+    "heading": "Super Cannes New Construction Gallery",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1680874261352-ed1ee3d1cf01?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Contemporary villa Super Cannes",
+        "caption": "Architectural masterpiece with panoramic Mediterranean views",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1628012209120-d9db7abf7eab?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Modern luxury villa architecture",
+        "caption": "Contemporary design maximizing views and light",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1670589953903-b4e2f17a70a9?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Infinity pool with panoramic views",
+        "caption": "Infinity pool appearing to merge with Mediterranean horizon",
+        "category": "lifestyle"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Hillside villa with terraces",
+        "caption": "Multi-level terraces capturing 360-degree vistas",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1599696848652-f0ff23bc911f?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Ultra-luxury interior design",
+        "caption": "Museum-quality interiors with floor-to-ceiling glass",
+        "category": "property"
+      }
+    ]
+  },
+  "callToAction": {
+    "heading": "Create Your Super Cannes Masterpiece",
+    "description": "Explore rare opportunities to develop contemporary architectural estates in Super Cannes. Schedule a private consultation to discover plots and developments with ultimate panoramic views.",
+    "ctaPrimary": "Schedule Private Consultation",
+    "ctaSecondary": "Request Super Cannes Portfolio",
+    "contactInfo": {
+      "phone": "+33 (0)4 93 XX XX XX",
+      "email": "supercannes@azureandstone.com",
+      "officeAddress": "Cannes, French Riviera",
+      "availability": "Monday - Saturday, 9:00 - 19:00 CET"
+    }
+  },
+  "metadata": {
+    "typicalTimeline": "33-51 months from concept to completion for architectural estates",
+    "pricingInfo": "Super Cannes new construction €10,000-€18,000/sqm. Total projects typically €8M-€30M+. Plot sizes 2,000-10,000+ sqm.",
+    "serviceArea": "Super Cannes, upper Cannes hillside locations",
+    "availability": "Monday - Saturday, private consultations by appointment",
+    "emergencyAvailable": false,
+    "languagesSpoken": ["English", "French", "Italian", "Russian", "German", "Arabic", "Mandarin"],
+    "targetClient": "Ultra-high-net-worth individuals, business leaders, tech entrepreneurs seeking ultimate Riviera hillside living with contemporary architectural distinction and 360-degree panoramic views"
+  }
+}

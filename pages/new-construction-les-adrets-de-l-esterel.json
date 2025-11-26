@@ -1,0 +1,249 @@
+{
+  "id": "new-construction-les-adrets-de-l-esterel",
+  "service": "New Construction Consultation",
+  "serviceSlug": "new-construction",
+  "location": "Les Adrets-de-l'Estérel",
+  "locationSlug": "les-adrets-de-l-esterel",
+  "serviceNiche": "Luxury Real Estate",
+  "businessName": "Azure & Stone",
+  "seo": {
+    "pageTitle": "New Construction Les Adrets-de-l'Estérel | Modern Developments",
+    "metaDescription": "New construction consultation in Les Adrets-de-l'Estérel. Access developments, modern homes, and custom villas. Azure & Stone expertise.",
+    "keywords": [
+      "new construction Les Adrets-de-l'Estérel",
+      "modern homes",
+      "new development",
+      "custom villas",
+      "building"
+    ],
+    "localKeywords": [
+      "new build Les Adrets-de-l'Estérel",
+      "Les Adrets-de-l'Estérel development",
+      "homes Les Adrets-de-l'Estérel",
+      "construction Les Adrets-de-l'Estérel"
+    ],
+    "ogImage": "https://images.unsplash.com/photo-1628012209120-d9db7abf7eab",
+    "schema": "Service"
+  },
+  "hero": {
+    "headline": "New Construction in Les Adrets-de-l'Estérel",
+    "subheadline": "Expert guidance on developments in village in red Estérel mountains with lake and nature sports",
+    "backgroundImage": {
+      "url": "https://images.unsplash.com/photo-1628012209120-d9db7abf7eab?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Development in Les Adrets-de-l'Estérel",
+      "caption": "New construction in Les Adrets-de-l'Estérel"
+    },
+    "ctaPrimary": "View Developments",
+    "ctaSecondary": "Schedule Tour"
+  },
+  "introduction": {
+    "heading": "New Construction in Les Adrets-de-l'Estérel",
+    "description": "Les Adrets-de-l'Estérel, village in red Estérel mountains with lake and nature sports, offers new construction for modern French Riviera living. Azure & Stone provides development access, customization guidance, and construction oversight.\n\nWe connect you with developers, navigate contracts, and ensure quality. Expert support from selection through handover.\n\nNew developments feature contemporary design, efficiency, modern amenities, and technology.",
+    "shortDescription": "New construction consultation in Les Adrets-de-l'Estérel with development access and oversight."
+  },
+  "benefits": {
+    "heading": "Our Service",
+    "benefitsList": [
+      {
+        "title": "Development Access",
+        "description": "Access to Les Adrets-de-l'Estérel developments.",
+        "icon": "access"
+      },
+      {
+        "title": "Customization",
+        "description": "Customization guidance.",
+        "icon": "customize"
+      },
+      {
+        "title": "Contracts",
+        "description": "VEFA expertise.",
+        "icon": "legal"
+      },
+      {
+        "title": "Quality",
+        "description": "Construction monitoring.",
+        "icon": "quality"
+      },
+      {
+        "title": "Knowledge",
+        "description": "Market expertise.",
+        "icon": "expertise"
+      }
+    ]
+  },
+  "process": {
+    "heading": "Process",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Consultation",
+        "description": "Requirements.",
+        "icon": "consultation",
+        "timeline": "1-2 hours"
+      },
+      {
+        "step": 2,
+        "title": "Selection",
+        "description": "Developments.",
+        "icon": "selection",
+        "timeline": "1-3 days"
+      },
+      {
+        "step": 3,
+        "title": "Customization",
+        "description": "Specifications.",
+        "icon": "design",
+        "timeline": "3-6 weeks"
+      },
+      {
+        "step": 4,
+        "title": "Contracting",
+        "description": "Contracts.",
+        "icon": "contract",
+        "timeline": "2-3 weeks"
+      },
+      {
+        "step": 5,
+        "title": "Monitoring",
+        "description": "Oversight.",
+        "icon": "monitor",
+        "timeline": "18-30 months"
+      },
+      {
+        "step": 6,
+        "title": "Handover",
+        "description": "Delivery.",
+        "icon": "keys",
+        "timeline": "Final weeks"
+      }
+    ]
+  },
+  "expertise": {
+    "heading": "Expertise",
+    "qualifications": [
+      "15+ years experience",
+      "Les Adrets-de-l'Estérel connections",
+      "Contract expertise",
+      "Specialist network",
+      "International service"
+    ],
+    "yearsExperience": "15+ years",
+    "propertiesSold": "200+ delivered",
+    "clientSatisfaction": "98% satisfaction"
+  },
+  "locationInsights": {
+    "heading": "Les Adrets-de-l'Estérel",
+    "description": "Les Adrets-de-l'Estérel offers new construction with Estérel mountains, Lake. Modern developments attracting quality-focused buyers.",
+    "highlights": [
+      "Estérel mountains",
+      "Lake",
+      "Nature sports",
+      "Red rock landscape"
+    ],
+    "averagePropertyPrices": "€1.2M - €4M",
+    "marketTrends": "Growing Les Adrets-de-l'Estérel interest."
+  },
+  "testimonials": [
+    {
+      "quote": "Professional service in Les Adrets-de-l'Estérel.",
+      "author": "Client",
+      "location": "International",
+      "service": "New Construction Consultation",
+      "rating": 5
+    }
+  ],
+  "faq": {
+    "heading": "FAQ",
+    "questions": [
+      {
+        "question": "Why new?",
+        "answer": "Modern, efficient, customizable."
+      },
+      {
+        "question": "Timeline?",
+        "answer": "18-30 months."
+      },
+      {
+        "question": "Protections?",
+        "answer": "Payments, guarantees, warranties."
+      },
+      {
+        "question": "International?",
+        "answer": "Yes, full support."
+      }
+    ]
+  },
+  "relatedServices": [
+    {
+      "serviceName": "Property Search & Acquisition",
+      "serviceSlug": "property-search",
+      "shortDescription": "Property search"
+    },
+    {
+      "serviceName": "Investment Advisory",
+      "serviceSlug": "investment-advisory",
+      "shortDescription": "Investment analysis"
+    },
+    {
+      "serviceName": "Property Management",
+      "serviceSlug": "property-management",
+      "shortDescription": "Management"
+    }
+  ],
+  "gallery": {
+    "heading": "Les Adrets-de-l'Estérel",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1628012209120-d9db7abf7eab?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Villa",
+        "caption": "Modern",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1670589953903-b4e2f17a70a9?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Pool",
+        "caption": "Outdoor",
+        "category": "lifestyle"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Contemporary",
+        "caption": "Contemporary",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1681880269224-6320b2ee8299?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Interior",
+        "caption": "Interior",
+        "category": "property"
+      }
+    ]
+  },
+  "callToAction": {
+    "heading": "Les Adrets-de-l'Estérel",
+    "description": "Explore Les Adrets-de-l'Estérel. Schedule consultation.",
+    "ctaPrimary": "Schedule",
+    "ctaSecondary": "Guide",
+    "contactInfo": {
+      "phone": "+33 (0)4 93 XX XX XX",
+      "email": "newconstruction@azureandstone.com",
+      "officeAddress": "French Riviera",
+      "availability": "Monday - Saturday, 9:00 - 18:00"
+    }
+  },
+  "metadata": {
+    "typicalTimeline": "18-30 months",
+    "pricingInfo": "€5,000-€9,000/sqm. €1.2M - €4M.",
+    "serviceArea": "Les Adrets-de-l'Estérel",
+    "availability": "Monday - Saturday",
+    "emergencyAvailable": false,
+    "languagesSpoken": [
+      "English",
+      "French",
+      "Italian",
+      "German",
+      "Russian"
+    ],
+    "targetClient": "Les Adrets-de-l'Estérel buyers"
+  }
+}

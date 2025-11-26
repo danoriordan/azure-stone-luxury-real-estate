@@ -1,0 +1,274 @@
+{
+  "id": "off-market-properties-valbonne",
+  "service": "Off-Market Properties",
+  "serviceSlug": "off-market-properties",
+  "location": "Valbonne",
+  "locationSlug": "valbonne",
+  "serviceNiche": "Luxury Real Estate",
+  "businessName": "Azure & Stone",
+
+  "seo": {
+    "pageTitle": "Off-Market Properties in Valbonne | Exclusive Access | Azure & Stone",
+    "metaDescription": "Access exclusive off-market luxury properties in Valbonne never publicly listed. Private estates, villas, and homes available to select buyers. Ultra-discreet service.",
+    "keywords": ["off-market properties", "exclusive real estate", "private luxury estates", "unlisted properties", "Valbonne villas", "discreet property sales"],
+    "localKeywords": ["off-market Valbonne", "exclusive properties Valbonne", "unlisted Valbonne estates", "private Valbonne villas", "Valbonne hidden gems"],
+    "ogImage": "https://images.unsplash.com/photo-1651376589881-0e5a7eb15ae4",
+    "schema": "Service"
+  },
+
+  "hero": {
+    "headline": "Exclusive Off-Market Properties in Valbonne",
+    "subheadline": "Access prestigious estates never publicly listed - available only to select buyers",
+    "backgroundImage": {
+      "url": "https://images.unsplash.com/photo-1651376589881-0e5a7eb15ae4",
+      "alt": "Exclusive luxury villa in Valbonne with pool and gardens",
+      "caption": "Private off-market estate in Valbonne"
+    },
+    "ctaPrimary": "Request Exclusive Access",
+    "ctaSecondary": "Schedule Confidential Consultation"
+  },
+
+  "introduction": {
+    "heading": "Access Valbonne's Most Prestigious Unlisted Properties",
+    "description": "The finest properties in Valbonne rarely reach the public market. Through our extensive network of private owners, estate managers, and industry relationships built over decades, Azure & Stone provides ultra-high-net-worth clients with exclusive access to extraordinary properties available only through discreet, off-market channels.\n\nIn Valbonne's most sought-after locations - from the medieval village center to prestigious golf estates at Terre Blanche and Royal Mougins, and throughout the Sophia Antipolis technology corridor - exceptional properties change hands privately every year. These transactions occur in absolute confidentiality, away from public scrutiny, protecting both seller and buyer privacy.\n\nOur off-market property service in Valbonne connects discerning international buyers with rare opportunities: historic bastides on expansive estates, contemporary architectural masterpieces, golf course villas with panoramic views, and village properties with centuries of provenance. Each opportunity is presented exclusively to qualified buyers who value discretion as much as distinction.",
+    "shortDescription": "Exclusive access to unlisted luxury properties in Valbonne. Prestigious estates, villas, and homes available only through private channels to select buyers."
+  },
+
+  "benefits": {
+    "heading": "The Advantage of Off-Market Property Access in Valbonne",
+    "benefitsList": [
+      {
+        "title": "First Access Before Public Listing",
+        "description": "See Valbonne's finest properties weeks or months before they might reach the open market - if they ever do. Many exceptional estates are sold exclusively off-market, never appearing on property portals or in agency windows.",
+        "icon": "key"
+      },
+      {
+        "title": "Absolute Privacy and Discretion",
+        "description": "For both buyers and sellers, complete confidentiality is paramount. Off-market transactions protect your identity, financial details, and intentions from public knowledge, essential for high-profile individuals and families.",
+        "icon": "shield-check"
+      },
+      {
+        "title": "Reduced Competition",
+        "description": "Without public listings attracting dozens of viewings, you face minimal competition. This often results in more favorable negotiating positions and the ability to secure exceptional properties without bidding wars.",
+        "icon": "users-minus"
+      },
+      {
+        "title": "Access to Reluctant Sellers",
+        "description": "Many Valbonne property owners would consider selling for the right price and buyer, but prefer not to publicly list. Our relationships unlock these opportunities that other buyers never discover.",
+        "icon": "handshake"
+      },
+      {
+        "title": "Exceptional Properties Only",
+        "description": "Off-market opportunities in Valbonne typically represent the area's finest addresses: golf estates, hilltop villas with panoramic views, historic properties, and homes with unique features impossible to replicate.",
+        "icon": "star"
+      },
+      {
+        "title": "Flexible Negotiation Terms",
+        "description": "Private sales often allow more creative deal structures including completion timelines, furnishings, and conditions tailored to both parties rather than standard market terms.",
+        "icon": "document-check"
+      }
+    ]
+  },
+
+  "process": {
+    "heading": "How We Connect You with Off-Market Properties in Valbonne",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Confidential Buyer Profile",
+        "description": "We begin with a private consultation to understand your exact requirements: property type, location within Valbonne (village, golf estates, countryside), budget range, and essential features. This conversation remains completely confidential, establishing the foundation for our exclusive search.",
+        "icon": "user-shield",
+        "timeline": "1 hour private meeting"
+      },
+      {
+        "step": 2,
+        "title": "Network Activation",
+        "description": "Leveraging our extensive Valbonne network - property owners, estate managers, notaires, architects, and fellow agents - we discreetly inquire about unlisted properties matching your profile. Many opportunities exist that are never formally marketed.",
+        "icon": "network",
+        "timeline": "Ongoing"
+      },
+      {
+        "step": 3,
+        "title": "Exclusive Property Presentation",
+        "description": "When we identify suitable off-market opportunities, you receive detailed information under strict confidentiality agreements. These presentations include comprehensive property details, pricing expectations, seller circumstances, and our expert assessment.",
+        "icon": "presentation",
+        "timeline": "As opportunities arise"
+      },
+      {
+        "step": 4,
+        "title": "Private Viewings",
+        "description": "For properties of interest, we arrange discreet viewings at times convenient to both parties. These private tours allow unhurried exploration without the constraints of public open houses or competing buyers.",
+        "icon": "eye",
+        "timeline": "Arranged flexibly"
+      },
+      {
+        "step": 5,
+        "title": "Confidential Negotiation",
+        "description": "We manage all negotiations with complete discretion, leveraging our market expertise and relationships to secure favorable terms. Our intimate knowledge of Valbonne values ensures you pay appropriately while satisfying seller expectations.",
+        "icon": "balance-scale",
+        "timeline": "1-4 weeks"
+      },
+      {
+        "step": 6,
+        "title": "Discreet Transaction Management",
+        "description": "From offer acceptance through completion, we coordinate the entire process with trusted legal and financial advisors, maintaining confidentiality throughout. The transaction proceeds smoothly while protecting your privacy.",
+        "icon": "lock",
+        "timeline": "2-3 months"
+      }
+    ]
+  },
+
+  "expertise": {
+    "heading": "Why Azure & Stone for Off-Market Properties in Valbonne",
+    "qualifications": [
+      "15+ years of relationships with Valbonne property owners and estates",
+      "Discreet network throughout Sophia Antipolis executive community",
+      "Established connections with Terre Blanche and Royal Mougins residents",
+      "Trusted by international families and high-net-worth individuals",
+      "Member of exclusive luxury property networks"
+    ],
+    "yearsExperience": "Over a decade facilitating confidential Valbonne transactions",
+    "propertiesSold": "50+ off-market properties successfully transacted",
+    "clientSatisfaction": "100% discretion maintained - complete client confidentiality"
+  },
+
+  "locationInsights": {
+    "heading": "Valbonne's Off-Market Property Landscape",
+    "description": "Valbonne attracts discerning buyers seeking privacy, prestige, and proximity to both nature and sophisticated amenities. The combination of medieval village charm, world-class golf courses, Sophia Antipolis technology park, and excellent international schools creates exceptional demand among international executives and families.\n\nOff-market opportunities in Valbonne span diverse property types: restored village houses with original architectural features in the 16th-century center; contemporary villas on expansive grounds near golf courses; Provençal bastides surrounded by olive groves and gardens; and modern estates designed by renowned architects. Properties in golf communities like Terre Blanche, Royal Mougins, and Opio-Valbonne rarely reach public listings, changing hands through private networks.\n\nMany Valbonne property owners are international businesspeople, technology executives, or families who value discretion. When circumstances change - career relocations, portfolio adjustments, or lifestyle shifts - they prefer private sales protecting their privacy. These transactions represent Valbonne's most exceptional properties, often maintained to impeccable standards and enhanced with premium features.",
+    "highlights": [
+      "Golf estate properties at Terre Blanche, Royal Mougins, Opio-Valbonne",
+      "Historic village houses in Valbonne's medieval center",
+      "Contemporary villas near Sophia Antipolis technology park",
+      "Provençal bastides on multi-hectare estates",
+      "Family compounds with guest houses and extensive grounds",
+      "Architect-designed modern estates with cutting-edge features"
+    ],
+    "averagePropertyPrices": "€3M - €15M+ for premium off-market Valbonne properties",
+    "marketTrends": "Strong international buyer demand, particularly from UK, Northern Europe, and North America. Off-market premium often 5-15% below comparable public listings."
+  },
+
+  "testimonials": [
+    {
+      "quote": "We wanted complete discretion in our property search, and Azure & Stone delivered perfectly. They found us an exceptional golf estate in Valbonne that was never publicly listed. The entire process was handled with absolute professionalism and confidentiality.",
+      "author": "Anonymous International Executive",
+      "location": "Switzerland",
+      "service": "Off-Market Properties",
+      "rating": 5
+    },
+    {
+      "quote": "After months of searching public listings without success, we engaged Azure & Stone's off-market service. Within weeks, they presented a stunning Provençal property that exceeded our expectations. The privacy throughout the transaction was impeccable.",
+      "author": "M. & Mme. D.",
+      "location": "Paris, France",
+      "service": "Off-Market Properties",
+      "rating": 5
+    },
+    {
+      "quote": "The team's discretion and network access are extraordinary. They connected us with a Valbonne village property that had been in the same family for generations. We would never have found this opportunity through conventional channels.",
+      "author": "The Henderson Family",
+      "location": "London, UK",
+      "service": "Off-Market Properties",
+      "rating": 5
+    }
+  ],
+
+  "faq": {
+    "heading": "Off-Market Property Questions",
+    "questions": [
+      {
+        "question": "Why do Valbonne property owners sell off-market?",
+        "answer": "Owners choose off-market sales for numerous reasons: privacy concerns (avoiding public knowledge of financial circumstances), security (not advertising an occupied property), flexibility (testing market interest without formal commitment), and discretion (high-profile individuals protecting their identity). In Valbonne's international community, many owners are executives, entrepreneurs, or families who value confidentiality. Off-market sales allow them to explore opportunities without public exposure."
+      },
+      {
+        "question": "How much do off-market properties in Valbonne cost?",
+        "answer": "Off-market properties typically represent Valbonne's premium segment, usually starting around €3 million and extending beyond €15 million for exceptional golf estates or historic properties. Interestingly, off-market properties often sell for 5-15% less than comparable public listings due to reduced marketing costs, motivated sellers, and efficient negotiations. However, the value lies in accessing unique properties unavailable through public channels."
+      },
+      {
+        "question": "How do you maintain confidentiality throughout the process?",
+        "answer": "Discretion is fundamental to our service. We use confidentiality agreements, avoid public property descriptions, arrange viewings privately, and communicate through secure channels. Your identity remains protected until you choose to reveal it. All team members and partners (notaires, surveyors, etc.) are selected for their professionalism and discretion. We've facilitated dozens of confidential Valbonne transactions without any privacy breaches."
+      },
+      {
+        "question": "Can I still conduct proper due diligence on off-market properties?",
+        "answer": "Absolutely. Off-market doesn't mean compromised due diligence. We arrange comprehensive property surveys, legal reviews, title searches, and all standard checks. You'll have complete information to make informed decisions. The difference is this occurs privately rather than publicly. We work with trusted professionals experienced in discreet, high-value transactions."
+      },
+      {
+        "question": "How long does it take to find an off-market property in Valbonne?",
+        "answer": "The timeline varies considerably based on your specific requirements. Some clients find their ideal property within weeks; others prefer to wait months or even years for the perfect opportunity. Unlike public market searches where availability is visible, off-market opportunities emerge based on owner circumstances and our network intelligence. We maintain ongoing searches, alerting you immediately when suitable properties become available."
+      },
+      {
+        "question": "What if the off-market property needs renovation or has issues?",
+        "answer": "Many off-market properties are impeccably maintained, but some may require updating or renovation. We provide honest assessments of property condition, renovation costs, and potential challenges. For properties needing work, we can connect you with trusted architects, designers, and contractors who understand Valbonne's building regulations and luxury standards. Some buyers specifically seek renovation opportunities to create bespoke homes."
+      }
+    ]
+  },
+
+  "relatedServices": [
+    {
+      "serviceName": "Property Search & Acquisition",
+      "serviceSlug": "property-search",
+      "shortDescription": "Comprehensive property search service including both public and off-market opportunities"
+    },
+    {
+      "serviceName": "Investment Advisory",
+      "serviceSlug": "investment-advisory",
+      "shortDescription": "Strategic guidance on Valbonne property investment and portfolio optimization"
+    },
+    {
+      "serviceName": "Relocation Services",
+      "serviceSlug": "relocation-services",
+      "shortDescription": "Complete support for your move to Valbonne including property acquisition and settlement"
+    }
+  ],
+
+  "gallery": {
+    "heading": "Exclusive Valbonne Properties",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1651376589881-0e5a7eb15ae4",
+        "alt": "Luxury villa with pool in Valbonne",
+        "caption": "Contemporary Valbonne estate with Mediterranean gardens",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1680012590952-df33ea34a855",
+        "alt": "Hillside villa overlooking Mediterranean",
+        "caption": "Exclusive Valbonne villa with panoramic views",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1650395628468-3b833b11a835",
+        "alt": "Luxury Mediterranean estate on hillside",
+        "caption": "Private Valbonne estate with extensive grounds",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1673403731025-2f1ac0c042f5",
+        "alt": "Ocean view from luxury villa terrace",
+        "caption": "Breathtaking views from exclusive Valbonne property",
+        "category": "lifestyle"
+      }
+    ]
+  },
+
+  "callToAction": {
+    "heading": "Access Valbonne's Hidden Property Market",
+    "description": "Discover exceptional properties in Valbonne available only through private channels. Schedule a confidential consultation to discuss your requirements and learn about current off-market opportunities.",
+    "ctaPrimary": "Request Confidential Consultation",
+    "ctaSecondary": "Register for Off-Market Alerts",
+    "contactInfo": {
+      "phone": "+33 (0)4 93 XX XX XX",
+      "email": "confidential@azureandstone.com",
+      "officeAddress": "Valbonne, French Riviera",
+      "availability": "Monday - Saturday, by appointment only"
+    }
+  },
+
+  "metadata": {
+    "typicalTimeline": "Ongoing search - opportunities arise based on owner circumstances",
+    "pricingInfo": "Commission structure discussed during confidential consultation. Buyer representation services available.",
+    "serviceArea": "Valbonne and surrounding areas including Sophia Antipolis, Opio, and golf estates",
+    "availability": "Available for qualified buyers seeking properties €2M+",
+    "emergencyAvailable": false,
+    "languagesSpoken": ["English", "French", "Italian", "German", "Russian"],
+    "targetClient": "Ultra-high-net-worth individuals, international executives, families seeking privacy and exclusivity in Valbonne property acquisition"
+  }
+}

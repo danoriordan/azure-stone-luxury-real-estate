@@ -1,0 +1,270 @@
+{
+  "id": "property-search-valbonne",
+  "service": "Property Search & Acquisition",
+  "serviceSlug": "property-search",
+  "location": "Valbonne",
+  "locationSlug": "valbonne",
+  "serviceNiche": "Luxury Real Estate",
+  "businessName": "Azure & Stone",
+
+  "seo": {
+    "pageTitle": "Luxury Property Search in Valbonne | Azure & Stone",
+    "metaDescription": "Expert property search services in Valbonne. Access exclusive villas and estates in this prestigious French Riviera village. Bespoke service for discerning buyers.",
+    "keywords": ["luxury property search", "Valbonne real estate", "French Riviera homes", "exclusive villas", "property acquisition"],
+    "localKeywords": ["Valbonne luxury homes", "property search Valbonne", "Valbonne villas", "real estate Valbonne", "homes in Valbonne"],
+    "ogImage": "https://images.unsplash.com/photo-1763225790807-04d525dbbbca?ixlib=rb-4.0.3&w=1200&q=80",
+    "schema": "Service"
+  },
+
+  "hero": {
+    "headline": "Discover Your Perfect Home in Valbonne",
+    "subheadline": "Bespoke property search connecting you with Valbonne's finest villas and estates",
+    "backgroundImage": {
+      "url": "https://images.unsplash.com/photo-1763225790807-04d525dbbbca?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Luxury villa in Valbonne, French Riviera",
+      "caption": "Exclusive Valbonne villa with Mediterranean charm"
+    },
+    "ctaPrimary": "Schedule Private Consultation",
+    "ctaSecondary": "View Valbonne Properties"
+  },
+
+  "introduction": {
+    "heading": "Exceptional Property Search Services in Valbonne",
+    "description": "Nestled in the hills above Cannes, Valbonne represents the perfect blend of Provençal authenticity and French Riviera sophistication. At Azure & Stone, we specialize in connecting discerning international buyers with their ideal Valbonne property through our bespoke search and acquisition service.\n\nOur intimate knowledge of Valbonne's medieval village, prestigious golf estates, and surrounding countryside allows us to identify properties that perfectly match your lifestyle aspirations. From charming bastides with centuries of history to contemporary architectural masterpieces, we provide exclusive access to the finest homes in this sought-after location.\n\nWith deep roots in the local community and a global network of connections, we uncover opportunities never publicly advertised. Our personalized approach ensures every property we present aligns with your specific requirements, budget, and vision for French Riviera living.",
+    "shortDescription": "Expert property search in Valbonne connecting international buyers with exclusive villas, estates, and homes through bespoke service and local expertise."
+  },
+
+  "benefits": {
+    "heading": "Why Choose Azure & Stone for Valbonne Property Search",
+    "benefitsList": [
+      {
+        "title": "Exclusive Access to Off-Market Properties",
+        "description": "Our established relationships with Valbonne property owners provide access to exceptional homes before they reach the public market, giving you first opportunity on the area's most desirable estates.",
+        "icon": "key"
+      },
+      {
+        "title": "Deep Local Market Knowledge",
+        "description": "Years of experience in Valbonne and surrounding villages mean we understand the nuances of each neighborhood, from the medieval village center to the prestigious golf domains of Terre Blanche and Royal Mougins.",
+        "icon": "map"
+      },
+      {
+        "title": "Personalized Property Matching",
+        "description": "We take time to understand your lifestyle, investment goals, and aesthetic preferences, presenting only properties that truly align with your vision for French Riviera living.",
+        "icon": "heart"
+      },
+      {
+        "title": "Expert Negotiation & Due Diligence",
+        "description": "Our experienced team navigates the French property acquisition process on your behalf, ensuring favorable terms, comprehensive property inspections, and complete transparency throughout.",
+        "icon": "shield-check"
+      },
+      {
+        "title": "Seamless End-to-End Service",
+        "description": "From initial consultation through property handover and beyond, we coordinate every aspect including legal representation, notaire liaison, property surveys, and relocation support.",
+        "icon": "concierge"
+      }
+    ]
+  },
+
+  "process": {
+    "heading": "Our Bespoke Property Search Process",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Private Consultation",
+        "description": "We begin with an in-depth consultation to understand your property requirements, lifestyle aspirations, timeline, and budget. Whether you seek a permanent residence, vacation retreat, or investment property, we create a detailed brief that guides our search.",
+        "icon": "consultation",
+        "timeline": "1-2 hours"
+      },
+      {
+        "step": 2,
+        "title": "Curated Property Selection",
+        "description": "Leveraging our extensive network and market knowledge, we identify properties matching your criteria. You'll receive a carefully curated selection with detailed information, professional photography, and our expert assessment of each property's unique attributes and value proposition.",
+        "icon": "search",
+        "timeline": "1-4 weeks"
+      },
+      {
+        "step": 3,
+        "title": "Personalized Property Tours",
+        "description": "We arrange private viewings of your shortlisted properties, providing insights into each home's history, neighborhood character, and potential. Our local expertise highlights aspects you might otherwise miss, from school quality to upcoming area developments.",
+        "icon": "tour",
+        "timeline": "1-3 days"
+      },
+      {
+        "step": 4,
+        "title": "Negotiation & Offer",
+        "description": "Once you've found your ideal property, we skillfully negotiate on your behalf to secure favorable terms. Our market expertise and relationships often result in better pricing and conditions than buyers could achieve independently.",
+        "icon": "handshake",
+        "timeline": "1-2 weeks"
+      },
+      {
+        "step": 5,
+        "title": "Due Diligence & Legal Process",
+        "description": "We coordinate comprehensive property surveys, legal reviews, and all necessary checks. Our network includes trusted notaires, surveyors, and legal advisors who ensure your acquisition proceeds smoothly and securely.",
+        "icon": "document-check",
+        "timeline": "2-3 months"
+      },
+      {
+        "step": 6,
+        "title": "Completion & Beyond",
+        "description": "After successful completion, our relationship continues. We assist with property setup, introduce you to our concierge and property management services, and remain your trusted advisor for all future property needs in the region.",
+        "icon": "celebration",
+        "timeline": "Ongoing"
+      }
+    ]
+  },
+
+  "expertise": {
+    "heading": "Trusted Expertise in Valbonne Real Estate",
+    "qualifications": [
+      "Registered French Real Estate Agents",
+      "Members of FNAIM (Fédération Nationale de l'Immobilier)",
+      "International Property Specialists",
+      "Multilingual Team (English, French, Italian, German)"
+    ],
+    "yearsExperience": "15+ years in French Riviera luxury real estate",
+    "propertiesSold": "200+ luxury properties successfully transacted",
+    "clientSatisfaction": "98% client satisfaction rating"
+  },
+
+  "locationInsights": {
+    "heading": "Why Valbonne Captivates Discerning Buyers",
+    "description": "Valbonne offers a rare combination of authentic Provençal village life and proximity to the French Riviera's coastal attractions. The medieval village center, with its 16th-century arcaded square and artisan boutiques, creates a timeless ambiance that draws art lovers and those seeking genuine French culture.\n\nThe surrounding area features some of the Riviera's most prestigious golf estates, including Terre Blanche Resort and Royal Mougins Golf Resort, attracting international buyers seeking world-class amenities. Technology professionals are drawn by proximity to Sophia Antipolis, Europe's largest technology park, while families appreciate excellent international schools and the safe, family-friendly environment.\n\nValbonne properties range from restored village houses with original features to contemporary villas on expansive estates. The area maintains strict building regulations preserving its character while allowing modern luxury. With Nice Côte d'Azur Airport just 25 minutes away and Cannes 20 minutes, Valbonne provides the perfect balance of tranquility and connectivity.",
+    "highlights": [
+      "Authentic medieval village center with vibrant weekly market",
+      "World-class golf courses including Terre Blanche and Royal Mougins",
+      "Proximity to Sophia Antipolis technology park",
+      "Excellent international schools (Mougins School, International School of Nice)",
+      "20 minutes to Cannes beaches, 25 minutes to Nice Airport",
+      "Protected countryside with strict building regulations",
+      "Thriving expat community alongside local French families",
+      "Michelin-starred dining and gourmet restaurants"
+    ],
+    "averagePropertyPrices": "€800,000 - €15,000,000+ depending on location and property type",
+    "marketTrends": "Steady appreciation with strong demand from international buyers, particularly from UK, US, and Northern Europe"
+  },
+
+  "testimonials": [
+    {
+      "quote": "Azure & Stone's knowledge of Valbonne was extraordinary. They showed us properties we would never have found ourselves and guided us through the French buying process with patience and expertise. We're now happily settled in our dream villa.",
+      "author": "James & Sarah M.",
+      "location": "London, UK",
+      "service": "Property Search & Acquisition",
+      "rating": 5
+    },
+    {
+      "quote": "The team's access to off-market properties was invaluable. They found us a stunning bastide in a prestigious golf estate that wasn't even listed. Their negotiation skills saved us considerably on the asking price.",
+      "author": "Michael R.",
+      "location": "Geneva, Switzerland",
+      "service": "Property Search & Acquisition",
+      "rating": 5
+    },
+    {
+      "quote": "From our first consultation to receiving the keys, the service was impeccable. They understood exactly what we wanted and only showed properties that matched our criteria. The follow-up support has been exceptional.",
+      "author": "Anonymous Client",
+      "location": "Paris, France",
+      "service": "Property Search & Acquisition",
+      "rating": 5
+    }
+  ],
+
+  "faq": {
+    "heading": "Frequently Asked Questions About Property Search in Valbonne",
+    "questions": [
+      {
+        "question": "How long does it typically take to find and purchase a property in Valbonne?",
+        "answer": "The timeline varies based on your specific requirements and market conditions. Our property search typically takes 2-8 weeks to identify suitable options, followed by viewings. Once you've found your ideal property, the French legal process (compromis de vente to completion) takes approximately 2-3 months. We work efficiently while ensuring you have time to make informed decisions. Some clients find their perfect property within weeks, while others prefer to search over several months or even years until the right opportunity appears."
+      },
+      {
+        "question": "Can you help non-French residents purchase property in Valbonne?",
+        "answer": "Absolutely. We specialize in assisting international buyers from around the world. There are no restrictions on foreign nationals purchasing French property, and we guide you through every aspect of the process. Our team manages complexities including currency exchange, French legal requirements, tax considerations, and ongoing property management. We work with trusted notaires, banks, and legal advisors experienced in international transactions, ensuring a smooth acquisition process regardless of your residence."
+      },
+      {
+        "question": "What types of properties are available in Valbonne?",
+        "answer": "Valbonne offers remarkable diversity. In the medieval village center, you'll find charming stone houses and village apartments with original features and character. The surrounding countryside features Provençal bastides, contemporary villas, and luxury estates, many within prestigious golf domains like Terre Blanche or Royal Mougins. Properties range from compact village pied-à-terres to expansive estates with multiple hectares. We have access to properties at various price points, from €500,000 village apartments to €20 million+ luxury estates."
+      },
+      {
+        "question": "Do you only show properties you have listed?",
+        "answer": "No. While we have our own exclusive listings, our property search service encompasses the entire Valbonne market. We collaborate with other agencies and have direct relationships with property owners, giving you access to all available opportunities including off-market properties. Our commitment is to finding your perfect property, regardless of who has listed it. This independent approach ensures you see every option that matches your criteria."
+      },
+      {
+        "question": "What are the costs associated with purchasing property in France?",
+        "answer": "Beyond the purchase price, budget for notaire fees and taxes (typically 7-8% for resale properties, 2-3% for new construction), legal fees if using an independent avocat, property survey costs, and potential agency fees (usually paid by the seller in France). If financing, there are mortgage arrangement fees. We provide detailed cost breakdowns during our consultation, ensuring you understand the complete financial commitment. Our relationships with service providers often result in competitive rates for our clients."
+      },
+      {
+        "question": "Can you assist with property management after purchase?",
+        "answer": "Yes. Many of our clients don't reside in Valbonne year-round and require property management services. We offer comprehensive estate management including maintenance, security, gardening, pool care, and rental management if you wish to generate income when not in residence. Our concierge services can also assist with everything from utility setup to interior design. We remain your trusted partner long after the purchase completes."
+      }
+    ]
+  },
+
+  "relatedServices": [
+    {
+      "serviceName": "Off-Market Properties",
+      "serviceSlug": "off-market-properties",
+      "shortDescription": "Exclusive access to Valbonne's most prestigious properties before they reach the public market"
+    },
+    {
+      "serviceName": "Relocation Services",
+      "serviceSlug": "relocation-services",
+      "shortDescription": "Comprehensive support for your move to Valbonne, from property search to complete settlement"
+    },
+    {
+      "serviceName": "Property Management",
+      "serviceSlug": "property-management",
+      "shortDescription": "Expert estate management ensuring your Valbonne property is maintained to the highest standards"
+    }
+  ],
+
+  "gallery": {
+    "heading": "Valbonne Property Portfolio",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1763225790807-04d525dbbbca?ixlib=rb-4.0.3&w=1920&q=80",
+        "alt": "Luxury villa in Valbonne with pool and gardens",
+        "caption": "Contemporary villa in prestigious Valbonne golf estate",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1757264119016-7e6b568b810d?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Modern white villa with swimming pool",
+        "caption": "Modern Provençal architecture in Valbonne",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1763226950354-b04f6101acd1?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Grand mansion with lush gardens",
+        "caption": "Traditional Provençal bastide with modern amenities",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1757439402375-2f2a4ab0dc75?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Luxury pool and patio at night",
+        "caption": "Evening ambiance in Valbonne luxury living",
+        "category": "lifestyle"
+      }
+    ]
+  },
+
+  "callToAction": {
+    "heading": "Begin Your Valbonne Property Search Today",
+    "description": "Discover exceptional properties in one of the French Riviera's most desirable locations. Schedule a private consultation with our Valbonne specialists to explore how we can help you find your perfect home.",
+    "ctaPrimary": "Schedule Private Consultation",
+    "ctaSecondary": "Download Valbonne Market Guide",
+    "contactInfo": {
+      "phone": "+33 (0)4 93 XX XX XX",
+      "email": "valbonne@azureandstone.com",
+      "officeAddress": "Valbonne Village, French Riviera",
+      "availability": "Monday - Saturday, 9:00 - 18:00 CET"
+    }
+  },
+
+  "metadata": {
+    "typicalTimeline": "2-6 months from initial consultation to completion",
+    "pricingInfo": "Our property search service is complimentary when you purchase through Azure & Stone. Commission paid by the seller as per French market practice.",
+    "serviceArea": "Valbonne, Mougins, Opio, Roquefort-les-Pins, and surrounding areas",
+    "availability": "Available Monday-Saturday with evening and weekend appointments by arrangement",
+    "emergencyAvailable": false,
+    "languagesSpoken": ["English", "French", "Italian", "German", "Russian"],
+    "targetClient": "International buyers seeking primary residence, vacation home, or investment property in Valbonne"
+  }
+}

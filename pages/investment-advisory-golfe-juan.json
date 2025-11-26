@@ -1,0 +1,222 @@
+{
+  "id": "investment-advisory-golfe-juan",
+  "service": "Investment Advisory",
+  "serviceSlug": "investment-advisory",
+  "location": "Golfe-Juan",
+  "locationSlug": "golfe-juan",
+  "serviceNiche": "Luxury Real Estate",
+  "businessName": "Azure & Stone",
+  "seo": {
+    "pageTitle": "Investment Advisory Golfe-Juan | Azure & Stone",
+    "metaDescription": "Strategic property investment guidance in Golfe-Juan. Sandy beaches Napoleon landing site with 6-8% appreciation. Expert French Riviera returns.",
+    "keywords": [
+      "property investment",
+      "Golfe-Juan real estate",
+      "investment advisory"
+    ],
+    "localKeywords": [
+      "invest Golfe-Juan",
+      "Golfe-Juan property",
+      "Golfe-Juan returns"
+    ],
+    "ogImage": "https://images.unsplash.com/photo-1757264119016-7e6b568b810d?ixlib=rb-4.0.3&w=1920&q=80"
+  },
+  "hero": {
+    "headline": "Investment Opportunities in Golfe-Juan",
+    "subheadline": "Sandy beaches Napoleon landing site - strategic guidance maximizing returns",
+    "backgroundImage": {
+      "url": "https://images.unsplash.com/photo-1757439402101-55d1da381e70?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Golfe-Juan investment property",
+      "caption": "Golfe-Juan investment opportunities"
+    },
+    "ctaPrimary": "Schedule Consultation",
+    "ctaSecondary": "Request Analysis"
+  },
+  "introduction": {
+    "heading": "Golfe-Juan Investment Advisory",
+    "description": "Golfe-Juan offers compelling investment opportunities within the French Riviera luxury market, combining sandy beaches napoleon landing site with 6-8% annual appreciation and Beach seekers €5,000-€18,000/week rental potential.\n\nAzure & Stone's specialized investment advisory provides comprehensive market analysis and strategic guidance ensuring optimal risk-adjusted returns. Our local expertise identifies opportunities aligned with your investment objectives.",
+    "shortDescription": "Expert investment advisory for Golfe-Juan properties delivering strategic guidance and market intelligence."
+  },
+  "benefits": {
+    "heading": "Investment Benefits",
+    "benefitsList": [
+      {
+        "title": "Sandy Beaches Napoleon Landing Site",
+        "description": "Properties benefit from 6-8% appreciation with sandy beaches napoleon landing site driving sustained demand.",
+        "icon": "chart-up"
+      },
+      {
+        "title": "Rental Income",
+        "description": "Beach seekers €5,000-€18,000/week providing income alongside appreciation.",
+        "icon": "currency"
+      },
+      {
+        "title": "Market Intelligence",
+        "description": "Proprietary market data and analysis for informed decisions.",
+        "icon": "analytics"
+      },
+      {
+        "title": "Risk Management",
+        "description": "Comprehensive due diligence and financial modeling.",
+        "icon": "shield"
+      },
+      {
+        "title": "Full Support",
+        "description": "End-to-end guidance from analysis to management.",
+        "icon": "support"
+      }
+    ]
+  },
+  "process": {
+    "heading": "Investment Process",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Strategy",
+        "description": "Develop investment strategy for Golfe-Juan",
+        "icon": "target",
+        "timeline": "Initial"
+      },
+      {
+        "step": 2,
+        "title": "Identification",
+        "description": "Identify properties matching criteria",
+        "icon": "search",
+        "timeline": "1-3 weeks"
+      },
+      {
+        "step": 3,
+        "title": "Analysis",
+        "description": "Financial modeling and projections",
+        "icon": "calculator",
+        "timeline": "Analysis"
+      },
+      {
+        "step": 4,
+        "title": "Due Diligence",
+        "description": "Property inspections and verification",
+        "icon": "check",
+        "timeline": "3-4 weeks"
+      },
+      {
+        "step": 5,
+        "title": "Acquisition",
+        "description": "Negotiation and purchase",
+        "icon": "key",
+        "timeline": "2-3 months"
+      },
+      {
+        "step": 6,
+        "title": "Management",
+        "description": "Ongoing optimization",
+        "icon": "chart",
+        "timeline": "Ongoing"
+      }
+    ]
+  },
+  "expertise": {
+    "heading": "Expertise",
+    "qualifications": [
+      "Golfe-Juan Specialists",
+      "15+ Years Experience",
+      "FNAIM Certified"
+    ],
+    "yearsExperience": "15+ years",
+    "clientSatisfaction": "95%"
+  },
+  "locationInsights": {
+    "heading": "Market Analysis",
+    "description": "Golfe-Juan presents investment fundamentals with 6-8% appreciation, €1.5M - €7M positioning, and beach seekers €5,000-€18,000/week demand.",
+    "highlights": [
+      "Appreciation: 6-8%",
+      "Range: €1.5M - €7M",
+      "Rentals: Beach seekers €5,000-€18,000/week"
+    ],
+    "averagePropertyPrices": "€1.5M - €7M",
+    "marketTrends": "6-8% appreciation; steady demand"
+  },
+  "testimonials": [
+    {
+      "quote": "Excellent Golfe-Juan investment guidance. Property exceeded projections.",
+      "author": "Anonymous",
+      "location": "International",
+      "service": "Investment Advisory",
+      "rating": 5
+    }
+  ],
+  "faq": {
+    "heading": "FAQ",
+    "questions": [
+      {
+        "question": "What returns can I expect?",
+        "answer": "Golfe-Juan typically delivers 7-12% total returns combining 6-8% appreciation and beach seekers €5,000-€18,000/week rental income."
+      },
+      {
+        "question": "What are the risks?",
+        "answer": "Key risks include market timing, property selection, and management quality. Our due diligence mitigates these."
+      },
+      {
+        "question": "How do you find opportunities?",
+        "answer": "We track Golfe-Juan transactions, analyze trends, and leverage relationships for early access."
+      }
+    ]
+  },
+  "relatedServices": [
+    {
+      "serviceName": "Property Search",
+      "serviceSlug": "property-search",
+      "shortDescription": "Find your Golfe-Juan investment"
+    },
+    {
+      "serviceName": "Property Management",
+      "serviceSlug": "property-management",
+      "shortDescription": "Maximize returns"
+    },
+    {
+      "serviceName": "Property Valuation",
+      "serviceSlug": "property-valuation",
+      "shortDescription": "Accurate valuations"
+    }
+  ],
+  "gallery": {
+    "heading": "Properties",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1757264119016-7e6b568b810d?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Golfe-Juan property",
+        "caption": "Investment opportunity",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1757439402101-55d1da381e70?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Luxury villa",
+        "caption": "Premium amenities",
+        "category": "property"
+      }
+    ]
+  },
+  "callToAction": {
+    "heading": "Invest in Golfe-Juan",
+    "description": "Discover Golfe-Juan opportunities. Schedule consultation.",
+    "ctaPrimary": "Schedule Meeting",
+    "ctaSecondary": "Request Data",
+    "contactInfo": {
+      "phone": "+33 (0)4 93 XX XX XX",
+      "email": "investment@azureandstone.fr",
+      "officeAddress": "French Riviera",
+      "availability": "Monday-Friday 9:00-18:00"
+    }
+  },
+  "metadata": {
+    "typicalTimeline": "2-6 months",
+    "pricingInfo": "Advisory included",
+    "serviceArea": "Golfe-Juan and French Riviera",
+    "availability": "Monday-Friday",
+    "emergencyAvailable": false,
+    "languagesSpoken": [
+      "English",
+      "French"
+    ],
+    "targetClient": "Golfe-Juan investors"
+  }
+}

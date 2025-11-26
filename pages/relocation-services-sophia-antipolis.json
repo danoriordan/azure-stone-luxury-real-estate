@@ -1,0 +1,295 @@
+{
+  "id": "relocation-services-sophia-antipolis",
+  "service": "Relocation Services",
+  "serviceSlug": "relocation-services",
+  "location": "Sophia Antipolis",
+  "locationSlug": "sophia-antipolis",
+  "serviceNiche": "Luxury Real Estate",
+  "businessName": "Azure & Stone",
+  "seo": {
+    "pageTitle": "Relocation Services Sophia Antipolis | Expert Assistance | Azure & Stone",
+    "metaDescription": "Seamless relocation to Sophia Antipolis on the French Riviera. Property finding, international schools, expat community, complete settlement support.",
+    "keywords": [
+      "relocation services",
+      "move to Sophia Antipolis",
+      "French Riviera relocation",
+      "expat services"
+    ],
+    "localKeywords": [
+      "relocating to Sophia Antipolis",
+      "moving to Sophia Antipolis",
+      "Sophia Antipolis expat",
+      "Sophia Antipolis property"
+    ],
+    "ogImage": "https://images.unsplash.com/photo-1587579785043-eccb9f70391d?ixlib=rb-4.0.3&w=1200&q=80",
+    "schema": "Service"
+  },
+  "hero": {
+    "headline": "Seamless Relocation to Sophia Antipolis",
+    "subheadline": "White-glove assistance for your move to the French Riviera",
+    "backgroundImage": {
+      "url": "https://images.unsplash.com/photo-1587579785043-eccb9f70391d?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Beautiful Sophia Antipolis on the French Riviera",
+      "caption": "Sophia Antipolis - Your new home on the Côte d'Azur"
+    },
+    "ctaPrimary": "Schedule Relocation Consultation",
+    "ctaSecondary": "Download Sophia Antipolis Guide"
+  },
+  "introduction": {
+    "heading": "Your Trusted Partner for Relocating to Sophia Antipolis",
+    "description": "Relocating to Sophia Antipolis on the French Riviera represents an exciting new chapter. Europe's first technology park with international companies, modern residential areas, and innovation hub. Azure & Stone's comprehensive relocation services ensure your transition is seamless, stress-free, and perfectly tailored to your family's needs.\n\nOur relocation specialists understand the specific needs of international executives, entrepreneurs, and families moving to this beautiful area. From finding the perfect home to enrolling children in excellent international schools, we handle every detail of your move with expertise and care.\n\nOur white-glove approach begins before you arrive and continues long after you've settled, ensuring you feel at home in Sophia Antipolis from day one. With deep local connections and years of experience assisting international families, we transform what could be an overwhelming process into an exciting journey to your new French Riviera lifestyle.",
+    "shortDescription": "Expert relocation services for Sophia Antipolis, offering complete support from property finding to school enrollment and local integration for international families."
+  },
+  "benefits": {
+    "heading": "Why Choose Azure & Stone for Your Sophia Antipolis Relocation",
+    "benefitsList": [
+      {
+        "title": "Complete Property Finding",
+        "description": "We identify the perfect home for your family in Sophia Antipolis, handling all aspects of acquisition or rental.",
+        "icon": "home"
+      },
+      {
+        "title": "School Placement",
+        "description": "Guidance through French Riviera international schools including Mougins School and ISN.",
+        "icon": "school"
+      },
+      {
+        "title": "Administrative Support",
+        "description": "We coordinate visas, residency permits, social security, and all official documentation.",
+        "icon": "document"
+      },
+      {
+        "title": "Expat Community Integration",
+        "description": "We connect you with the international community in Sophia Antipolis and surrounding areas.",
+        "icon": "community"
+      },
+      {
+        "title": "Lifestyle Coordination",
+        "description": "From utilities to healthcare providers and recreation, we coordinate daily life essentials.",
+        "icon": "concierge"
+      },
+      {
+        "title": "Ongoing Support",
+        "description": "Our relationship continues after move-in for your long-term success in Sophia Antipolis.",
+        "icon": "support"
+      }
+    ]
+  },
+  "process": {
+    "heading": "Our Relocation Process",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Initial Consultation",
+        "description": "Understanding your needs and creating a customized plan for Sophia Antipolis.",
+        "icon": "consultation",
+        "timeline": "Pre-move"
+      },
+      {
+        "step": 2,
+        "title": "Property Search",
+        "description": "Identifying suitable properties with viewings and negotiation support.",
+        "icon": "search",
+        "timeline": "2-6 months before"
+      },
+      {
+        "step": 3,
+        "title": "School Enrollment",
+        "description": "Comprehensive school guidance and enrollment support.",
+        "icon": "school",
+        "timeline": "3-6 months before"
+      },
+      {
+        "step": 4,
+        "title": "Immigration",
+        "description": "Managing visa applications and residency documentation.",
+        "icon": "legal",
+        "timeline": "3-6 months before"
+      },
+      {
+        "step": 5,
+        "title": "Pre-Arrival Prep",
+        "description": "Property preparation, utilities, and move-in coordination.",
+        "icon": "checklist",
+        "timeline": "1-2 months before"
+      },
+      {
+        "step": 6,
+        "title": "Arrival Support",
+        "description": "Comprehensive Sophia Antipolis orientation and essential services setup.",
+        "icon": "welcome",
+        "timeline": "First month"
+      },
+      {
+        "step": 7,
+        "title": "Integration",
+        "description": "Community introductions, activities, and ongoing support.",
+        "icon": "community",
+        "timeline": "Ongoing"
+      }
+    ]
+  },
+  "expertise": {
+    "heading": "Relocation Expertise",
+    "qualifications": [
+      "International Relocation Specialists",
+      "Service Provider Network",
+      "Multilingual Team",
+      "French Property Professionals"
+    ],
+    "yearsExperience": "15+ years French Riviera relocations",
+    "clientSatisfaction": "98% satisfaction rating"
+  },
+  "locationInsights": {
+    "heading": "Why Sophia Antipolis Attracts International Families",
+    "description": "Europe's first technology park with international companies, modern residential areas, and innovation hub. The area offers exceptional quality of life with Mediterranean climate, proximity to Nice Airport, excellent infrastructure, and welcoming community.\n\nSophia Antipolis provides authentic French Riviera lifestyle with modern amenities. With outstanding healthcare, excellent schools nearby, safe environment, and year-round sunshine, it offers an exceptional living environment.",
+    "highlights": [
+      "Sophia Antipolis setting",
+      "International schools nearby",
+      "Expat community",
+      "Mediterranean climate",
+      "Nice Airport access",
+      "Safe environment",
+      "Quality healthcare",
+      "Cultural activities",
+      "Beach/mountain access",
+      "Quality of life"
+    ],
+    "averagePropertyPrices": "Varies by property type; guidance during consultation",
+    "marketTrends": "Consistent international demand"
+  },
+  "testimonials": [
+    {
+      "quote": "Azure & Stone made our Sophia Antipolis relocation seamless.",
+      "author": "International Family",
+      "location": "London → Sophia Antipolis",
+      "service": "Family Relocation",
+      "rating": 5
+    },
+    {
+      "quote": "Outstanding expertise and professional service.",
+      "author": "Executive",
+      "location": "Geneva → Sophia Antipolis",
+      "service": "Executive Relocation",
+      "rating": 5
+    },
+    {
+      "quote": "Invaluable ongoing support for our family.",
+      "author": "Expat Family",
+      "location": "NY → Sophia Antipolis",
+      "service": "Relocation",
+      "rating": 5
+    }
+  ],
+  "faq": {
+    "heading": "Relocation FAQ",
+    "questions": [
+      {
+        "question": "Relocation timeline?",
+        "answer": "4-6 months recommended for complete planning."
+      },
+      {
+        "question": "Available schools?",
+        "answer": "Mougins School, ISN, and French international sections."
+      },
+      {
+        "question": "Expat community?",
+        "answer": "Large active international communities throughout French Riviera."
+      },
+      {
+        "question": "French required?",
+        "answer": "Not initially, though learning French helps integration."
+      },
+      {
+        "question": "Healthcare?",
+        "answer": "Excellent healthcare with English-speaking doctors."
+      },
+      {
+        "question": "Pricing?",
+        "answer": "Tailored packages with transparent pricing."
+      },
+      {
+        "question": "Temporary housing?",
+        "answer": "Yes, we arrange short-term rentals."
+      },
+      {
+        "question": "Ongoing support?",
+        "answer": "Lifestyle concierge and local partnership."
+      }
+    ]
+  },
+  "relatedServices": [
+    {
+      "serviceName": "Property Search",
+      "serviceSlug": "property-search",
+      "shortDescription": "Find your home in Sophia Antipolis"
+    },
+    {
+      "serviceName": "Luxury Rentals",
+      "serviceSlug": "luxury-rentals",
+      "shortDescription": "Rental properties"
+    },
+    {
+      "serviceName": "Lifestyle Concierge",
+      "serviceSlug": "lifestyle-concierge",
+      "shortDescription": "Ongoing support"
+    }
+  ],
+  "gallery": {
+    "heading": "Life in Sophia Antipolis",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1587579785043-eccb9f70391d?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Sophia Antipolis",
+        "caption": "Sophia Antipolis",
+        "category": "location"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1604948559069-3287d5c5a6e5?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Lifestyle",
+        "caption": "Mediterranean lifestyle",
+        "category": "lifestyle"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Property",
+        "caption": "Exceptional properties",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Schools",
+        "caption": "Excellent schools",
+        "category": "lifestyle"
+      }
+    ]
+  },
+  "callToAction": {
+    "heading": "Begin Your Sophia Antipolis Relocation",
+    "description": "Let Azure & Stone guide your move to Sophia Antipolis. Schedule consultation today.",
+    "ctaPrimary": "Schedule Consultation",
+    "ctaSecondary": "Download Guide",
+    "contactInfo": {
+      "phone": "+33 (0)4 93 XX XX XX",
+      "email": "relocation@azurestone.fr",
+      "officeAddress": "Sophia Antipolis, French Riviera",
+      "availability": "Monday - Friday, 9:00 - 18:00 CET"
+    }
+  },
+  "metadata": {
+    "typicalTimeline": "4-6 months",
+    "pricingInfo": "Customized packages. Complimentary consultation.",
+    "serviceArea": "Sophia Antipolis and surrounding areas",
+    "availability": "Monday-Friday, flexible scheduling",
+    "emergencyAvailable": true,
+    "languagesSpoken": [
+      "English",
+      "French",
+      "Italian",
+      "German",
+      "Russian",
+      "Spanish"
+    ],
+    "targetClient": "International families relocating to Sophia Antipolis"
+  }
+}

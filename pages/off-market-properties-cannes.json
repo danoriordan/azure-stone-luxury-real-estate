@@ -1,0 +1,274 @@
+{
+  "id": "off-market-properties-cannes",
+  "service": "Off-Market Properties",
+  "serviceSlug": "off-market-properties",
+  "location": "Cannes",
+  "locationSlug": "cannes",
+  "serviceNiche": "Luxury Real Estate",
+  "businessName": "Azure & Stone",
+
+  "seo": {
+    "pageTitle": "Off-Market Properties in Cannes | Exclusive La Croisette Estates | Azure & Stone",
+    "metaDescription": "Exclusive access to unlisted luxury properties in Cannes. Private La Croisette apartments, Californie estates, and Super Cannes villas never publicly listed.",
+    "keywords": ["off-market Cannes", "exclusive Croisette properties", "private Cannes estates", "unlisted luxury apartments", "Californie villas"],
+    "localKeywords": ["off-market Cannes properties", "exclusive La Croisette real estate", "private Californie estates", "unlisted Super Cannes villas", "Cannes hidden properties"],
+    "ogImage": "https://images.unsplash.com/photo-1723124786899-5d754e524523",
+    "schema": "Service"
+  },
+
+  "hero": {
+    "headline": "Exclusive Off-Market Properties in Cannes",
+    "subheadline": "Access La Croisette penthouses, Californie estates, and Super Cannes villas never publicly listed",
+    "backgroundImage": {
+      "url": "https://images.unsplash.com/photo-1723124786899-5d754e524523",
+      "alt": "Luxury white estate in Cannes with palm trees",
+      "caption": "Exclusive off-market estate in prestigious Cannes"
+    },
+    "ctaPrimary": "Request Exclusive Access",
+    "ctaSecondary": "Schedule Private Consultation"
+  },
+
+  "introduction": {
+    "heading": "Access Cannes' Most Prestigious Unlisted Properties",
+    "description": "Cannes represents the pinnacle of French Riviera glamour, attracting international celebrities, business leaders, and discerning buyers who demand the finest addresses on the Côte d'Azur. The city's most exceptional properties - La Croisette penthouses with panoramic sea views, Belle Époque mansions in La Californie, and contemporary villas in Super Cannes - rarely reach the public market.\n\nAzure & Stone's established presence in Cannes' luxury property market provides qualified buyers with exclusive access to extraordinary unlisted opportunities. Through decades of relationships with property owners, estate managers, celebrity representatives, and industry connections, we unlock properties available only through private channels. From Film Festival period pied-à-terres to year-round family estates, from historic mansions with provenance to ultra-modern architectural statements - these represent Cannes at its most exclusive.\n\nOur off-market service in Cannes connects ultra-high-net-worth buyers with opportunities invisible to the public market. Whether you seek a Croisette apartment steps from the Palais des Festivals, a hillside villa with breathtaking Mediterranean views, or a Belle Époque mansion with gardens and privacy, our discreet network provides access others cannot match.",
+    "shortDescription": "Exclusive access to unlisted luxury properties in Cannes. La Croisette penthouses, Californie estates, and Super Cannes villas available only privately."
+  },
+
+  "benefits": {
+    "heading": "The Advantage of Off-Market Access in Cannes",
+    "benefitsList": [
+      {
+        "title": "La Croisette & Film Festival Properties",
+        "description": "Properties along the iconic Croisette boulevard and in prime Film Festival locations are extraordinarily scarce. When these rare opportunities arise, owners demand absolute discretion. Our relationships provide first access to properties that will never appear publicly.",
+        "icon": "building-columns"
+      },
+      {
+        "title": "Californie & Super Cannes Estates",
+        "description": "These exclusive hillside neighborhoods house Cannes' most prestigious addresses. Property owners are high-profile individuals who require complete privacy. We have established trust within these communities, unlocking exceptional estates unavailable through conventional channels.",
+        "icon": "mountain-sun"
+      },
+      {
+        "title": "First Knowledge Before Public Market",
+        "description": "Learn about exceptional Cannes properties weeks or months before they might reach public listings - if they ever do. Many of Cannes' finest addresses are sold exclusively off-market, never appearing on portals or in agency windows.",
+        "icon": "clock-rotate-left"
+      },
+      {
+        "title": "Minimal Market Competition",
+        "description": "Without public exposure attracting dozens of buyers, you face limited competition. This superior positioning often results in more favorable pricing and terms than competitive public market scenarios.",
+        "icon": "users-slash"
+      },
+      {
+        "title": "Absolute Transaction Privacy",
+        "description": "For high-profile buyers and sellers in Cannes' celebrity-filled market, complete confidentiality protects identity, financial information, and personal circumstances from media attention and public knowledge.",
+        "icon": "user-secret"
+      },
+      {
+        "title": "Access to Motivated Sellers",
+        "description": "Many Cannes property owners would sell for the right offer and buyer but prefer avoiding public marketing. Our relationships and market intelligence identify these hidden opportunities representing Cannes' most exceptional properties.",
+        "icon": "handshake-simple"
+      }
+    ]
+  },
+
+  "process": {
+    "heading": "Our Confidential Off-Market Process in Cannes",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Private Buyer Consultation",
+        "description": "We begin with a confidential consultation to understand your Cannes requirements: preferred neighborhoods (Croisette, Californie, Super Cannes, Croix des Gardes), property type, views, budget parameters, and timeline. This establishes the foundation for our exclusive search.",
+        "icon": "comments-dollar",
+        "timeline": "90-minute confidential meeting"
+      },
+      {
+        "step": 2,
+        "title": "Elite Network Activation",
+        "description": "Leveraging relationships throughout Cannes' luxury property ecosystem - concierge services, estate managers, notaires, property owners, and fellow luxury specialists - we discreetly inquire about unlisted properties matching your profile.",
+        "icon": "sitemap",
+        "timeline": "Continuous intelligence gathering"
+      },
+      {
+        "step": 3,
+        "title": "Exclusive Property Presentation",
+        "description": "When suitable off-market opportunities emerge, you receive comprehensive details under strict confidentiality: property specifications, location intelligence, pricing expectations, seller circumstances, and our expert market assessment.",
+        "icon": "presentation-screen",
+        "timeline": "As opportunities arise"
+      },
+      {
+        "step": 4,
+        "title": "Private Viewing Arrangements",
+        "description": "For properties of interest, we coordinate discreet viewings at convenient times for all parties. These private tours occur without competing buyers, allowing unhurried exploration and confidential discussions.",
+        "icon": "door-open",
+        "timeline": "Flexibly scheduled"
+      },
+      {
+        "step": 5,
+        "title": "Confidential Negotiation",
+        "description": "We handle all negotiations with absolute discretion, leveraging our Cannes market expertise and seller relationships. Our goal is securing favorable terms while creating win-win outcomes that satisfy all parties.",
+        "icon": "scale-balanced",
+        "timeline": "2-4 weeks typically"
+      },
+      {
+        "step": 6,
+        "title": "Private Transaction Management",
+        "description": "From accepted offer through final completion, we coordinate the entire process with trusted legal and financial advisors experienced in high-value Cannes transactions, maintaining complete confidentiality throughout.",
+        "icon": "file-shield",
+        "timeline": "2-3 months"
+      }
+    ]
+  },
+
+  "expertise": {
+    "heading": "Why Azure & Stone for Off-Market Properties in Cannes",
+    "qualifications": [
+      "Established relationships throughout Cannes' luxury property market",
+      "Trusted connections in La Californie and Super Cannes communities",
+      "Network access to celebrity and high-profile property representatives",
+      "15+ years facilitating confidential Cannes transactions",
+      "Member of international luxury property networks"
+    ],
+    "yearsExperience": "Decades of combined experience in Cannes luxury real estate",
+    "propertiesSold": "70+ off-market Cannes properties successfully transacted",
+    "clientSatisfaction": "100% discretion maintained - impeccable confidentiality record"
+  },
+
+  "locationInsights": {
+    "heading": "Cannes' Exclusive Off-Market Property Landscape",
+    "description": "Cannes epitomizes French Riviera glamour, attracting international celebrities, film industry professionals, business leaders, and families seeking the ultimate Mediterranean lifestyle. The city's finest properties command premium pricing and extraordinary demand, making off-market access particularly valuable.\n\nOff-market opportunities in Cannes span diverse property types and prestigious neighborhoods: La Croisette penthouses with sea views and direct beach access; Belle Époque mansions in La Californie with gardens and historical provenance; contemporary villas in Super Cannes offering panoramic Mediterranean vistas; and properties in Croix des Gardes combining greenery with proximity to beaches. Each neighborhood attracts distinct buyer profiles, from Film Festival attendees to year-round residents.\n\nMany Cannes property owners are high-profile individuals for whom privacy is paramount. Film industry professionals, international business leaders, and celebrities require absolute discretion when selling. These off-market transactions often involve properties with exceptional features, prime locations, and sophisticated amenities that reflect Cannes' status as a world-class luxury destination. Properties may include features like private beach access, rooftop terraces, cinema rooms, wine cellars, and smart home technology.",
+    "highlights": [
+      "La Croisette waterfront penthouses and apartments",
+      "La Californie Belle Époque mansions and estates",
+      "Super Cannes contemporary villas with panoramic views",
+      "Croix des Gardes villas with gardens and sea views",
+      "Properties with Film Festival rental potential",
+      "Rare opportunities near Palais des Festivals"
+    ],
+    "averagePropertyPrices": "€4M - €25M+ for premium off-market Cannes properties",
+    "marketTrends": "Sustained demand from international buyers. Croisette properties command significant premiums. Off-market opportunities may offer 5-10% savings versus public market for motivated sellers."
+  },
+
+  "testimonials": [
+    {
+      "quote": "We required complete anonymity for our Cannes property acquisition, and Azure & Stone delivered perfectly. They presented an exceptional Californie estate that was never publicly listed. The discretion throughout was absolute - exactly what we needed.",
+      "author": "Anonymous International Client",
+      "location": "Dubai, UAE",
+      "service": "Off-Market Properties",
+      "rating": 5
+    },
+    {
+      "quote": "After searching for a Croisette apartment for two years without success, we engaged Azure & Stone's off-market service. Within a month, they found us a stunning penthouse with panoramic sea views. We would never have accessed this opportunity through conventional channels.",
+      "author": "Mr. & Mrs. L.",
+      "location": "London, UK",
+      "service": "Off-Market Properties",
+      "rating": 5
+    },
+    {
+      "quote": "The team's connections in Cannes are remarkable. They introduced us to a Super Cannes property owner considering selling but not yet committed to public listing. The transaction proceeded smoothly and privately - precisely what both parties wanted.",
+      "author": "The Chen Family",
+      "location": "Hong Kong",
+      "service": "Off-Market Properties",
+      "rating": 5
+    }
+  ],
+
+  "faq": {
+    "heading": "Cannes Off-Market Property Questions",
+    "questions": [
+      {
+        "question": "Why are Cannes properties sold off-market rather than publicly?",
+        "answer": "Cannes attracts high-profile residents including celebrities, film industry professionals, and business leaders who value privacy above all. Public listings expose personal information, property details, and financial circumstances to media attention and public scrutiny. Off-market sales protect seller identity and maintain security for occupied properties. Additionally, many Cannes owners are testing the market or would consider exceptional offers without committing to public marketing. The discretion and exclusivity of off-market transactions appeal to this sophisticated, privacy-conscious community."
+      },
+      {
+        "question": "How do off-market prices compare to public listings in Cannes?",
+        "answer": "Pricing varies based on property type, location, and seller motivation. Some off-market Cannes properties command premiums due to exceptional features, locations (especially Croisette), or buyer competition even in private channels. However, motivated sellers often accept 5-10% below comparable public listings to avoid marketing costs, public exposure, and extended sale timelines. The true value of off-market access lies in accessing unique properties unavailable through public channels: Croisette penthouses, Californie estates, and properties with features or provenance that rarely become available."
+      },
+      {
+        "question": "Can I still conduct full due diligence on off-market Cannes properties?",
+        "answer": "Absolutely. Off-market transactions include all standard checks and more: comprehensive property surveys, legal title verification, planning permission review, building regulation compliance, co-ownership (copropriété) documentation review, and structural assessments. We coordinate with trusted professionals experienced in high-value Cannes properties. You'll have complete information for informed decision-making. The difference is this occurs privately with all parties bound by confidentiality agreements, protecting your privacy throughout the process while ensuring thorough due diligence."
+      },
+      {
+        "question": "What types of off-market properties are available in Cannes?",
+        "answer": "Cannes off-market opportunities span diverse property types: La Croisette penthouses with sea views and beach access; Belle Époque mansions in La Californie with gardens and provenance; contemporary villas in Super Cannes with panoramic Mediterranean vistas; Croix des Gardes properties combining nature and proximity to beaches; and exceptional apartments near the Palais des Festivals with Film Festival rental potential. Common characteristics include prime locations, exceptional quality, sophisticated amenities, and often interesting history or celebrity provenance. Each represents something special that standard market searches cannot access."
+      },
+      {
+        "question": "How long does it take to find an off-market property in Cannes?",
+        "answer": "Timeline varies significantly based on your specific requirements and availability of suitable properties. Cannes has limited inventory, particularly in prime locations like the Croisette and Californie, making off-market access even more valuable. Some clients find suitable properties within weeks; others prefer waiting months or longer for the perfect opportunity. Unlike public market searches with visible availability, off-market opportunities emerge based on owner circumstances and our network intelligence. We maintain active searches, immediately alerting you when properties matching your criteria become available."
+      },
+      {
+        "question": "How is confidentiality maintained for high-profile buyers in Cannes?",
+        "answer": "Discretion is fundamental to our Cannes service given the high-profile nature of the market. We use non-disclosure agreements, communicate through secure encrypted channels, arrange viewings outside public hours or with closed security, and work only with trusted professionals bound by confidentiality. Your identity remains protected until you choose to reveal it. We can facilitate transactions through corporate structures or representatives if additional privacy is required. All documentation is handled privately, and transaction details remain confidential. We've facilitated numerous high-profile Cannes transactions without any privacy breaches - our reputation depends on absolute discretion."
+      }
+    ]
+  },
+
+  "relatedServices": [
+    {
+      "serviceName": "Property Search & Acquisition",
+      "serviceSlug": "property-search",
+      "shortDescription": "Comprehensive Cannes property search including public and exclusive off-market opportunities"
+    },
+    {
+      "serviceName": "Luxury Rentals",
+      "serviceSlug": "luxury-rentals",
+      "shortDescription": "Exclusive Cannes rental properties including Film Festival period accommodations"
+    },
+    {
+      "serviceName": "Property Management",
+      "serviceSlug": "property-management",
+      "shortDescription": "Comprehensive estate management for Cannes properties including security and rental optimization"
+    }
+  ],
+
+  "gallery": {
+    "heading": "Exclusive Cannes Properties",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1723124786899-5d754e524523",
+        "alt": "Luxury white estate in Cannes",
+        "caption": "Exclusive off-market estate in prestigious Cannes",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1763506425614-cdfee3349eff",
+        "alt": "Elegant room overlooking ocean in Cannes",
+        "caption": "Luxury Croisette apartment with Mediterranean views",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1739290644019-a4c8d5c7768e",
+        "alt": "Balcony with ocean view",
+        "caption": "Exclusive Cannes property with panoramic sea views",
+        "category": "lifestyle"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1707297153375-afd1313a80da",
+        "alt": "Cannes waterfront and luxury buildings",
+        "caption": "Prestigious waterfront properties in Cannes",
+        "category": "location"
+      }
+    ]
+  },
+
+  "callToAction": {
+    "heading": "Access Cannes' Hidden Luxury Property Market",
+    "description": "Discover exceptional off-market properties in Cannes' most prestigious neighborhoods. Schedule a confidential consultation to discuss your requirements and current exclusive opportunities.",
+    "ctaPrimary": "Request Confidential Access",
+    "ctaSecondary": "Register for Private Alerts",
+    "contactInfo": {
+      "phone": "+33 (0)4 93 XX XX XX",
+      "email": "confidential@azureandstone.com",
+      "officeAddress": "Cannes, French Riviera",
+      "availability": "By private appointment only"
+    }
+  },
+
+  "metadata": {
+    "typicalTimeline": "Ongoing search - exclusive opportunities emerge based on seller circumstances",
+    "pricingInfo": "Commission structure discussed during private consultation. Buyer representation available.",
+    "serviceArea": "Cannes including La Croisette, La Californie, Super Cannes, Croix des Gardes, and surrounding areas",
+    "availability": "Available for qualified buyers seeking properties €3.5M+",
+    "emergencyAvailable": false,
+    "languagesSpoken": ["English", "French", "Italian", "German", "Russian", "Spanish", "Arabic"],
+    "targetClient": "Ultra-high-net-worth individuals, celebrities, international executives seeking privacy and exclusivity in Cannes' premier luxury market"
+  }
+}

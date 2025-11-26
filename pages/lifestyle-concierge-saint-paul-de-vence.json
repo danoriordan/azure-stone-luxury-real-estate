@@ -1,0 +1,217 @@
+{
+  "id": "lifestyle-concierge-saint-paul-de-vence",
+  "service": "Lifestyle Concierge",
+  "serviceSlug": "lifestyle-concierge",
+  "location": "Saint-Paul-de-Vence",
+  "locationSlug": "saint-paul-de-vence",
+  "serviceNiche": "Luxury Real Estate",
+  "businessName": "Azure & Stone",
+  "seo": {
+    "pageTitle": "Lifestyle Concierge Saint-Paul-de-Vence | Bespoke Services",
+    "metaDescription": "Exclusive lifestyle concierge in Saint-Paul-de-Vence. legendary artists' village. Seamless luxury French Riviera living.",
+    "keywords": [
+      "lifestyle concierge",
+      "Saint-Paul-de-Vence",
+      "French Riviera services"
+    ],
+    "localKeywords": [
+      "concierge Saint-Paul-de-Vence",
+      "luxury services Saint-Paul-de-Vence"
+    ],
+    "ogImage": "https://images.unsplash.com/photo-1562281302-809108fd533c?ixlib=rb-4.0.3&w=1200&q=80",
+    "schema": "Service"
+  },
+  "hero": {
+    "headline": "Lifestyle Concierge Services in Saint-Paul-de-Vence",
+    "subheadline": "Discover legendary artists' village with expert concierge support",
+    "backgroundImage": {
+      "url": "https://images.unsplash.com/photo-1569263979104-865ab7cd8d13?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Saint-Paul-de-Vence luxury lifestyle",
+      "caption": "Experience Saint-Paul-de-Vence elegantly"
+    },
+    "ctaPrimary": "Explore Services",
+    "ctaSecondary": "Contact Team"
+  },
+  "introduction": {
+    "heading": "Elevate Your Saint-Paul-de-Vence Experience",
+    "description": "Saint-Paul-de-Vence is distinguished by Fondation Maeght, art galleries, Picasso legacy, offering a unique French Riviera lifestyle. Our concierge service provides seamless access to exceptional experiences, trusted local services, and exclusive opportunities that make living in or visiting Saint-Paul-de-Vence truly special.\n\nWhether you need restaurant reservations, household staff, property care coordination, or bespoke experiences—our multilingual team delivers personalized service with local expertise and international standards. We handle every detail so you can focus on enjoying all that Saint-Paul-de-Vence and the broader Riviera offer.\n\nPositioned 25km, Saint-Paul-de-Vence provides excellent access to coastal attractions while maintaining its character defined by legendary artists' village.",
+    "shortDescription": "Bespoke concierge services in Saint-Paul-de-Vence providing exclusive lifestyle support and seamless French Riviera experiences."
+  },
+  "benefits": {
+    "heading": "Concierge Services for Saint-Paul-de-Vence",
+    "benefitsList": [
+      {
+        "title": "Dining Reservations",
+        "description": "Secure tables at exceptional restaurants in Saint-Paul-de-Vence and throughout the French Riviera.",
+        "icon": "restaurant"
+      },
+      {
+        "title": "Yacht & Transportation",
+        "description": "Arrange private yachts, chauffeurs, helicopter transfers, and luxury vehicles.",
+        "icon": "yacht"
+      },
+      {
+        "title": "Household Services",
+        "description": "Connect with trusted chefs, housekeepers, gardeners, and maintenance professionals.",
+        "icon": "home"
+      },
+      {
+        "title": "Events & Culture",
+        "description": "Access to regional events, private gatherings, and cultural activities.",
+        "icon": "ticket"
+      },
+      {
+        "title": "Bespoke Experiences",
+        "description": "Golf, spa, wine tours, shopping, and personalized activities arranged seamlessly.",
+        "icon": "concierge-bell"
+      }
+    ]
+  },
+  "process": {
+    "heading": "Our Service Approach",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Consultation",
+        "description": "Understand your needs and preferences.",
+        "icon": "consultation",
+        "timeline": "Initial discussion"
+      },
+      {
+        "step": 2,
+        "title": "Planning",
+        "description": "Create tailored service strategy.",
+        "icon": "planning",
+        "timeline": "Customized"
+      },
+      {
+        "step": 3,
+        "title": "Execution",
+        "description": "Handle all arrangements professionally.",
+        "icon": "execution",
+        "timeline": "24-48 hours"
+      },
+      {
+        "step": 4,
+        "title": "Support",
+        "description": "Maintain ongoing service excellence.",
+        "icon": "support",
+        "timeline": "Continuous"
+      }
+    ]
+  },
+  "expertise": {
+    "heading": "Local Knowledge & Experience",
+    "qualifications": [
+      "French Riviera expertise",
+      "Multilingual team",
+      "Established network",
+      "Client-focused service"
+    ],
+    "yearsExperience": "10+ years serving discerning clients",
+    "clientSatisfaction": "98% satisfaction"
+  },
+  "locationInsights": {
+    "heading": "Saint-Paul-de-Vence's Unique Appeal",
+    "description": "Saint-Paul-de-Vence offers a distinctive lifestyle characterized by Fondation Maeght, art galleries, Picasso legacy. The area combines legendary artists' village, creating an authentic French Riviera experience. Located 25km, residents enjoy excellent regional access while appreciating local character.",
+    "highlights": [
+      "Fondation Maeght, art galleries, Picasso legacy",
+      "legendary artists' village",
+      "Riviera accessibility",
+      "Mediterranean lifestyle",
+      "Cultural richness"
+    ]
+  },
+  "testimonials": [
+    {
+      "quote": "Exceptional service in Saint-Paul-de-Vence. The team handles every request with professionalism and local expertise. Highly recommended.",
+      "author": "Client",
+      "location": "International",
+      "service": "Lifestyle Concierge",
+      "rating": 5
+    }
+  ],
+  "faq": {
+    "heading": "Service FAQs",
+    "questions": [
+      {
+        "question": "What can you arrange?",
+        "answer": "Restaurants, yachts, staff, events, transportation, golf, spa, tours, shopping—any service enhancing your Saint-Paul-de-Vence lifestyle."
+      },
+      {
+        "question": "Pricing structure?",
+        "answer": "Flexible: annual retainers, monthly packages, or per-request. Contact for personalized proposal."
+      },
+      {
+        "question": "Response time?",
+        "answer": "Simple requests: hours. Complex: 24-48 hours. Urgent needs prioritized."
+      },
+      {
+        "question": "Coverage area?",
+        "answer": "Saint-Paul-de-Vence and entire French Riviera including Cannes, Monaco, Nice, Antibes."
+      }
+    ]
+  },
+  "relatedServices": [
+    {
+      "serviceName": "Property Search",
+      "serviceSlug": "property-search",
+      "shortDescription": "Saint-Paul-de-Vence property search"
+    },
+    {
+      "serviceName": "Property Management",
+      "serviceSlug": "property-management",
+      "shortDescription": "Saint-Paul-de-Vence estate care"
+    }
+  ],
+  "gallery": {
+    "heading": "Lifestyle Services",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1569263979104-865ab7cd8d13?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Yacht",
+        "caption": "Maritime experiences",
+        "category": "lifestyle"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Dining",
+        "caption": "Fine dining access",
+        "category": "lifestyle"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1559329007-40df8a9345d8?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Restaurant",
+        "caption": "Culinary excellence",
+        "category": "lifestyle"
+      }
+    ]
+  },
+  "callToAction": {
+    "heading": "Experience Saint-Paul-de-Vence with Expert Support",
+    "description": "Contact our concierge team for seamless luxury living.",
+    "ctaPrimary": "Contact Concierge",
+    "ctaSecondary": "Learn More",
+    "contactInfo": {
+      "phone": "+33 (0)4 93 XX XX XX",
+      "email": "concierge@azureandstone.com",
+      "officeAddress": "Saint-Paul-de-Vence, French Riviera",
+      "availability": "Monday - Saturday, 9:00 - 20:00"
+    }
+  },
+  "metadata": {
+    "typicalTimeline": "24-48 hours",
+    "pricingInfo": "Flexible packages",
+    "serviceArea": "Saint-Paul-de-Vence and French Riviera",
+    "availability": "Monday-Saturday 9:00-20:00",
+    "emergencyAvailable": true,
+    "languagesSpoken": [
+      "English",
+      "French",
+      "Italian",
+      "German",
+      "Russian"
+    ],
+    "targetClient": "Saint-Paul-de-Vence residents and visitors"
+  }
+}

@@ -1,0 +1,249 @@
+{
+  "id": "new-construction-opio",
+  "service": "New Construction Consultation",
+  "serviceSlug": "new-construction",
+  "location": "Opio",
+  "locationSlug": "opio",
+  "serviceNiche": "Luxury Real Estate",
+  "businessName": "Azure & Stone",
+  "seo": {
+    "pageTitle": "New Construction Opio | Luxury Developments & Modern Villas",
+    "metaDescription": "Expert new construction consultation in Opio. Access premium developments, customize your dream home, and navigate French building contracts. Azure & Stone guidance.",
+    "keywords": [
+      "new construction Opio",
+      "luxury development",
+      "modern villas",
+      "custom homes",
+      "new build"
+    ],
+    "localKeywords": [
+      "new build Opio",
+      "Opio development",
+      "luxury homes Opio",
+      "construction Opio"
+    ],
+    "ogImage": "https://images.unsplash.com/photo-1670589953903-b4e2f17a70a9",
+    "schema": "Service"
+  },
+  "hero": {
+    "headline": "New Construction Consultation in Opio",
+    "subheadline": "Expert guidance on premium developments in this charming hilltop village with olive groves, golf courses, and countryside tranquility between Grasse and Valbonne",
+    "backgroundImage": {
+      "url": "https://images.unsplash.com/photo-1670589953903-b4e2f17a70a9?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Modern luxury villa in Opio",
+      "caption": "Contemporary new construction in Opio"
+    },
+    "ctaPrimary": "Explore New Developments",
+    "ctaSecondary": "Schedule Private Tour"
+  },
+  "introduction": {
+    "heading": "Discover New Construction Opportunities in Opio",
+    "description": "Opio offers exceptional new construction opportunities for discerning buyers seeking charming hilltop village with olive groves, golf courses, and countryside tranquility between Grasse and Valbonne. Azure & Stone provides exclusive access to premium developments in this sought-after French Riviera location, combining local expertise with comprehensive support throughout the building process.\n\nOur new construction consultation service connects you with Opio's finest developers, provides guidance on customization options, navigates French VEFA contracts, and ensures quality construction oversight. Whether you're seeking a modern family villa, contemporary investment property, or custom architectural masterpiece, we guide you through every complexity of new construction in Opio.\n\nNew developments in Opio emphasize modern amenities, energy efficiency, smart home technology, and specifications that meet the expectations of today's luxury buyers. From plot selection to final handover, Azure & Stone ensures your new construction experience delivers exceptional results.",
+    "shortDescription": "Expert consultation on new construction in Opio, providing access to premium developments, customization guidance, and comprehensive support throughout the building process."
+  },
+  "benefits": {
+    "heading": "Why Choose Azure & Stone for Opio New Construction",
+    "benefitsList": [
+      {
+        "title": "Early Access to Premium Developments",
+        "description": "Our established relationships with Opio developers provide early notification of new projects, priority plot selection, and pre-launch pricing advantages unavailable to individual buyers.",
+        "icon": "early-access"
+      },
+      {
+        "title": "Comprehensive Customization Guidance",
+        "description": "Navigate floor plan modifications, finishes selection, smart home integration, and outdoor space design with expert advice ensuring your villa reflects your vision while adding value.",
+        "icon": "customize"
+      },
+      {
+        "title": "French Contract & Legal Expertise",
+        "description": "VEFA construction contracts require expert review. We negotiate favorable terms, ensure buyer protections are in place, and coordinate with legal specialists for comprehensive security.",
+        "icon": "legal"
+      },
+      {
+        "title": "Construction Quality Oversight",
+        "description": "Regular site inspections, milestone verification, specification compliance monitoring, and issue resolution throughout construction ensure your villa is built exactly as contracted.",
+        "icon": "quality"
+      },
+      {
+        "title": "Deep Opio Market Knowledge",
+        "description": "Our extensive experience in Opio informs guidance on optimal locations within the area, pricing competitiveness, and long-term value considerations.",
+        "icon": "expertise"
+      }
+    ]
+  },
+  "process": {
+    "heading": "Our New Construction Consultation Process",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Requirements Consultation",
+        "description": "Understand your vision for Opio living—lifestyle priorities, architectural preferences, budget parameters, and timeline expectations guide our development recommendations.",
+        "icon": "consultation",
+        "timeline": "1-2 hours"
+      },
+      {
+        "step": 2,
+        "title": "Development Selection & Tours",
+        "description": "Present curated new construction opportunities in Opio, including off-market pre-launch projects. Site visits reveal locations, specifications, and surrounding neighborhoods.",
+        "icon": "tour",
+        "timeline": "1-3 days"
+      },
+      {
+        "step": 3,
+        "title": "Customization Planning",
+        "description": "Work with developers and architects to customize your villa—floor plans, finishes, technologies, and outdoor spaces tailored to your specific requirements.",
+        "icon": "design",
+        "timeline": "3-6 weeks"
+      },
+      {
+        "step": 4,
+        "title": "Contract Negotiation",
+        "description": "Negotiate VEFA contracts with favorable terms, payment schedules, completion guarantees, and comprehensive buyer protections under French law.",
+        "icon": "negotiate",
+        "timeline": "2-3 weeks"
+      },
+      {
+        "step": 5,
+        "title": "Construction Monitoring",
+        "description": "Regular oversight throughout the building process ensures quality, verifies milestone completion, and addresses any issues promptly with developers.",
+        "icon": "monitor",
+        "timeline": "18-30 months"
+      },
+      {
+        "step": 6,
+        "title": "Pre-Delivery & Handover",
+        "description": "Thorough pre-delivery inspection identifies any defects or incomplete items, coordinates remedial work, and ensures perfect condition before you take possession.",
+        "icon": "handover",
+        "timeline": "Final weeks"
+      }
+    ]
+  },
+  "expertise": {
+    "heading": "Trusted Expertise in Opio New Construction",
+    "qualifications": [
+      "15+ years French Riviera new construction experience",
+      "Established relationships with Opio developers",
+      "Expert knowledge of French VEFA contracts",
+      "Network of architects and construction specialists",
+      "Multilingual team serving international clients"
+    ],
+    "yearsExperience": "15+ years specializing in French Riviera new construction",
+    "propertiesSold": "200+ new construction properties successfully delivered",
+    "clientSatisfaction": "98% client satisfaction rating"
+  },
+  "locationInsights": {
+    "heading": "New Construction in Opio: Location Highlights",
+    "description": "Opio combines charming hilltop village with olive groves, golf courses, and countryside tranquility between Grasse and Valbonne, making it an attractive location for new luxury construction on the French Riviera. Current developments emphasize modern architecture, energy-efficient building standards, smart home technology, and outdoor living spaces that capture the Mediterranean lifestyle. The area attracts international buyers seeking quality construction with Olive groves and countryside, Golf course proximity.\n\nNew construction in Opio typically features contemporary designs with open-concept layouts, floor-to-ceiling windows maximizing natural light, integrated smart home systems, infinity pools, outdoor kitchens, and sustainable features meeting France's stringent environmental regulations. Developments often include concierge services, fitness facilities, and secure parking.",
+    "highlights": [
+      "Olive groves and countryside",
+      "Golf course proximity",
+      "Panoramic views",
+      "Rural charm"
+    ],
+    "averagePropertyPrices": "€2M - €7M for new construction villas",
+    "marketTrends": "Strong demand for modern properties in Opio. New developments often achieve pre-sales during construction phase."
+  },
+  "testimonials": [
+    {
+      "quote": "Azure & Stone's guidance on our new villa in Opio was exceptional. They navigated the French construction process seamlessly and ensured quality throughout.",
+      "author": "International Client",
+      "location": "Europe",
+      "service": "New Construction Consultation",
+      "rating": 5
+    }
+  ],
+  "faq": {
+    "heading": "New Construction in Opio: Frequently Asked Questions",
+    "questions": [
+      {
+        "question": "What are the advantages of new construction in Opio?",
+        "answer": "New construction in Opio offers modern building standards, energy efficiency, customization opportunities, reduced maintenance, latest smart home technology, and favorable French tax treatment with reduced notaire fees (2-3% vs 7-8% for resale properties)."
+      },
+      {
+        "question": "How long does the new construction process take?",
+        "answer": "Typically 18-30 months from reservation to completion, depending on project stage when you purchase and complexity of specifications. We provide realistic timelines and monitor progress throughout."
+      },
+      {
+        "question": "What protections do French VEFA contracts provide?",
+        "answer": "VEFA contracts offer staged payments tied to construction milestones, mandatory completion guarantees, bank guarantees protecting deposits, 10-year structural warranty, 2-year equipment warranty, and 1-year finishing warranty."
+      },
+      {
+        "question": "Can international buyers purchase new construction in France?",
+        "answer": "Yes, there are no restrictions on foreign buyers. We guide international clients through financing options, legal requirements, tax considerations, and currency exchange strategies."
+      }
+    ]
+  },
+  "relatedServices": [
+    {
+      "serviceName": "Property Search & Acquisition",
+      "serviceSlug": "property-search",
+      "shortDescription": "Comprehensive property search including resale properties in Opio"
+    },
+    {
+      "serviceName": "Investment Advisory",
+      "serviceSlug": "investment-advisory",
+      "shortDescription": "Investment analysis for Opio new construction opportunities"
+    },
+    {
+      "serviceName": "Property Management",
+      "serviceSlug": "property-management",
+      "shortDescription": "Professional property management for your Opio home"
+    }
+  ],
+  "gallery": {
+    "heading": "New Construction in Opio",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1670589953903-b4e2f17a70a9?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Modern villa in Opio",
+        "caption": "Contemporary new construction with modern amenities",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1628012209120-d9db7abf7eab?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Luxury villa architecture",
+        "caption": "Architectural excellence in new developments",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Villa with pool and terraces",
+        "caption": "Outdoor living spaces and infinity pools",
+        "category": "lifestyle"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1581784878214-8d5596b98a01?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Modern interior design",
+        "caption": "Contemporary interiors with smart home technology",
+        "category": "property"
+      }
+    ]
+  },
+  "callToAction": {
+    "heading": "Discover New Construction in Opio",
+    "description": "Explore exclusive new developments in Opio. Schedule a consultation with our new construction specialists to discuss current and upcoming projects.",
+    "ctaPrimary": "Schedule Consultation",
+    "ctaSecondary": "Download Development Guide",
+    "contactInfo": {
+      "phone": "+33 (0)4 93 XX XX XX",
+      "email": "newconstruction@azureandstone.com",
+      "officeAddress": "French Riviera",
+      "availability": "Monday - Saturday, 9:00 - 18:00 CET"
+    }
+  },
+  "metadata": {
+    "typicalTimeline": "18-30 months from reservation to completion",
+    "pricingInfo": "New construction in Opio typically ranges €7,000-€12,000 per square meter. Total projects €2M - €7M.",
+    "serviceArea": "Opio and surrounding areas",
+    "availability": "Monday - Saturday, site tours by appointment",
+    "emergencyAvailable": false,
+    "languagesSpoken": [
+      "English",
+      "French",
+      "Italian",
+      "German",
+      "Russian"
+    ],
+    "targetClient": "International buyers seeking modern luxury homes in Opio, families, investors, and those desiring new construction benefits"
+  }
+}

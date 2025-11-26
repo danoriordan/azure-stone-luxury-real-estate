@@ -1,0 +1,903 @@
+{
+  "serviceArea": {
+    "mainCities": ["Valbonne", "Mougins", "Cannes", "Opio"],
+    "region": "French Riviera (Côte d'Azur)",
+    "department": "Alpes-Maritimes",
+    "country": "France",
+    "businessType": "Luxury Real Estate Agency",
+    "serviceRadius": {
+      "value": 30,
+      "unit": "km",
+      "rationale": "French Riviera luxury real estate market - covers key coastal and hilltop communes within reasonable distance from core service area"
+    }
+  },
+  "totalLocations": 48,
+  "locations": [
+    {
+      "id": "valbonne",
+      "name": "Valbonne",
+      "type": "commune",
+      "slug": "valbonne",
+      "isCore": true,
+      "description": "Historic 16th-century village with charming Renaissance square, home to Sophia Antipolis technology park",
+      "highlights": ["Sophia Antipolis tech hub", "Medieval architecture", "Weekly market", "International community", "High-end residences"],
+      "propertyTypes": ["Modern villas", "Provençal estates", "Village houses", "Contemporary apartments", "Tech executive homes"],
+      "distanceFromCannes": "15km",
+      "distanceFromNiceAirport": "20km",
+      "luxuryAppeal": "Very High",
+      "coordinates": {
+        "latitude": 43.6155,
+        "longitude": 7.0550
+      },
+      "population": 13000,
+      "keyFeatures": ["Golf courses nearby", "International schools", "Sophia Antipolis proximity", "Forest trails"]
+    },
+    {
+      "id": "mougins",
+      "name": "Mougins",
+      "type": "commune",
+      "slug": "mougins",
+      "isCore": true,
+      "description": "Hilltop village known for gastronomy and art, favored by celebrities and artists including Picasso",
+      "highlights": ["Gastronomic capital", "Art galleries", "Golf courses", "Michelin-starred restaurants", "Picasso connection"],
+      "propertyTypes": ["Luxury villas", "Golf properties", "Contemporary estates", "Artist residences", "Gated communities"],
+      "distanceFromCannes": "8km",
+      "distanceFromNiceAirport": "25km",
+      "luxuryAppeal": "Exceptional",
+      "coordinates": {
+        "latitude": 43.5994,
+        "longitude": 6.9936
+      },
+      "population": 20000,
+      "keyFeatures": ["3 golf courses", "Michelin dining", "Art scene", "Panoramic views"]
+    },
+    {
+      "id": "cannes",
+      "name": "Cannes",
+      "type": "city",
+      "slug": "cannes",
+      "isCore": true,
+      "description": "World-famous festival city with iconic La Croisette boulevard, luxury hotels, and glamorous lifestyle",
+      "highlights": ["Film Festival", "La Croisette", "Palais des Festivals", "Luxury shopping", "5-star hotels", "Sandy beaches"],
+      "propertyTypes": ["Seafront apartments", "Belle Époque villas", "Penthouse apartments", "Historic mansions", "Modern residences"],
+      "distanceFromCannes": "0km",
+      "distanceFromNiceAirport": "30km",
+      "luxuryAppeal": "World-Class",
+      "coordinates": {
+        "latitude": 43.5528,
+        "longitude": 7.0174
+      },
+      "population": 74000,
+      "keyFeatures": ["International events", "Private beaches", "Yacht harbor", "Designer boutiques"]
+    },
+    {
+      "id": "la-californie-cannes",
+      "name": "La Californie",
+      "type": "neighborhood",
+      "slug": "la-californie-cannes",
+      "isCore": true,
+      "parentCity": "Cannes",
+      "description": "Most exclusive hillside neighborhood in Cannes, known as 'hill of billionaires' with palatial estates",
+      "highlights": ["Billionaire properties", "Belle Époque mansions", "Panoramic sea views", "Historic estates", "Russian architecture"],
+      "propertyTypes": ["Historic mansions", "Belle Époque villas", "Luxury apartments", "Palatial estates", "Gated residences"],
+      "distanceFromCannes": "2km from center",
+      "distanceFromNiceAirport": "28km",
+      "luxuryAppeal": "Ultra-Luxury",
+      "coordinates": {
+        "latitude": 43.5461,
+        "longitude": 7.0386
+      },
+      "keyFeatures": ["Sea to Alps views", "Historic estates", "Privacy", "Prestigious addresses"]
+    },
+    {
+      "id": "super-cannes",
+      "name": "Super Cannes",
+      "type": "neighborhood",
+      "slug": "super-cannes",
+      "isCore": true,
+      "parentCity": "Cannes",
+      "description": "Upper hillside area of Cannes with stunning panoramic views and contemporary luxury villas",
+      "highlights": ["Panoramic views", "Modern architecture", "Privacy", "Prestigious location"],
+      "propertyTypes": ["Contemporary villas", "Modern estates", "Luxury homes", "Architect-designed properties"],
+      "distanceFromCannes": "3km from center",
+      "distanceFromNiceAirport": "27km",
+      "luxuryAppeal": "Exceptional",
+      "coordinates": {
+        "latitude": 43.5392,
+        "longitude": 7.0450
+      },
+      "keyFeatures": ["360° views", "Forest setting", "Exclusive", "Modern luxury"]
+    },
+    {
+      "id": "la-croix-des-gardes",
+      "name": "La Croix des Gardes",
+      "type": "neighborhood",
+      "slug": "la-croix-des-gardes",
+      "isCore": true,
+      "parentCity": "Cannes",
+      "description": "Leafiest suburb of Cannes with protected forest park and classic Provençal villas",
+      "highlights": ["Natural forest park", "Classic architecture", "Peace and quiet", "Sea views"],
+      "propertyTypes": ["Classic villas", "Provençal homes", "Bourgeois residences", "Garden properties"],
+      "distanceFromCannes": "1km from Croisette",
+      "distanceFromNiceAirport": "29km",
+      "luxuryAppeal": "High",
+      "coordinates": {
+        "latitude": 43.5444,
+        "longitude": 7.0050
+      },
+      "keyFeatures": ["Protected park", "Greenery", "Tranquility", "Beach access"]
+    },
+    {
+      "id": "opio",
+      "name": "Opio",
+      "type": "commune",
+      "slug": "opio",
+      "isCore": true,
+      "description": "Charming hilltop village between Grasse and Valbonne with olive groves and countryside charm",
+      "highlights": ["Olive groves", "Rural charm", "Golf course", "Panoramic views", "Peaceful setting"],
+      "propertyTypes": ["Country estates", "Provençal mas", "Villas with land", "Renovated farmhouses"],
+      "distanceFromCannes": "18km",
+      "distanceFromNiceAirport": "28km",
+      "luxuryAppeal": "High",
+      "coordinates": {
+        "latitude": 43.6739,
+        "longitude": 6.9789
+      },
+      "population": 2300,
+      "keyFeatures": ["Golf course", "Countryside", "Olive oil", "Hiking trails"]
+    },
+    {
+      "id": "antibes",
+      "name": "Antibes",
+      "type": "commune",
+      "slug": "antibes",
+      "isCore": false,
+      "description": "Historic seaside town with Picasso Museum, luxury marina Port Vauban, and vibrant old town",
+      "highlights": ["Picasso Museum", "Port Vauban superyacht marina", "Old town", "Beaches", "Fort Carré"],
+      "propertyTypes": ["Seafront apartments", "Old town houses", "Modern residences", "Marina properties"],
+      "distanceFromCannes": "10km",
+      "distanceFromNiceAirport": "20km",
+      "luxuryAppeal": "Very High",
+      "coordinates": {
+        "latitude": 43.5808,
+        "longitude": 7.1239
+      },
+      "population": 75000,
+      "keyFeatures": ["Largest yacht marina in Europe", "Art scene", "Old town charm", "Beaches"]
+    },
+    {
+      "id": "cap-d-antibes",
+      "name": "Cap d'Antibes",
+      "type": "peninsula",
+      "slug": "cap-d-antibes",
+      "isCore": false,
+      "parentCity": "Antibes",
+      "description": "Exclusive peninsula with Belle Époque villas, Hôtel du Cap-Eden-Roc, and coastal walks",
+      "highlights": ["Hôtel du Cap-Eden-Roc", "La Garoupe beach", "Coastal path", "Belle Époque estates", "Ultra-privacy"],
+      "propertyTypes": ["Belle Époque villas", "Waterfront estates", "Modern villas", "Historic mansions", "Gated properties"],
+      "distanceFromCannes": "12km",
+      "distanceFromNiceAirport": "22km",
+      "luxuryAppeal": "Ultra-Luxury",
+      "coordinates": {
+        "latitude": 43.5544,
+        "longitude": 7.1253
+      },
+      "keyFeatures": ["Waterfront living", "Privacy", "Prestige", "Beach access"]
+    },
+    {
+      "id": "juan-les-pins",
+      "name": "Juan-les-Pins",
+      "type": "neighborhood",
+      "slug": "juan-les-pins",
+      "isCore": false,
+      "parentCity": "Antibes",
+      "description": "Lively seaside resort with sandy beaches, jazz festival, and Art Deco architecture",
+      "highlights": ["Jazz festival", "Sandy beaches", "Art Deco buildings", "Nightlife", "Beach clubs"],
+      "propertyTypes": ["Beachfront apartments", "Art Deco residences", "Modern condos", "Holiday villas"],
+      "distanceFromCannes": "8km",
+      "distanceFromNiceAirport": "18km",
+      "luxuryAppeal": "High",
+      "coordinates": {
+        "latitude": 43.5667,
+        "longitude": 7.1083
+      },
+      "keyFeatures": ["Beach lifestyle", "Music scene", "Restaurants", "Water sports"]
+    },
+    {
+      "id": "biot",
+      "name": "Biot",
+      "type": "commune",
+      "slug": "biot",
+      "isCore": false,
+      "description": "Artisan village famous for bubble glass, ceramics, and the Fernand Léger Museum",
+      "highlights": ["Glassblowing tradition", "Artisan workshops", "Léger Museum", "Medieval village", "Art galleries"],
+      "propertyTypes": ["Village houses", "Artist studios", "Provençal homes", "Country properties"],
+      "distanceFromCannes": "16km",
+      "distanceFromNiceAirport": "15km",
+      "luxuryAppeal": "Medium-High",
+      "coordinates": {
+        "latitude": 43.6281,
+        "longitude": 7.0956
+      },
+      "population": 9800,
+      "keyFeatures": ["Art scene", "Craft tradition", "Museums", "Charming streets"]
+    },
+    {
+      "id": "le-cannet",
+      "name": "Le Cannet",
+      "type": "commune",
+      "slug": "le-cannet",
+      "isCore": false,
+      "description": "Hilltop town above Cannes with Bonnard Museum and residential neighborhoods",
+      "highlights": ["Pierre Bonnard Museum", "Cannes views", "Local markets", "Residential calm"],
+      "propertyTypes": ["Family villas", "Apartments", "Townhouses", "Hillside homes"],
+      "distanceFromCannes": "2km",
+      "distanceFromNiceAirport": "28km",
+      "luxuryAppeal": "Medium-High",
+      "coordinates": {
+        "latitude": 43.5781,
+        "longitude": 7.0181
+      },
+      "population": 42000,
+      "keyFeatures": ["Proximity to Cannes", "Cultural sites", "Family-friendly", "Local life"]
+    },
+    {
+      "id": "mandelieu-la-napoule",
+      "name": "Mandelieu-la-Napoule",
+      "type": "commune",
+      "slug": "mandelieu-la-napoule",
+      "isCore": false,
+      "description": "Coastal resort with Château de la Napoule, golf courses, and Cannes-Mandelieu Airport",
+      "highlights": ["Golf courses", "Château de la Napoule", "Marina", "Airport", "Beaches"],
+      "propertyTypes": ["Golf properties", "Marina apartments", "Beachfront villas", "Modern residences"],
+      "distanceFromCannes": "8km",
+      "distanceFromNiceAirport": "35km",
+      "luxuryAppeal": "High",
+      "coordinates": {
+        "latitude": 43.5444,
+        "longitude": 6.9397
+      },
+      "population": 22000,
+      "keyFeatures": ["3 golf courses", "Private airport", "Water sports", "Castle"]
+    },
+    {
+      "id": "theoule-sur-mer",
+      "name": "Théoule-sur-Mer",
+      "type": "commune",
+      "slug": "theoule-sur-mer",
+      "isCore": false,
+      "description": "Small seaside village at foot of red Estérel mountains with dramatic coastal scenery",
+      "highlights": ["Red rock coastline", "Intimate beaches", "Estérel views", "Privacy", "Natural beauty"],
+      "propertyTypes": ["Coastal villas", "Seafront apartments", "Mountain properties", "Secluded estates"],
+      "distanceFromCannes": "12km",
+      "distanceFromNiceAirport": "40km",
+      "luxuryAppeal": "Very High",
+      "coordinates": {
+        "latitude": 43.5086,
+        "longitude": 6.9422
+      },
+      "population": 1500,
+      "keyFeatures": ["Dramatic scenery", "Small scale", "Natural setting", "Privacy"]
+    },
+    {
+      "id": "grasse",
+      "name": "Grasse",
+      "type": "commune",
+      "slug": "grasse",
+      "isCore": false,
+      "description": "World perfume capital with historic parfumeries, hilltop old town, and panoramic views",
+      "highlights": ["Perfume industry", "Fragonard Museum", "Historic center", "Panoramic views", "Provençal charm"],
+      "propertyTypes": ["Historic mansions", "Provençal mas", "Town apartments", "Country estates"],
+      "distanceFromCannes": "17km",
+      "distanceFromNiceAirport": "35km",
+      "luxuryAppeal": "Medium-High",
+      "coordinates": {
+        "latitude": 43.6589,
+        "longitude": 6.9222
+      },
+      "population": 51000,
+      "keyFeatures": ["Perfume heritage", "Culture", "Markets", "Views"]
+    },
+    {
+      "id": "chateauneuf-grasse",
+      "name": "Châteauneuf-Grasse",
+      "type": "commune",
+      "slug": "chateauneuf-grasse",
+      "isCore": false,
+      "description": "Hilltop village with stunning sea and valley views, quiet residential character",
+      "highlights": ["Panoramic views", "Village atmosphere", "Golf courses", "Tranquility"],
+      "propertyTypes": ["Contemporary villas", "Provençal homes", "View properties", "Golf residences"],
+      "distanceFromCannes": "12km",
+      "distanceFromNiceAirport": "25km",
+      "luxuryAppeal": "High",
+      "coordinates": {
+        "latitude": 43.6733,
+        "longitude": 6.9722
+      },
+      "population": 3800,
+      "keyFeatures": ["Sea views", "Quiet", "Golf access", "Village life"]
+    },
+    {
+      "id": "le-rouret",
+      "name": "Le Rouret",
+      "type": "commune",
+      "slug": "le-rouret",
+      "isCore": false,
+      "description": "Peaceful village with golf course and traditional Provençal character",
+      "highlights": ["Golf course", "Village square", "Countryside", "Local markets"],
+      "propertyTypes": ["Golf properties", "Village houses", "Country villas", "Family homes"],
+      "distanceFromCannes": "20km",
+      "distanceFromNiceAirport": "18km",
+      "luxuryAppeal": "Medium",
+      "coordinates": {
+        "latitude": 43.6786,
+        "longitude": 7.0078
+      },
+      "population": 4200,
+      "keyFeatures": ["Golf course", "Village charm", "Accessibility", "Family-oriented"]
+    },
+    {
+      "id": "roquefort-les-pins",
+      "name": "Roquefort-les-Pins",
+      "type": "commune",
+      "slug": "roquefort-les-pins",
+      "isCore": false,
+      "description": "Residential village surrounded by pine forests with golf courses and equestrian facilities",
+      "highlights": ["Pine forests", "Golf courses", "Equestrian center", "Residential calm"],
+      "propertyTypes": ["Forest villas", "Golf properties", "Family estates", "Modern homes"],
+      "distanceFromCannes": "22km",
+      "distanceFromNiceAirport": "16km",
+      "luxuryAppeal": "Medium-High",
+      "coordinates": {
+        "latitude": 43.6686,
+        "longitude": 7.0497
+      },
+      "population": 6500,
+      "keyFeatures": ["Nature", "Golf", "Horses", "Quiet living"]
+    },
+    {
+      "id": "mouans-sartoux",
+      "name": "Mouans-Sartoux",
+      "type": "commune",
+      "slug": "mouans-sartoux",
+      "isCore": false,
+      "description": "Town between Grasse and Cannes with organic farming heritage and family-friendly atmosphere",
+      "highlights": ["Organic farming", "Family activities", "Parks", "Local markets"],
+      "propertyTypes": ["Family homes", "Modern apartments", "Village houses", "Garden properties"],
+      "distanceFromCannes": "10km",
+      "distanceFromNiceAirport": "30km",
+      "luxuryAppeal": "Medium",
+      "coordinates": {
+        "latitude": 43.6194,
+        "longitude": 6.9714
+      },
+      "population": 10000,
+      "keyFeatures": ["Organic focus", "Schools", "Parks", "Accessibility"]
+    },
+    {
+      "id": "pegomas",
+      "name": "Pégomas",
+      "type": "commune",
+      "slug": "pegomas",
+      "isCore": false,
+      "description": "Riverside town along the Siagne with mimosa cultivation and traditional character",
+      "highlights": ["Mimosa flowers", "Riverside location", "Local markets", "Traditional charm"],
+      "propertyTypes": ["Riverside homes", "Traditional villas", "Village houses", "Country properties"],
+      "distanceFromCannes": "12km",
+      "distanceFromNiceAirport": "32km",
+      "luxuryAppeal": "Medium",
+      "coordinates": {
+        "latitude": 43.5969,
+        "longitude": 6.9264
+      },
+      "population": 7000,
+      "keyFeatures": ["Flowers", "River", "Authentic", "Accessibility"]
+    },
+    {
+      "id": "la-roquette-sur-siagne",
+      "name": "La Roquette-sur-Siagne",
+      "type": "commune",
+      "slug": "la-roquette-sur-siagne",
+      "isCore": false,
+      "description": "Small hilltop village with medieval character and panoramic views",
+      "highlights": ["Medieval village", "Panoramic views", "Quiet setting", "Stone architecture"],
+      "propertyTypes": ["Village houses", "Hilltop properties", "Stone homes", "Character residences"],
+      "distanceFromCannes": "14km",
+      "distanceFromNiceAirport": "34km",
+      "luxuryAppeal": "Medium",
+      "coordinates": {
+        "latitude": 43.5808,
+        "longitude": 6.9453
+      },
+      "population": 3000,
+      "keyFeatures": ["Medieval charm", "Views", "Peace", "Authenticity"]
+    },
+    {
+      "id": "auribeau-sur-siagne",
+      "name": "Auribeau-sur-Siagne",
+      "type": "commune",
+      "slug": "auribeau-sur-siagne",
+      "isCore": false,
+      "description": "Perched medieval village with cascading mimosa and charming stone streets",
+      "highlights": ["Medieval architecture", "Mimosa gardens", "Artisan shops", "Panoramic views"],
+      "propertyTypes": ["Medieval houses", "Village properties", "Character homes", "Artisan residences"],
+      "distanceFromCannes": "16km",
+      "distanceFromNiceAirport": "36km",
+      "luxuryAppeal": "Medium",
+      "coordinates": {
+        "latitude": 43.6053,
+        "longitude": 6.9150
+      },
+      "population": 3200,
+      "keyFeatures": ["Medieval village", "Flowers", "Artisans", "Views"]
+    },
+    {
+      "id": "saint-paul-de-vence",
+      "name": "Saint-Paul-de-Vence",
+      "type": "commune",
+      "slug": "saint-paul-de-vence",
+      "isCore": false,
+      "description": "Legendary artists' village with Fondation Maeght, art galleries, and medieval ramparts",
+      "highlights": ["Fondation Maeght", "Art galleries", "La Colombe d'Or", "Ramparts", "Picasso legacy"],
+      "propertyTypes": ["Historic houses", "Artist residences", "Luxury villas", "Gallery spaces"],
+      "distanceFromCannes": "25km",
+      "distanceFromNiceAirport": "18km",
+      "luxuryAppeal": "Exceptional",
+      "coordinates": {
+        "latitude": 43.6975,
+        "longitude": 7.1219
+      },
+      "population": 3500,
+      "keyFeatures": ["Art scene", "Historic importance", "Prestige", "Culture"]
+    },
+    {
+      "id": "vence",
+      "name": "Vence",
+      "type": "commune",
+      "slug": "vence",
+      "isCore": false,
+      "description": "Historic town with Matisse Chapel, medieval center, and artistic heritage",
+      "highlights": ["Matisse Chapel", "Old town", "Art galleries", "Markets", "Cultural events"],
+      "propertyTypes": ["Town houses", "Provençal villas", "Artist homes", "Historic residences"],
+      "distanceFromCannes": "28km",
+      "distanceFromNiceAirport": "22km",
+      "luxuryAppeal": "High",
+      "coordinates": {
+        "latitude": 43.7228,
+        "longitude": 7.1128
+      },
+      "population": 19000,
+      "keyFeatures": ["Art heritage", "Culture", "Markets", "Medieval charm"]
+    },
+    {
+      "id": "tourrettes-sur-loup",
+      "name": "Tourrettes-sur-Loup",
+      "type": "commune",
+      "slug": "tourrettes-sur-loup",
+      "isCore": false,
+      "description": "Village of Violets and artisans, perched dramatically with stone rampart houses",
+      "highlights": ["Violet cultivation", "Artisan workshops", "Dramatic setting", "Medieval character", "Craft heritage"],
+      "propertyTypes": ["Medieval houses", "Artisan workshops", "Village homes", "Character properties"],
+      "distanceFromCannes": "22km",
+      "distanceFromNiceAirport": "24km",
+      "luxuryAppeal": "Medium-High",
+      "coordinates": {
+        "latitude": 43.7161,
+        "longitude": 7.0581
+      },
+      "population": 4200,
+      "keyFeatures": ["Violet festival", "Artisans", "Unique setting", "Authenticity"]
+    },
+    {
+      "id": "cagnes-sur-mer",
+      "name": "Cagnes-sur-Mer",
+      "type": "commune",
+      "slug": "cagnes-sur-mer",
+      "isCore": false,
+      "description": "Coastal town with medieval hilltop Haut-de-Cagnes, Renoir Museum, and beaches",
+      "highlights": ["Haut-de-Cagnes medieval village", "Renoir Museum", "Hippodrome", "Beaches", "Art scene"],
+      "propertyTypes": ["Beachfront apartments", "Medieval houses", "Modern residences", "Family villas"],
+      "distanceFromCannes": "18km",
+      "distanceFromNiceAirport": "8km",
+      "luxuryAppeal": "Medium-High",
+      "coordinates": {
+        "latitude": 43.6647,
+        "longitude": 7.1481
+      },
+      "population": 52000,
+      "keyFeatures": ["Beach and hills", "Art heritage", "Racecourse", "Accessibility"]
+    },
+    {
+      "id": "villeneuve-loubet",
+      "name": "Villeneuve-Loubet",
+      "type": "commune",
+      "slug": "villeneuve-loubet",
+      "isCore": false,
+      "description": "Marina town with modern architecture, beaches, and Marina Baie des Anges",
+      "highlights": ["Marina Baie des Anges", "Beaches", "Modern architecture", "Water sports"],
+      "propertyTypes": ["Marina apartments", "Beachfront condos", "Modern residences", "Waterfront properties"],
+      "distanceFromCannes": "20km",
+      "distanceFromNiceAirport": "10km",
+      "luxuryAppeal": "Medium-High",
+      "coordinates": {
+        "latitude": 43.6594,
+        "longitude": 7.1267
+      },
+      "population": 15000,
+      "keyFeatures": ["Iconic marina", "Beach access", "Modern living", "Water activities"]
+    },
+    {
+      "id": "vallauris",
+      "name": "Vallauris",
+      "type": "commune",
+      "slug": "vallauris",
+      "isCore": false,
+      "description": "Pottery town where Picasso worked, known for ceramics and the Golfe-Juan beach area",
+      "highlights": ["Picasso ceramics", "Pottery tradition", "Golfe-Juan beaches", "Craft heritage"],
+      "propertyTypes": ["Beach properties", "Town houses", "Artist studios", "Coastal villas"],
+      "distanceFromCannes": "6km",
+      "distanceFromNiceAirport": "16km",
+      "luxuryAppeal": "Medium",
+      "coordinates": {
+        "latitude": 43.5797,
+        "longitude": 7.0542
+      },
+      "population": 27000,
+      "keyFeatures": ["Ceramics", "Beaches", "Art history", "Proximity to Cannes"]
+    },
+    {
+      "id": "golfe-juan",
+      "name": "Golfe-Juan",
+      "type": "neighborhood",
+      "slug": "golfe-juan",
+      "isCore": false,
+      "parentCity": "Vallauris",
+      "description": "Seaside resort where Napoleon landed, with sandy beaches and marina",
+      "highlights": ["Sandy beaches", "Marina", "Napoleonic history", "Beach restaurants"],
+      "propertyTypes": ["Beachfront apartments", "Marina properties", "Holiday villas", "Coastal condos"],
+      "distanceFromCannes": "6km",
+      "distanceFromNiceAirport": "16km",
+      "luxuryAppeal": "High",
+      "coordinates": {
+        "latitude": 43.5656,
+        "longitude": 7.0778
+      },
+      "keyFeatures": ["Beach life", "Water sports", "Restaurants", "History"]
+    },
+    {
+      "id": "nice",
+      "name": "Nice",
+      "type": "city",
+      "slug": "nice",
+      "isCore": false,
+      "description": "Capital of the French Riviera with Promenade des Anglais, old town, and major airport",
+      "highlights": ["Promenade des Anglais", "Old town", "Museums", "International airport", "Urban sophistication"],
+      "propertyTypes": ["Belle Époque apartments", "Penthouse properties", "Old town houses", "Modern condos"],
+      "distanceFromCannes": "30km",
+      "distanceFromNiceAirport": "6km",
+      "luxuryAppeal": "Very High",
+      "coordinates": {
+        "latitude": 43.7102,
+        "longitude": 7.2620
+      },
+      "population": 340000,
+      "keyFeatures": ["Major city", "Culture", "Airport", "Urban amenities"]
+    },
+    {
+      "id": "eze",
+      "name": "Èze",
+      "type": "commune",
+      "slug": "eze",
+      "isCore": false,
+      "description": "Spectacular eagle's nest village between Nice and Monaco with exotic garden and panoramic views",
+      "highlights": ["Eagle's nest setting", "Exotic Garden", "Medieval village", "Château Eza", "Breathtaking views"],
+      "propertyTypes": ["Village houses", "Luxury villas", "Character properties", "View homes"],
+      "distanceFromCannes": "40km",
+      "distanceFromNiceAirport": "15km",
+      "luxuryAppeal": "Exceptional",
+      "coordinates": {
+        "latitude": 43.7275,
+        "longitude": 7.3611
+      },
+      "population": 2500,
+      "keyFeatures": ["Dramatic views", "Tourism icon", "Medieval beauty", "Prestige"]
+    },
+    {
+      "id": "villefranche-sur-mer",
+      "name": "Villefranche-sur-Mer",
+      "type": "commune",
+      "slug": "villefranche-sur-mer",
+      "isCore": false,
+      "description": "Colorful fishing village with natural deep-water harbor and Belle Époque architecture",
+      "highlights": ["Natural harbor", "Colorful facades", "Citadel", "Old town", "Beach access"],
+      "propertyTypes": ["Waterfront apartments", "Old town houses", "Luxury villas", "Harbor properties"],
+      "distanceFromCannes": "35km",
+      "distanceFromNiceAirport": "10km",
+      "luxuryAppeal": "Very High",
+      "coordinates": {
+        "latitude": 43.7050,
+        "longitude": 7.3083
+      },
+      "population": 5400,
+      "keyFeatures": ["Natural beauty", "Harbor", "Charm", "Artist favorite"]
+    },
+    {
+      "id": "beaulieu-sur-mer",
+      "name": "Beaulieu-sur-Mer",
+      "type": "commune",
+      "slug": "beaulieu-sur-mer",
+      "isCore": false,
+      "description": "Elegant seaside resort with Villa Kérylos, mild microclimate, and Belle Époque villas",
+      "highlights": ["Villa Kérylos", "Microclimate", "Belle Époque elegance", "Exclusive atmosphere"],
+      "propertyTypes": ["Belle Époque villas", "Luxury apartments", "Waterfront properties", "Historic residences"],
+      "distanceFromCannes": "38km",
+      "distanceFromNiceAirport": "12km",
+      "luxuryAppeal": "Very High",
+      "coordinates": {
+        "latitude": 43.7050,
+        "longitude": 7.3300
+      },
+      "population": 3700,
+      "keyFeatures": ["Mild climate", "Elegance", "Culture", "Exclusivity"]
+    },
+    {
+      "id": "saint-jean-cap-ferrat",
+      "name": "Saint-Jean-Cap-Ferrat",
+      "type": "commune",
+      "slug": "saint-jean-cap-ferrat",
+      "isCore": false,
+      "description": "Ultra-exclusive peninsula with Villa Ephrussi de Rothschild and billionaire estates",
+      "highlights": ["Rothschild Villa", "Billionaire properties", "Privacy", "Coastal walks", "Luxury hotels"],
+      "propertyTypes": ["Palatial villas", "Waterfront estates", "Belle Époque mansions", "Ultra-luxury properties"],
+      "distanceFromCannes": "37km",
+      "distanceFromNiceAirport": "13km",
+      "luxuryAppeal": "World-Class",
+      "coordinates": {
+        "latitude": 43.6897,
+        "longitude": 7.3281
+      },
+      "population": 2000,
+      "keyFeatures": ["Ultra-exclusive", "Waterfront", "Privacy", "Prestige"]
+    },
+    {
+      "id": "monaco",
+      "name": "Monaco",
+      "type": "principality",
+      "slug": "monaco",
+      "isCore": false,
+      "description": "Independent principality with Monte-Carlo casino, Grand Prix, and tax haven status",
+      "highlights": ["Casino de Monte-Carlo", "Grand Prix", "Tax haven", "Royal Palace", "Luxury lifestyle"],
+      "propertyTypes": ["Luxury apartments", "Penthouse suites", "High-rise condos", "Ultra-luxury residences"],
+      "distanceFromCannes": "45km",
+      "distanceFromNiceAirport": "25km",
+      "luxuryAppeal": "World-Class",
+      "coordinates": {
+        "latitude": 43.7384,
+        "longitude": 7.4246
+      },
+      "population": 39000,
+      "keyFeatures": ["Tax advantages", "Prestige", "Security", "Global lifestyle"]
+    },
+    {
+      "id": "le-bar-sur-loup",
+      "name": "Le Bar-sur-Loup",
+      "type": "commune",
+      "slug": "le-bar-sur-loup",
+      "isCore": false,
+      "description": "Medieval village perched above Loup gorges with orange groves and artisan workshops",
+      "highlights": ["Loup gorges views", "Medieval architecture", "Orange groves", "Artisan workshops"],
+      "propertyTypes": ["Medieval houses", "Village properties", "Character homes", "Country estates"],
+      "distanceFromCannes": "24km",
+      "distanceFromNiceAirport": "28km",
+      "luxuryAppeal": "Medium",
+      "coordinates": {
+        "latitude": 43.7017,
+        "longitude": 6.9897
+      },
+      "population": 3000,
+      "keyFeatures": ["Gorges", "Medieval charm", "Artisans", "Nature"]
+    },
+    {
+      "id": "gourdon",
+      "name": "Gourdon",
+      "type": "commune",
+      "slug": "gourdon",
+      "isCore": false,
+      "description": "Eagle's nest village with panoramic views to Mediterranean and historic château",
+      "highlights": ["Panoramic views", "Historic château", "Artisan shops", "Dramatic setting"],
+      "propertyTypes": ["Village houses", "Character properties", "View homes", "Historic residences"],
+      "distanceFromCannes": "30km",
+      "distanceFromNiceAirport": "35km",
+      "luxuryAppeal": "Medium",
+      "coordinates": {
+        "latitude": 43.7264,
+        "longitude": 6.9719
+      },
+      "population": 400,
+      "keyFeatures": ["Spectacular views", "Medieval beauty", "Artisans", "Tourism"]
+    },
+    {
+      "id": "coursegoules",
+      "name": "Coursegoules",
+      "type": "commune",
+      "slug": "coursegoules",
+      "isCore": false,
+      "description": "Mountain village with stunning Alpine panoramas and authentic Provençal character",
+      "highlights": ["Alpine views", "Mountain setting", "Authentic village", "Hiking trails"],
+      "propertyTypes": ["Mountain houses", "Village properties", "Provençal homes", "Rural estates"],
+      "distanceFromCannes": "32km",
+      "distanceFromNiceAirport": "30km",
+      "luxuryAppeal": "Low-Medium",
+      "coordinates": {
+        "latitude": 43.8025,
+        "longitude": 7.0378
+      },
+      "population": 400,
+      "keyFeatures": ["Mountains", "Nature", "Authenticity", "Peace"]
+    },
+    {
+      "id": "cabris",
+      "name": "Cabris",
+      "type": "commune",
+      "slug": "cabris",
+      "isCore": false,
+      "description": "Hilltop village with exceptional sea and Estérel views, artistic community",
+      "highlights": ["Sea views", "Estérel panoramas", "Artist community", "Medieval ruins"],
+      "propertyTypes": ["View villas", "Artist homes", "Village houses", "Hillside properties"],
+      "distanceFromCannes": "20km",
+      "distanceFromNiceAirport": "38km",
+      "luxuryAppeal": "Medium",
+      "coordinates": {
+        "latitude": 43.6558,
+        "longitude": 6.8744
+      },
+      "population": 1500,
+      "keyFeatures": ["Views", "Art scene", "Village life", "Nature"]
+    },
+    {
+      "id": "peymeinade",
+      "name": "Peymeinade",
+      "type": "commune",
+      "slug": "peymeinade",
+      "isCore": false,
+      "description": "Residential town with golf course between Grasse and Cannes",
+      "highlights": ["Golf course", "Residential calm", "Family-friendly", "Accessibility"],
+      "propertyTypes": ["Golf properties", "Family villas", "Modern homes", "Residential estates"],
+      "distanceFromCannes": "15km",
+      "distanceFromNiceAirport": "32km",
+      "luxuryAppeal": "Medium",
+      "coordinates": {
+        "latitude": 43.6397,
+        "longitude": 6.8800
+      },
+      "population": 8000,
+      "keyFeatures": ["Golf", "Schools", "Quiet", "Central location"]
+    },
+    {
+      "id": "spercieux",
+      "name": "Spéracèdes",
+      "type": "commune",
+      "slug": "speracedes",
+      "isCore": false,
+      "description": "Small hilltop village with authentic Provençal character and panoramic views",
+      "highlights": ["Authentic village", "Panoramic views", "Traditional life", "Peaceful setting"],
+      "propertyTypes": ["Village houses", "Traditional homes", "Small estates", "Character properties"],
+      "distanceFromCannes": "18km",
+      "distanceFromNiceAirport": "35km",
+      "luxuryAppeal": "Low-Medium",
+      "coordinates": {
+        "latitude": 43.6489,
+        "longitude": 6.8689
+      },
+      "population": 1300,
+      "keyFeatures": ["Authenticity", "Views", "Tranquility", "Village life"]
+    },
+    {
+      "id": "sophia-antipolis",
+      "name": "Sophia Antipolis",
+      "type": "technology-park",
+      "slug": "sophia-antipolis",
+      "isCore": false,
+      "parentCity": "Valbonne",
+      "description": "Europe's first technology park with international companies and modern residential areas",
+      "highlights": ["Technology hub", "International community", "Modern infrastructure", "International schools"],
+      "propertyTypes": ["Modern apartments", "Contemporary villas", "Executive homes", "Tech professional residences"],
+      "distanceFromCannes": "15km",
+      "distanceFromNiceAirport": "20km",
+      "luxuryAppeal": "High",
+      "coordinates": {
+        "latitude": 43.6155,
+        "longitude": 7.0550
+      },
+      "population": 30000,
+      "keyFeatures": ["Tech sector", "International", "Modern", "Innovation"]
+    },
+    {
+      "id": "plascassier",
+      "name": "Plascassier",
+      "type": "village",
+      "slug": "plascassier",
+      "isCore": false,
+      "parentCity": "Grasse",
+      "description": "Perfume flower growing area with jasmine and rose fields, rural charm",
+      "highlights": ["Perfume flowers", "Jasmine fields", "Rose cultivation", "Rural setting"],
+      "propertyTypes": ["Country houses", "Flower farms", "Rural villas", "Traditional homes"],
+      "distanceFromCannes": "16km",
+      "distanceFromNiceAirport": "32km",
+      "luxuryAppeal": "Medium",
+      "coordinates": {
+        "latitude": 43.6344,
+        "longitude": 6.9453
+      },
+      "population": 700,
+      "keyFeatures": ["Perfume heritage", "Countryside", "Agriculture", "Authenticity"]
+    },
+    {
+      "id": "saint-cezaire-sur-siagne",
+      "name": "Saint-Cézaire-sur-Siagne",
+      "type": "commune",
+      "slug": "saint-cezaire-sur-siagne",
+      "isCore": false,
+      "description": "Medieval village with caves and commanding position over Siagne valley",
+      "highlights": ["Grottes (caves)", "Medieval architecture", "Valley views", "Natural sites"],
+      "propertyTypes": ["Village houses", "Country properties", "Traditional homes", "View villas"],
+      "distanceFromCannes": "25km",
+      "distanceFromNiceAirport": "40km",
+      "luxuryAppeal": "Low-Medium",
+      "coordinates": {
+        "latitude": 43.6503,
+        "longitude": 6.7942
+      },
+      "population": 4000,
+      "keyFeatures": ["Caves", "Medieval village", "Nature", "Views"]
+    },
+    {
+      "id": "le-tignet",
+      "name": "Le Tignet",
+      "type": "commune",
+      "slug": "le-tignet",
+      "isCore": false,
+      "description": "Small village with rural character and proximity to Grasse",
+      "highlights": ["Rural setting", "Provençal charm", "Local life", "Accessibility"],
+      "propertyTypes": ["Village houses", "Country homes", "Small villas", "Traditional properties"],
+      "distanceFromCannes": "18km",
+      "distanceFromNiceAirport": "36km",
+      "luxuryAppeal": "Low-Medium",
+      "coordinates": {
+        "latitude": 43.6294,
+        "longitude": 6.8472
+      },
+      "population": 3000,
+      "keyFeatures": ["Village life", "Nature", "Quiet", "Value"]
+    },
+    {
+      "id": "les-adrets-de-l-esterel",
+      "name": "Les Adrets-de-l'Estérel",
+      "type": "commune",
+      "slug": "les-adrets-de-l-esterel",
+      "isCore": false,
+      "description": "Village in red Estérel mountains with lake and nature sports",
+      "highlights": ["Estérel mountains", "Lake", "Nature sports", "Red rock landscape"],
+      "propertyTypes": ["Mountain villas", "Lake properties", "Nature homes", "Rural estates"],
+      "distanceFromCannes": "25km",
+      "distanceFromNiceAirport": "48km",
+      "luxuryAppeal": "Medium",
+      "coordinates": {
+        "latitude": 43.5575,
+        "longitude": 6.8308
+      },
+      "population": 2500,
+      "keyFeatures": ["Nature", "Sports", "Lake", "Mountains"]
+    }
+  ],
+  "marketInsights": {
+    "topTierMarkets": ["Cap d'Antibes", "Saint-Jean-Cap-Ferrat", "La Californie (Cannes)", "Monaco", "Saint-Paul-de-Vence"],
+    "emergingAreas": ["Sophia Antipolis", "Châteauneuf-Grasse", "Tourrettes-sur-Loup"],
+    "familyFriendly": ["Valbonne", "Mouans-Sartoux", "Roquefort-les-Pins", "Biot"],
+    "golfCommunities": ["Mougins", "Opio", "Mandelieu-la-Napoule", "Roquefort-les-Pins"],
+    "artAndCulture": ["Saint-Paul-de-Vence", "Vence", "Biot", "Tourrettes-sur-Loup", "Mougins"],
+    "waterfrontPremium": ["Cap d'Antibes", "Théoule-sur-Mer", "Villefranche-sur-Mer", "Beaulieu-sur-Mer"],
+    "investmentHotspots": ["Cannes", "Antibes", "Valbonne", "Mougins"],
+    "peacefulRetreats": ["Opio", "Le Rouret", "Tourrettes-sur-Loup", "Cabris"]
+  }
+}

@@ -1,0 +1,224 @@
+{
+  "id": "lifestyle-concierge-le-rouret",
+  "service": "Lifestyle Concierge",
+  "serviceSlug": "lifestyle-concierge",
+  "location": "Le Rouret",
+  "locationSlug": "le-rouret",
+  "serviceNiche": "Luxury Real Estate",
+  "businessName": "Azure & Stone",
+  "seo": {
+    "pageTitle": "Lifestyle Concierge Le Rouret | Azure & Stone",
+    "metaDescription": "Exclusive lifestyle concierge in Le Rouret. peaceful village, golf course. Bespoke French Riviera luxury services.",
+    "keywords": [
+      "lifestyle concierge",
+      "Le Rouret services",
+      "luxury French Riviera"
+    ],
+    "localKeywords": [
+      "Le Rouret concierge",
+      "luxury services Le Rouret"
+    ],
+    "ogImage": "https://images.unsplash.com/photo-1562281302-809108fd533c?ixlib=rb-4.0.3&w=1200&q=80",
+    "schema": "Service"
+  },
+  "hero": {
+    "headline": "Bespoke Lifestyle Concierge in Le Rouret",
+    "subheadline": "Experience peaceful village, golf course with seamless luxury services",
+    "backgroundImage": {
+      "url": "https://images.unsplash.com/photo-1569263979104-865ab7cd8d13?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Luxury lifestyle Le Rouret",
+      "caption": "Discover Le Rouret's finest experiences"
+    },
+    "ctaPrimary": "Explore Services",
+    "ctaSecondary": "Contact Concierge"
+  },
+  "introduction": {
+    "heading": "Your Gateway to Le Rouret's Lifestyle Excellence",
+    "description": "Le Rouret offers a distinctive French Riviera experience characterized by traditional Provençal character, countryside. Our lifestyle concierge service provides seamless access to exclusive opportunities, trusted services, and extraordinary experiences. Whether you're a resident seeking ongoing support or a visitor wanting to discover the area's hidden gems, our team delivers personalized service with expertise and discretion.\n\nFrom securing restaurant reservations and arranging yacht charters to sourcing household staff and coordinating property care—we handle every detail so you can fully enjoy your Le Rouret lifestyle. With deep local connections and multilingual capabilities, we serve international clients with the white-glove service they expect.\n\nLocated 20km, Le Rouret provides ideal access to the French Riviera's coastal attractions while maintaining its unique character defined by peaceful village, golf course.",
+    "shortDescription": "Bespoke lifestyle concierge in Le Rouret offering exclusive access to luxury services, experiences, and seamless Riviera living."
+  },
+  "benefits": {
+    "heading": "Le Rouret Concierge Services",
+    "benefitsList": [
+      {
+        "title": "Dining & Restaurant Access",
+        "description": "Secure reservations at exceptional restaurants in Le Rouret and throughout the Riviera, from Michelin-starred venues to local favorites.",
+        "icon": "restaurant"
+      },
+      {
+        "title": "Yacht & Marine Services",
+        "description": "Private yacht charters, boat rentals, water sports, and coastal exploration arranged seamlessly.",
+        "icon": "yacht"
+      },
+      {
+        "title": "Household & Personal Staff",
+        "description": "Connect with vetted chefs, housekeepers, gardeners, nannies, and maintenance professionals.",
+        "icon": "home"
+      },
+      {
+        "title": "Events & Entertainment",
+        "description": "VIP access to regional events, private parties, cultural activities, and exclusive gatherings.",
+        "icon": "ticket"
+      },
+      {
+        "title": "Lifestyle Services",
+        "description": "Golf, spa, shopping, tours, transportation—whatever enhances your lifestyle, we coordinate it.",
+        "icon": "concierge-bell"
+      }
+    ]
+  },
+  "process": {
+    "heading": "Seamless Concierge Experience",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Personal Consultation",
+        "description": "Understand your lifestyle, preferences, and service needs.",
+        "icon": "consultation",
+        "timeline": "Initial meeting"
+      },
+      {
+        "step": 2,
+        "title": "Tailored Service Plan",
+        "description": "Create customized approach based on your requirements.",
+        "icon": "planning",
+        "timeline": "Personalized"
+      },
+      {
+        "step": 3,
+        "title": "Professional Execution",
+        "description": "Handle all arrangements, bookings, and coordination.",
+        "icon": "execution",
+        "timeline": "24-48 hours"
+      },
+      {
+        "step": 4,
+        "title": "Ongoing Excellence",
+        "description": "Maintain quality relationships ensuring consistent service.",
+        "icon": "support",
+        "timeline": "Continuous"
+      }
+    ]
+  },
+  "expertise": {
+    "heading": "Local Expertise in Le Rouret",
+    "qualifications": [
+      "Established French Riviera network",
+      "Multilingual concierge team",
+      "Verified service providers",
+      "Years of client experience"
+    ],
+    "yearsExperience": "10+ years serving Riviera residents",
+    "clientSatisfaction": "98% satisfaction rating"
+  },
+  "locationInsights": {
+    "heading": "Why Le Rouret Captivates Residents",
+    "description": "Le Rouret is distinguished by traditional Provençal character, countryside. The area's character combines peaceful village, golf course, creating an authentic French Riviera lifestyle. Our concierge service helps you discover local treasures and access exclusive regional experiences.\n\nResidents appreciate the balance of accessibility and distinctive local character. Located 20km, you're perfectly positioned to enjoy both Le Rouret's unique offerings and the broader Riviera's world-class amenities.",
+    "highlights": [
+      "traditional Provençal character, countryside",
+      "peaceful village, golf course",
+      "French Riviera accessibility",
+      "World-class dining nearby",
+      "International airport access",
+      "Mediterranean lifestyle"
+    ]
+  },
+  "testimonials": [
+    {
+      "quote": "The concierge team's knowledge of Le Rouret is exceptional. Every service arranged has exceeded expectations. Professional, discreet, reliable.",
+      "author": "Anonymous Client",
+      "location": "International",
+      "service": "Lifestyle Concierge",
+      "rating": 5
+    }
+  ],
+  "faq": {
+    "heading": "Concierge Service FAQs",
+    "questions": [
+      {
+        "question": "What services can you arrange?",
+        "answer": "Restaurant reservations, yacht charters, household staff, event access, property care, transportation, golf, spa, shopping, tours, and bespoke experiences throughout Le Rouret and the French Riviera."
+      },
+      {
+        "question": "How do fees work?",
+        "answer": "Flexible options: annual retainers, monthly packages, or pay-per-request. Pricing based on service level. Contact us for personalized proposal."
+      },
+      {
+        "question": "How quickly do you respond?",
+        "answer": "Simple requests often within hours. Complex arrangements 24-48 hours. Time-sensitive needs prioritized."
+      },
+      {
+        "question": "Do you serve visitors or only residents?",
+        "answer": "Both. We serve Le Rouret residents, seasonal visitors, and first-time guests. Service adapts to your needs and duration of stay."
+      }
+    ]
+  },
+  "relatedServices": [
+    {
+      "serviceName": "Property Search & Acquisition",
+      "serviceSlug": "property-search",
+      "shortDescription": "Find properties in Le Rouret"
+    },
+    {
+      "serviceName": "Property Management",
+      "serviceSlug": "property-management",
+      "shortDescription": "Estate management for Le Rouret"
+    }
+  ],
+  "gallery": {
+    "heading": "Le Rouret Experiences",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1569263979104-865ab7cd8d13?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Luxury yacht",
+        "caption": "Private maritime experiences",
+        "category": "lifestyle"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Fine dining",
+        "caption": "Exclusive dining access",
+        "category": "lifestyle"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1559329007-40df8a9345d8?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Restaurant",
+        "caption": "Riviera gastronomy",
+        "category": "lifestyle"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1528154291023-a6525fabe5b4?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Yacht aerial",
+        "caption": "Curated experiences",
+        "category": "lifestyle"
+      }
+    ]
+  },
+  "callToAction": {
+    "heading": "Elevate Your Le Rouret Experience",
+    "description": "Discover seamless luxury living in Le Rouret. Contact our concierge specialists today.",
+    "ctaPrimary": "Contact Concierge",
+    "ctaSecondary": "Schedule Consultation",
+    "contactInfo": {
+      "phone": "+33 (0)4 93 XX XX XX",
+      "email": "concierge@azureandstone.com",
+      "officeAddress": "Le Rouret, French Riviera",
+      "availability": "Monday - Saturday, 9:00 - 20:00 CET"
+    }
+  },
+  "metadata": {
+    "typicalTimeline": "24-48 hours for standard requests",
+    "pricingInfo": "Flexible packages available",
+    "serviceArea": "Le Rouret and French Riviera",
+    "availability": "Monday-Saturday 9:00-20:00",
+    "emergencyAvailable": true,
+    "languagesSpoken": [
+      "English",
+      "French",
+      "Italian",
+      "German",
+      "Russian"
+    ],
+    "targetClient": "Le Rouret residents and visitors"
+  }
+}

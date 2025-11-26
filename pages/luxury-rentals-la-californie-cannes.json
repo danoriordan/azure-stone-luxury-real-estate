@@ -1,0 +1,263 @@
+{
+  "id": "luxury-rentals-la-californie-cannes",
+  "service": "Luxury Rentals",
+  "serviceSlug": "luxury-rentals",
+  "location": "La Californie",
+  "locationSlug": "la-californie-cannes",
+  "serviceNiche": "Luxury Real Estate",
+  "businessName": "Azure & Stone",
+
+  "seo": {
+    "pageTitle": "Luxury Villa Rentals in La Californie, Cannes | Azure & Stone",
+    "metaDescription": "Exceptional Belle Époque mansion and villa rentals in La Californie, Cannes' most exclusive hillside neighborhood. Panoramic sea views and ultimate privacy.",
+    "keywords": ["luxury rentals La Californie", "Californie villa rental", "exclusive Cannes rental", "Belle Époque mansion rental", "Cannes hillside property"],
+    "localKeywords": ["La Californie Cannes rental", "billionaire hill rental", "luxury villa Californie", "panoramic sea view rental Cannes"],
+    "ogImage": "https://images.unsplash.com/photo-1682377521597-1d6e5a7ab8ee?ixlib=rb-4.0.3&w=1920&q=80",
+    "schema": "Service"
+  },
+
+  "hero": {
+    "headline": "Exclusive Luxury Rentals in La Californie",
+    "subheadline": "Prestigious Belle Époque estates on Cannes' most exclusive hillside",
+    "backgroundImage": {
+      "url": "https://images.unsplash.com/photo-1682377521597-1d6e5a7ab8ee?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Belle Époque villa in La Californie with sea views",
+      "caption": "Magnificent La Californie estate with panoramic Mediterranean vistas"
+    },
+    "ctaPrimary": "View Available Rentals",
+    "ctaSecondary": "Request Private Consultation"
+  },
+
+  "introduction": {
+    "heading": "Experience Cannes' Most Prestigious Address",
+    "description": "La Californie represents the pinnacle of Cannes luxury living. Known as the 'hill of billionaires,' this exclusive hillside neighborhood features palatial Belle Époque mansions, contemporary estates, and some of the French Riviera's most impressive properties, all with breathtaking panoramic sea views.\n\nOur carefully curated La Californie rental portfolio includes historic estates with Russian architectural heritage, meticulously restored Belle Époque villas, and modern mansions offering ultimate privacy and sophistication. Each property embodies the exclusivity and elegance that has made La Californie one of Europe's most sought-after addresses.\n\nPerfect for discerning guests seeking complete privacy combined with proximity to Cannes' beaches and city center (just minutes away), La Californie offers a rarefied lifestyle experience. Our bespoke rental service ensures every detail of your stay reflects the neighborhood's extraordinary standards.",
+    "shortDescription": "Curated Belle Époque mansion and villa rentals in La Californie, Cannes' most exclusive hillside neighborhood with panoramic views."
+  },
+
+  "benefits": {
+    "heading": "The La Californie Rental Experience",
+    "benefitsList": [
+      {
+        "title": "Exceptional Historic Properties",
+        "description": "Access to Belle Époque mansions and palatial estates rarely available for rent. These architectural masterpieces combine historic grandeur with modern luxury amenities and impeccable presentation.",
+        "icon": "crown"
+      },
+      {
+        "title": "Ultimate Privacy & Exclusivity",
+        "description": "La Californie offers unparalleled privacy with gated estates, expansive grounds, and hillside seclusion. Perfect for high-profile guests requiring complete discretion while enjoying Riviera lifestyle.",
+        "icon": "shield-lock"
+      },
+      {
+        "title": "Panoramic Mediterranean Views",
+        "description": "Every La Californie property features spectacular sea views stretching from the Estérel mountains to the Bay of Cannes. Watch sunsets over the Mediterranean from your private terrace or infinity pool.",
+        "icon": "eye"
+      },
+      {
+        "title": "Prime Cannes Location",
+        "description": "Despite hillside tranquility, La Californie is just 5 minutes from the Croisette beaches, restaurants, and Cannes city center. Perfect balance of seclusion and accessibility.",
+        "icon": "location"
+      },
+      {
+        "title": "White-Glove Concierge",
+        "description": "Dedicated concierge service befitting La Californie's prestige. We arrange private chefs, security, yacht charters, and all services ensuring your stay matches the neighborhood's exceptional standards.",
+        "icon": "concierge-bell"
+      }
+    ]
+  },
+
+  "process": {
+    "heading": "Securing Your La Californie Rental",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Confidential Consultation",
+        "description": "Discuss your requirements in complete confidence. We understand the discretion expected by La Californie guests and ensure privacy throughout the rental process.",
+        "icon": "lock",
+        "timeline": "Initial conversation"
+      },
+      {
+        "step": 2,
+        "title": "Exclusive Property Portfolio",
+        "description": "Access to La Californie's finest rental estates, many never publicly advertised. We present properties matching your exact requirements with detailed documentation and virtual tours.",
+        "icon": "key",
+        "timeline": "Within 48 hours"
+      },
+      {
+        "step": 3,
+        "title": "Private Property Viewings",
+        "description": "Discreet private viewings arranged at your convenience. For international clients, we provide comprehensive virtual tours showcasing every aspect of these extraordinary properties.",
+        "icon": "video",
+        "timeline": "As needed"
+      },
+      {
+        "step": 4,
+        "title": "Secure Reservation",
+        "description": "Professional contracts ensuring complete transparency and security. We handle all administrative details with the discretion and efficiency expected at this level.",
+        "icon": "document-sign",
+        "timeline": "2-3 days"
+      },
+      {
+        "step": 5,
+        "title": "Pre-Arrival Orchestration",
+        "description": "Complete property preparation including staff briefing, security arrangements, welcome provisions, and any bespoke requirements ensuring the property is perfect for your arrival.",
+        "icon": "checklist",
+        "timeline": "Week before arrival"
+      },
+      {
+        "step": 6,
+        "title": "White-Glove Service",
+        "description": "Personal property handover and 24/7 concierge support throughout your stay. Whatever you need, we ensure your La Californie experience is flawless.",
+        "icon": "star",
+        "timeline": "During your stay"
+      }
+    ]
+  },
+
+  "expertise": {
+    "heading": "La Californie Luxury Specialists",
+    "qualifications": [
+      "Licensed French Real Estate Agency",
+      "Specialist Ultra-Luxury Division",
+      "Trusted by High-Net-Worth Individuals",
+      "Discretion & Confidentiality Guaranteed"
+    ],
+    "yearsExperience": "15+ years managing La Californie prestige properties",
+    "propertiesSold": "Exclusive portfolio of Cannes' finest estates",
+    "clientSatisfaction": "100% satisfaction among discerning clientele"
+  },
+
+  "locationInsights": {
+    "heading": "La Californie: Cannes' Crown Jewel",
+    "description": "La Californie is not simply a neighborhood - it's a statement of arrival. This exclusive hillside enclave rising above Cannes has attracted royalty, celebrities, and international elite for over a century. The Belle Époque mansions built by Russian aristocracy and European nobles create an architectural heritage unmatched on the Riviera.\n\nThe neighborhood's winding roads lined with palm trees, manicured estates, and breathtaking sea views offer complete privacy while remaining just minutes from Cannes' beaches, restaurants, and cultural attractions. Properties here feature expansive grounds (many over one hectare), infinity pools, tennis courts, and staff accommodations.\n\nLa Californie represents the ultimate French Riviera lifestyle: Mediterranean sophistication, historical significance, absolute privacy, and proximity to Cannes' vibrant energy. Rental opportunities in this exclusive enclave are rare - we provide access to the finest.",
+    "highlights": [
+      "Belle Époque architectural masterpieces with Russian heritage",
+      "Panoramic sea views from Estérel to Cannes Bay",
+      "Ultimate privacy with gated estates and expansive grounds",
+      "5 minutes to Croisette beaches and Cannes city center",
+      "Prestigious international community",
+      "24/7 security in one of France's safest luxury neighborhoods",
+      "Historic gardens and mature Mediterranean landscaping",
+      "Perfect for high-profile guests requiring discretion"
+    ],
+    "averagePropertyPrices": "€10,000 - €100,000+ per week depending on property size and season",
+    "marketTrends": "Extremely limited availability. Properties often pre-booked by returning guests. Film Festival period commands 5-10x standard rates."
+  },
+
+  "testimonials": [
+    {
+      "quote": "The La Californie villa was beyond spectacular. The historic mansion, panoramic views, and level of privacy were exactly what we needed. Azure & Stone's discretion and service were impeccable throughout.",
+      "author": "Anonymous Client",
+      "location": "International",
+      "service": "Luxury Rentals",
+      "rating": 5
+    },
+    {
+      "quote": "We've stayed in luxury properties worldwide, but La Californie is special. The property Azure & Stone secured for us combined Belle Époque grandeur with modern amenities flawlessly. The concierge service was outstanding.",
+      "author": "Private Client",
+      "location": "Middle East",
+      "service": "Luxury Rentals",
+      "rating": 5
+    }
+  ],
+
+  "faq": {
+    "heading": "La Californie Rental FAQs",
+    "questions": [
+      {
+        "question": "What makes La Californie special for luxury rentals?",
+        "answer": "La Californie is Cannes' most exclusive neighborhood, known as the 'hill of billionaires.' It offers Belle Époque architectural masterpieces, unparalleled privacy on expansive estates, panoramic sea views, and proximity to Cannes beaches. Properties here are among the French Riviera's finest, rarely available for rent. The neighborhood's prestige, security, and discretion make it perfect for high-profile guests."
+      },
+      {
+        "question": "How private are La Californie properties?",
+        "answer": "Extremely private. Most estates feature gated entrances, expansive grounds (often over one hectare), high walls or hedges, and complete seclusion. The hillside location and large property sizes ensure neighbors are distant. Many properties have separate staff accommodations and security systems. This level of privacy is precisely why international elite choose La Californie."
+      },
+      {
+        "question": "What is the typical size of La Californie rental properties?",
+        "answer": "La Californie estates are typically substantial - ranging from 400m² to over 1,000m² of living space, with grounds from 2,000m² to several hectares. Properties commonly feature 6-10+ bedrooms, multiple reception rooms, professional kitchens, wine cellars, gyms, spa facilities, infinity pools, tennis courts, and staff quarters. These are not simply villas - they're private estates."
+      },
+      {
+        "question": "How far in advance should we book La Californie properties?",
+        "answer": "As far in advance as possible. La Californie has very limited rental inventory as most properties are owner-occupied or reserved for repeat guests. For Film Festival or summer high season, book 12+ months ahead. Many of our clients reserve their preferred property annually. We maintain a waiting list for specific properties and can sometimes secure last-minute opportunities through our exclusive network."
+      },
+      {
+        "question": "What concierge services are available for La Californie rentals?",
+        "answer": "We provide white-glove concierge befitting La Californie's prestige: private chefs and sommelier services, household staff coordination, security arrangements, yacht and helicopter charters, luxury car provision, personal trainers and spa therapists, event planning, and access to exclusive Riviera experiences. We also arrange complete privacy and discretion for high-profile guests."
+      },
+      {
+        "question": "Are La Californie properties suitable for families?",
+        "answer": "Absolutely. Despite the neighborhood's prestige, it's very family-friendly with safe, secure environments. Large estates provide space for children to play safely, many have pools and tennis courts, and the community is quiet and residential. International schools are nearby, and the location offers both privacy and easy access to family activities. Several properties are specifically configured for multi-generational family gatherings."
+      }
+    ]
+  },
+
+  "relatedServices": [
+    {
+      "serviceName": "Property Search & Acquisition",
+      "serviceSlug": "property-search",
+      "shortDescription": "Interested in purchasing in La Californie? We provide access to rare opportunities in this exclusive neighborhood"
+    },
+    {
+      "serviceName": "Lifestyle Concierge",
+      "serviceSlug": "lifestyle-concierge",
+      "shortDescription": "White-glove concierge services befitting La Californie's prestige and your expectations"
+    },
+    {
+      "serviceName": "Property Management",
+      "serviceSlug": "property-management",
+      "shortDescription": "For property owners: Premium estate management maintaining La Californie's exceptional standards"
+    }
+  ],
+
+  "gallery": {
+    "heading": "La Californie Estate Portfolio",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1682377521597-1d6e5a7ab8ee?ixlib=rb-4.0.3&w=1920&q=80",
+        "alt": "Belle Époque villa in La Californie",
+        "caption": "Historic Belle Époque estate with panoramic sea views",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1760067537204-fe9b55b2f1b0?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "La Californie panoramic views",
+        "caption": "Breathtaking Mediterranean vistas from La Californie hillside",
+        "category": "location"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1682377521697-bc598b52b08a?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Luxury estate pool La Californie",
+        "caption": "Infinity pool overlooking Cannes Bay",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1758794580187-fe31bac5eaae?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Belle Époque interior La Californie",
+        "caption": "Restored Belle Époque grandeur with modern luxury",
+        "category": "property"
+      }
+    ]
+  },
+
+  "callToAction": {
+    "heading": "Secure Your La Californie Estate",
+    "description": "Access our exclusive collection of La Californie's finest properties. Contact our specialists for confidential consultation and property availability.",
+    "ctaPrimary": "Request Private Consultation",
+    "ctaSecondary": "View La Californie Portfolio",
+    "contactInfo": {
+      "phone": "+33 (0)4 93 XX XX XX",
+      "email": "prestige@azureandstone.com",
+      "officeAddress": "Cannes, French Riviera",
+      "availability": "Available by appointment (discretion guaranteed)"
+    }
+  },
+
+  "metadata": {
+    "typicalTimeline": "Bookings require 48-72 hours for confirmation and verification",
+    "pricingInfo": "Premium estates: €10,000-€100,000+/week. Pricing varies by property size, season, and amenities. Film Festival period commands significant premiums.",
+    "serviceArea": "La Californie neighborhood and select Super Cannes properties",
+    "availability": "Very limited availability. Advance booking essential. Confidential inquiries welcome.",
+    "emergencyAvailable": true,
+    "languagesSpoken": ["English", "French", "Italian", "Russian", "German", "Arabic", "Spanish"],
+    "targetClient": "Ultra-high-net-worth individuals, celebrities, international elite, families seeking prestige and privacy"
+  }
+}

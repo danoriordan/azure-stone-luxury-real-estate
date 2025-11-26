@@ -1,0 +1,218 @@
+{
+  "id": "lifestyle-concierge-speracedes",
+  "service": "Lifestyle Concierge",
+  "serviceSlug": "lifestyle-concierge",
+  "location": "Spéracèdes",
+  "locationSlug": "speracedes",
+  "serviceNiche": "Luxury Real Estate",
+  "businessName": "Azure & Stone",
+  "seo": {
+    "pageTitle": "Lifestyle Concierge Spéracèdes | Azure & Stone",
+    "metaDescription": "Lifestyle concierge services in Spéracèdes. authentic hilltop village. Authentic French Riviera living with expert support.",
+    "keywords": [
+      "lifestyle concierge",
+      "Spéracèdes",
+      "Provençal living",
+      "Riviera services"
+    ],
+    "localKeywords": [
+      "concierge Spéracèdes",
+      "services Spéracèdes"
+    ],
+    "ogImage": "https://images.unsplash.com/photo-1562281302-809108fd533c?ixlib=rb-4.0.3&w=1200&q=80",
+    "schema": "Service"
+  },
+  "hero": {
+    "headline": "Lifestyle Concierge in Spéracèdes",
+    "subheadline": "Experience authentic hilltop village with seamless concierge support",
+    "backgroundImage": {
+      "url": "https://images.unsplash.com/photo-1569263979104-865ab7cd8d13?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Spéracèdes lifestyle",
+      "caption": "Discover Spéracèdes's charm"
+    },
+    "ctaPrimary": "Explore Services",
+    "ctaSecondary": "Contact Team"
+  },
+  "introduction": {
+    "heading": "Authentic Living in Spéracèdes",
+    "description": "Spéracèdes offers a distinctive lifestyle characterized by panoramic views, traditional Provençal life, providing an authentic Provençal experience on the French Riviera. Our concierge service helps you fully embrace this special area through seamless access to local services, trusted providers, and exceptional experiences.\n\nWhether you need assistance with daily living, special occasion planning, or discovering the region's finest offerings—our team delivers personalized service with local knowledge and professional expertise. From restaurant reservations to household staff, from property care to bespoke activities, we handle every detail.\n\nLocated 18km, Spéracèdes combines authentic hilltop village with excellent accessibility to the Riviera's coastal attractions and urban amenities.",
+    "shortDescription": "Lifestyle concierge in Spéracèdes providing seamless support for authentic Provençal living on the French Riviera."
+  },
+  "benefits": {
+    "heading": "Spéracèdes Concierge Services",
+    "benefitsList": [
+      {
+        "title": "Local Dining & Markets",
+        "description": "Access to Spéracèdes's restaurants, markets, and authentic Provençal dining experiences.",
+        "icon": "restaurant"
+      },
+      {
+        "title": "Regional Exploration",
+        "description": "Arrange coastal day trips, wine tours, cultural visits, and Riviera discoveries.",
+        "icon": "map"
+      },
+      {
+        "title": "Household Support",
+        "description": "Connect with reliable local staff and service providers for home care.",
+        "icon": "home"
+      },
+      {
+        "title": "Activity Coordination",
+        "description": "Golf, hiking, markets, cultural events, and seasonal activities arranged.",
+        "icon": "calendar"
+      },
+      {
+        "title": "Daily Convenience",
+        "description": "Shopping, errands, appointments, and logistics handled seamlessly.",
+        "icon": "concierge-bell"
+      }
+    ]
+  },
+  "process": {
+    "heading": "Service Approach",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Consultation",
+        "description": "Understand your lifestyle and needs.",
+        "icon": "consultation",
+        "timeline": "Initial discussion"
+      },
+      {
+        "step": 2,
+        "title": "Planning",
+        "description": "Create service strategy for your situation.",
+        "icon": "planning",
+        "timeline": "Tailored"
+      },
+      {
+        "step": 3,
+        "title": "Coordination",
+        "description": "Arrange all services and logistics.",
+        "icon": "execution",
+        "timeline": "24-48 hours"
+      },
+      {
+        "step": 4,
+        "title": "Support",
+        "description": "Ongoing assistance and quality assurance.",
+        "icon": "support",
+        "timeline": "Continuous"
+      }
+    ]
+  },
+  "expertise": {
+    "heading": "Local Expertise in Spéracèdes",
+    "qualifications": [
+      "French Riviera knowledge",
+      "Local connections",
+      "Multilingual team",
+      "Proven service"
+    ],
+    "yearsExperience": "10+ years serving the region",
+    "clientSatisfaction": "98% satisfaction"
+  },
+  "locationInsights": {
+    "heading": "Spéracèdes's Authentic Character",
+    "description": "Spéracèdes is valued for panoramic views, traditional Provençal life, offering a genuine Provençal lifestyle. The area combines authentic hilltop village, attracting those seeking authenticity alongside Riviera accessibility. Located 18km, you enjoy peaceful living with convenient regional access.",
+    "highlights": [
+      "panoramic views, traditional Provençal life",
+      "authentic hilltop village",
+      "Authentic Provençal culture",
+      "Natural beauty",
+      "Regional accessibility",
+      "Mediterranean climate"
+    ]
+  },
+  "testimonials": [
+    {
+      "quote": "The concierge help in Spéracèdes has been invaluable. They understand the local area and always provide reliable service. Highly recommend.",
+      "author": "Resident",
+      "location": "Spéracèdes",
+      "service": "Lifestyle Concierge",
+      "rating": 5
+    }
+  ],
+  "faq": {
+    "heading": "Service Questions",
+    "questions": [
+      {
+        "question": "What services do you offer?",
+        "answer": "Dining reservations, household staff, property care, transportation, activity coordination, shopping, and all services enhancing Spéracèdes living."
+      },
+      {
+        "question": "Pricing?",
+        "answer": "Flexible: annual plans, monthly packages, or per-request. Contact for pricing suited to your needs."
+      },
+      {
+        "question": "Response time?",
+        "answer": "Most requests handled within 24-48 hours. Urgent needs prioritized."
+      },
+      {
+        "question": "Service area?",
+        "answer": "Spéracèdes and broader French Riviera region."
+      }
+    ]
+  },
+  "relatedServices": [
+    {
+      "serviceName": "Property Search",
+      "serviceSlug": "property-search",
+      "shortDescription": "Find properties in Spéracèdes"
+    },
+    {
+      "serviceName": "Property Management",
+      "serviceSlug": "property-management",
+      "shortDescription": "Property care in Spéracèdes"
+    }
+  ],
+  "gallery": {
+    "heading": "Lifestyle Support",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1569263979104-865ab7cd8d13?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Riviera lifestyle",
+        "caption": "Regional experiences",
+        "category": "lifestyle"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Dining",
+        "caption": "Local dining access",
+        "category": "lifestyle"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1559329007-40df8a9345d8?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Restaurant",
+        "caption": "Provençal cuisine",
+        "category": "lifestyle"
+      }
+    ]
+  },
+  "callToAction": {
+    "heading": "Enhance Your Spéracèdes Experience",
+    "description": "Contact our concierge team for seamless support.",
+    "ctaPrimary": "Contact Concierge",
+    "ctaSecondary": "Learn More",
+    "contactInfo": {
+      "phone": "+33 (0)4 93 XX XX XX",
+      "email": "concierge@azureandstone.com",
+      "officeAddress": "Spéracèdes, French Riviera",
+      "availability": "Monday - Saturday, 9:00 - 20:00"
+    }
+  },
+  "metadata": {
+    "typicalTimeline": "24-48 hours",
+    "pricingInfo": "Flexible service packages",
+    "serviceArea": "Spéracèdes and French Riviera",
+    "availability": "Monday-Saturday 9:00-20:00",
+    "emergencyAvailable": true,
+    "languagesSpoken": [
+      "English",
+      "French",
+      "Italian",
+      "German"
+    ],
+    "targetClient": "Spéracèdes residents and visitors"
+  }
+}

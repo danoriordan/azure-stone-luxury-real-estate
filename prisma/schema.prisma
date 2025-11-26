@@ -1,0 +1,273 @@
+// Prisma schema for Azure & Stone Luxury Real Estate
+// Database: PostgreSQL
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+// Contact form submissions from prospective buyers/sellers
+model ContactInquiry {
+  id               String   @id @default(cuid())
+  createdAt        DateTime @default(now())
+  updatedAt        DateTime @updatedAt
+
+  // Contact information
+  name             String
+  email            String
+  phone            String?
+
+  // Inquiry details
+  message          String   @db.Text
+  propertyInterest String?  // Specific property they're interested in
+  budget           String?  // Budget range
+  timeline         String?  // When they're looking to buy/sell
+  inquiryType      String?  // "buying", "selling", "renting", "general"
+
+  // Metadata
+  source           String?  // Which page they came from
+  referrer         String?
+  ipAddress        String?
+  userAgent        String?
+
+  // Status tracking
+  status           String   @default("new") // "new", "contacted", "qualified", "viewing-scheduled", "closed"
+  notes            String?  @db.Text
+  assignedTo       String?  // Agent assigned to this inquiry
+
+  @@index([createdAt])
+  @@index([status])
+  @@index([email])
+  @@map("contact_inquiries")
+}
+
+// Property viewing/tour requests
+model PropertyViewingRequest {
+  id               String    @id @default(cuid())
+  createdAt        DateTime  @default(now())
+  updatedAt        DateTime  @updatedAt
+
+  // Contact information
+  name             String
+  email            String
+  phone            String
+
+  // Property details
+  propertyId       String?
+  propertyName     String?
+  propertyAddress  String?
+
+  // Viewing preferences
+  preferredDate    DateTime?
+  preferredTime    String?
+  alternativeDate  DateTime?
+  alternativeTime  String?
+
+  // Additional information
+  message          String?   @db.Text
+  numberOfPeople   Int?
+  requiresTranslator Boolean @default(false)
+
+  // Status
+  status           String    @default("pending") // "pending", "confirmed", "completed", "cancelled"
+  confirmedDate    DateTime?
+  assignedAgent    String?
+
+  @@index([createdAt])
+  @@index([status])
+  @@index([propertyId])
+  @@map("property_viewing_requests")
+}
+
+// Newsletter and marketing email subscribers
+model NewsletterSubscriber {
+  id               String   @id @default(cuid())
+  createdAt        DateTime @default(now())
+  updatedAt        DateTime @updatedAt
+
+  // Contact information
+  email            String   @unique
+  firstName        String?
+  lastName         String?
+  phone            String?
+
+  // Preferences
+  interests        String[] // e.g., ["villas", "apartments", "investment", "luxury"]
+  preferredLocations String[] // e.g., ["French Riviera", "Monaco", "Cannes"]
+  priceRange       String?
+
+  // Subscription status
+  active           Boolean  @default(true)
+  unsubscribedAt   DateTime?
+
+  // Marketing consent
+  marketingConsent Boolean  @default(true)
+
+  @@index([email])
+  @@index([active])
+  @@map("newsletter_subscribers")
+}
+
+// Property valuation requests (for sellers)
+model PropertyValuationRequest {
+  id               String   @id @default(cuid())
+  createdAt        DateTime @default(now())
+  updatedAt        DateTime @updatedAt
+
+  // Contact information
+  name             String
+  email            String
+  phone            String
+
+  // Property details
+  propertyAddress  String
+  propertyType     String   // "villa", "apartment", "penthouse", "estate", "commercial"
+  estimatedSize    String?  // Square meters or square feet
+  bedrooms         Int?
+  bathrooms        Int?
+  yearBuilt        Int?
+
+  // Additional information
+  hasSeaView       Boolean  @default(false)
+  hasPool          Boolean  @default(false)
+  hasGarden        Boolean  @default(false)
+  recentRenovations String? @db.Text
+  message          String?  @db.Text
+
+  // Urgency
+  urgency          String?  // "immediate", "1-3 months", "3-6 months", "6+ months"
+
+  // Status
+  status           String   @default("pending") // "pending", "scheduled", "valued", "listed"
+  valuationDate    DateTime?
+  estimatedValue   String?
+  assignedAgent    String?
+
+  @@index([createdAt])
+  @@index([status])
+  @@map("property_valuation_requests")
+}
+
+// Investment inquiry for buyers interested in investment properties
+model InvestmentInquiry {
+  id               String   @id @default(cuid())
+  createdAt        DateTime @default(now())
+  updatedAt        DateTime @updatedAt
+
+  // Contact information
+  name             String
+  email            String
+  phone            String?
+  company          String?
+
+  // Investment criteria
+  investmentBudget String
+  preferredType    String[] // ["rental", "development", "commercial", "residential"]
+  locations        String[]
+  expectedReturn   String?
+  timeframe        String?
+
+  // Additional information
+  experience       String?  // "first-time", "experienced", "professional"
+  message          String?  @db.Text
+
+  // Status
+  status           String   @default("new")
+  assignedTo       String?
+
+  @@index([createdAt])
+  @@index([status])
+  @@map("investment_inquiries")
+}
+
+// Page view analytics
+model PageView {
+  id               String   @id @default(cuid())
+  createdAt        DateTime @default(now())
+
+  // Page information
+  pageUrl          String
+  pageType         String   // "home", "property", "location", "service", "about", "contact"
+  serviceName      String?  // If it's a service page
+  locationName     String?  // If it's a location page
+  propertyId       String?  // If it's a property page
+
+  // Visitor information
+  referrer         String?
+  userAgent        String?
+  ipAddress        String?
+  country          String?
+
+  // Session tracking
+  sessionId        String?
+
+  @@index([createdAt])
+  @@index([pageType])
+  @@index([propertyId])
+  @@map("page_views")
+}
+
+// Callback requests for quick contact
+model CallbackRequest {
+  id               String   @id @default(cuid())
+  createdAt        DateTime @default(now())
+  updatedAt        DateTime @updatedAt
+
+  name             String
+  phone            String
+  email            String?
+
+  // Preferences
+  bestTimeToCall   String?  // "morning", "afternoon", "evening", "anytime"
+  preferredLanguage String? // "English", "French", "Russian", etc.
+
+  // Context
+  subject          String?  // What they want to discuss
+  propertyId       String?
+
+  // Status
+  status           String   @default("pending") // "pending", "called", "completed"
+  calledAt         DateTime?
+  outcome          String?
+
+  @@index([createdAt])
+  @@index([status])
+  @@map("callback_requests")
+}
+
+// VIP client registrations for exclusive access
+model VIPClientRegistration {
+  id               String   @id @default(cuid())
+  createdAt        DateTime @default(now())
+  updatedAt        DateTime @updatedAt
+
+  // Personal information
+  firstName        String
+  lastName         String
+  email            String   @unique
+  phone            String
+  nationality      String?
+
+  // Preferences
+  budget           String
+  propertyTypes    String[]
+  locations        String[]
+  urgency          String?
+
+  // VIP benefits interest
+  privateViewings  Boolean  @default(true)
+  exclusiveListings Boolean @default(true)
+  conciergeService Boolean  @default(false)
+
+  // Status
+  approved         Boolean  @default(false)
+  approvedAt       DateTime?
+  assignedAgent    String?
+
+  @@index([email])
+  @@index([approved])
+  @@map("vip_client_registrations")
+}

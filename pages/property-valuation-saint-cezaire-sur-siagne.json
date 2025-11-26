@@ -1,0 +1,163 @@
+{
+  "id": "property-valuation-saint-cezaire-sur-siagne",
+  "service": "Property Valuation",
+  "serviceSlug": "property-valuation",
+  "location": "Saint-Cézaire-sur-Siagne",
+  "locationSlug": "saint-cezaire-sur-siagne",
+  "serviceNiche": "Luxury Real Estate",
+  "businessName": "Azure & Stone",
+  "seo": {
+    "pageTitle": "Property Valuation Saint-Cézaire-sur-Siagne | Expert Assessment",
+    "metaDescription": "Professional property valuation in Saint-Cézaire-sur-Siagne. Medieval village with caves and valley views. Accurate market analysis by Azure & Stone.",
+    "keywords": [
+      "property valuation Saint-Cézaire-sur-Siagne",
+      "Saint-Cézaire-sur-Siagne real estate valuation",
+      "market analysis"
+    ],
+    "localKeywords": [
+      "Saint-Cézaire-sur-Siagne property valuation",
+      "real estate assessment Saint-Cézaire-sur-Siagne"
+    ],
+    "ogImage": "https://images.unsplash.com/photo-1661884238187?ixlib=rb-4.0.3&w=1200&q=80",
+    "schema": "Service"
+  },
+  "hero": {
+    "headline": "Property Valuation Saint-Cézaire-sur-Siagne",
+    "subheadline": "Expert market analysis and professional assessment",
+    "backgroundImage": {
+      "url": "https://images.unsplash.com/photo-1650575588466?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Property in Saint-Cézaire-sur-Siagne",
+      "caption": "Professional valuation in Saint-Cézaire-sur-Siagne"
+    },
+    "ctaPrimary": "Request Valuation",
+    "ctaSecondary": "Market Insights"
+  },
+  "introduction": {
+    "heading": "Professional Property Valuation in Saint-Cézaire-sur-Siagne",
+    "description": "Medieval village with caves and valley views. Azure & Stone provides expert property valuation services in Saint-Cézaire-sur-Siagne, combining comprehensive local market knowledge with professional assessment methodology. Whether preparing to sell, considering a purchase, or requiring valuation for financial or estate planning purposes, our service delivers accurate, defensible valuations based on thorough market analysis and property inspection. We understand Saint-Cézaire-sur-Siagne's unique characteristics and ensure our valuations reflect current market conditions and location-specific value drivers.",
+    "shortDescription": "Expert property valuation in Saint-Cézaire-sur-Siagne with accurate market analysis and professional assessment."
+  },
+  "benefits": {
+    "heading": "Professional Valuation Services",
+    "benefitsList": [
+      {
+        "title": "Saint-Cézaire-sur-Siagne Market Knowledge",
+        "description": "Deep understanding of Saint-Cézaire-sur-Siagne's property market, value drivers, and pricing trends ensuring accurate valuations.",
+        "icon": "market-expert"
+      },
+      {
+        "title": "Comprehensive Analysis",
+        "description": "Rigorous comparable sales analysis, market trend assessment, and professional property inspection.",
+        "icon": "analysis-comprehensive"
+      },
+      {
+        "title": "Detailed Reporting",
+        "description": "Clear, professional valuation reports suitable for sale, purchase, financing, or estate planning purposes.",
+        "icon": "report-detailed"
+      },
+      {
+        "title": "Accurate Assessment",
+        "description": "Professional methodology ensuring defensible, accurate property valuations reflecting true market value.",
+        "icon": "assessment-accurate"
+      }
+    ]
+  },
+  "locationInsights": {
+    "heading": "Saint-Cézaire-sur-Siagne Property Market",
+    "description": "Medieval village with caves and valley views Property values in Saint-Cézaire-sur-Siagne reflect local characteristics, amenities, and market demand. Our valuations account for location-specific factors ensuring accurate assessment.",
+    "highlights": [
+      "Grottes (caves)",
+      "Medieval village",
+      "Natural sites"
+    ],
+    "averagePropertyPrices": "€500K - €2M",
+    "marketTrends": "Market reflects local characteristics and buyer demand patterns"
+  },
+  "testimonials": [
+    {
+      "quote": "Professional valuation service with excellent Saint-Cézaire-sur-Siagne market knowledge. Clear reporting and accurate assessment.",
+      "author": "Property Owner",
+      "location": "Saint-Cézaire-sur-Siagne",
+      "service": "Property Valuation",
+      "rating": 5
+    }
+  ],
+  "faq": {
+    "heading": "Valuation Questions",
+    "questions": [
+      {
+        "question": "How long does valuation take?",
+        "answer": "Standard valuations typically take 5-7 business days including market research, property inspection, analysis, and comprehensive report preparation."
+      },
+      {
+        "question": "What's included in the report?",
+        "answer": "Comprehensive reports include property assessment, comparable sales analysis, market overview, methodology explanation, and professional valuation opinion with documentation."
+      },
+      {
+        "question": "What does valuation cost?",
+        "answer": "Fees typically range €800-€2,500 depending on property type and complexity. Clear quotes provided during consultation."
+      }
+    ]
+  },
+  "relatedServices": [
+    {
+      "serviceName": "Property Sales & Marketing",
+      "serviceSlug": "property-sales",
+      "shortDescription": "Expert marketing for Saint-Cézaire-sur-Siagne properties"
+    },
+    {
+      "serviceName": "Investment Advisory",
+      "serviceSlug": "investment-advisory",
+      "shortDescription": "Strategic property investment guidance"
+    }
+  ],
+  "gallery": {
+    "heading": "Property Valuation",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1661884238187?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Property valuation services",
+        "caption": "Professional property assessment",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Luxury property",
+        "caption": "Expert valuation services",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1448630360428-65456885c650?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Market analysis",
+        "caption": "Comprehensive market analysis",
+        "category": "property"
+      }
+    ]
+  },
+  "callToAction": {
+    "heading": "Request Saint-Cézaire-sur-Siagne Valuation",
+    "description": "Professional property valuation services in Saint-Cézaire-sur-Siagne for informed decision-making.",
+    "ctaPrimary": "Request Valuation",
+    "ctaSecondary": "Schedule Consultation",
+    "contactInfo": {
+      "phone": "+33 (0)4 93 XX XX XX",
+      "email": "valuation@azureandstone.com",
+      "officeAddress": "French Riviera",
+      "availability": "Monday - Friday, 9:00 - 18:00 CET"
+    }
+  },
+  "metadata": {
+    "typicalTimeline": "5-7 business days",
+    "pricingInfo": "Fees from €800-€2,500",
+    "serviceArea": "Saint-Cézaire-sur-Siagne and surrounding areas",
+    "availability": "Monday-Friday 9:00-18:00",
+    "emergencyAvailable": false,
+    "languagesSpoken": [
+      "English",
+      "French",
+      "Italian",
+      "German"
+    ],
+    "targetClient": "Saint-Cézaire-sur-Siagne property owners, buyers, and investors"
+  }
+}

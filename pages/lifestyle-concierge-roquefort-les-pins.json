@@ -1,0 +1,224 @@
+{
+  "id": "lifestyle-concierge-roquefort-les-pins",
+  "service": "Lifestyle Concierge",
+  "serviceSlug": "lifestyle-concierge",
+  "location": "Roquefort-les-Pins",
+  "locationSlug": "roquefort-les-pins",
+  "serviceNiche": "Luxury Real Estate",
+  "businessName": "Azure & Stone",
+  "seo": {
+    "pageTitle": "Lifestyle Concierge Roquefort-les-Pins | Azure & Stone",
+    "metaDescription": "Exclusive lifestyle concierge in Roquefort-les-Pins. pine forests, equestrian facilities. Bespoke French Riviera luxury services.",
+    "keywords": [
+      "lifestyle concierge",
+      "Roquefort-les-Pins services",
+      "luxury French Riviera"
+    ],
+    "localKeywords": [
+      "Roquefort-les-Pins concierge",
+      "luxury services Roquefort-les-Pins"
+    ],
+    "ogImage": "https://images.unsplash.com/photo-1562281302-809108fd533c?ixlib=rb-4.0.3&w=1200&q=80",
+    "schema": "Service"
+  },
+  "hero": {
+    "headline": "Bespoke Lifestyle Concierge in Roquefort-les-Pins",
+    "subheadline": "Experience pine forests, equestrian facilities with seamless luxury services",
+    "backgroundImage": {
+      "url": "https://images.unsplash.com/photo-1569263979104-865ab7cd8d13?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Luxury lifestyle Roquefort-les-Pins",
+      "caption": "Discover Roquefort-les-Pins's finest experiences"
+    },
+    "ctaPrimary": "Explore Services",
+    "ctaSecondary": "Contact Concierge"
+  },
+  "introduction": {
+    "heading": "Your Gateway to Roquefort-les-Pins's Lifestyle Excellence",
+    "description": "Roquefort-les-Pins offers a distinctive French Riviera experience characterized by golf courses, nature, residential calm. Our lifestyle concierge service provides seamless access to exclusive opportunities, trusted services, and extraordinary experiences. Whether you're a resident seeking ongoing support or a visitor wanting to discover the area's hidden gems, our team delivers personalized service with expertise and discretion.\n\nFrom securing restaurant reservations and arranging yacht charters to sourcing household staff and coordinating property care—we handle every detail so you can fully enjoy your Roquefort-les-Pins lifestyle. With deep local connections and multilingual capabilities, we serve international clients with the white-glove service they expect.\n\nLocated 22km, Roquefort-les-Pins provides ideal access to the French Riviera's coastal attractions while maintaining its unique character defined by pine forests, equestrian facilities.",
+    "shortDescription": "Bespoke lifestyle concierge in Roquefort-les-Pins offering exclusive access to luxury services, experiences, and seamless Riviera living."
+  },
+  "benefits": {
+    "heading": "Roquefort-les-Pins Concierge Services",
+    "benefitsList": [
+      {
+        "title": "Dining & Restaurant Access",
+        "description": "Secure reservations at exceptional restaurants in Roquefort-les-Pins and throughout the Riviera, from Michelin-starred venues to local favorites.",
+        "icon": "restaurant"
+      },
+      {
+        "title": "Yacht & Marine Services",
+        "description": "Private yacht charters, boat rentals, water sports, and coastal exploration arranged seamlessly.",
+        "icon": "yacht"
+      },
+      {
+        "title": "Household & Personal Staff",
+        "description": "Connect with vetted chefs, housekeepers, gardeners, nannies, and maintenance professionals.",
+        "icon": "home"
+      },
+      {
+        "title": "Events & Entertainment",
+        "description": "VIP access to regional events, private parties, cultural activities, and exclusive gatherings.",
+        "icon": "ticket"
+      },
+      {
+        "title": "Lifestyle Services",
+        "description": "Golf, spa, shopping, tours, transportation—whatever enhances your lifestyle, we coordinate it.",
+        "icon": "concierge-bell"
+      }
+    ]
+  },
+  "process": {
+    "heading": "Seamless Concierge Experience",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Personal Consultation",
+        "description": "Understand your lifestyle, preferences, and service needs.",
+        "icon": "consultation",
+        "timeline": "Initial meeting"
+      },
+      {
+        "step": 2,
+        "title": "Tailored Service Plan",
+        "description": "Create customized approach based on your requirements.",
+        "icon": "planning",
+        "timeline": "Personalized"
+      },
+      {
+        "step": 3,
+        "title": "Professional Execution",
+        "description": "Handle all arrangements, bookings, and coordination.",
+        "icon": "execution",
+        "timeline": "24-48 hours"
+      },
+      {
+        "step": 4,
+        "title": "Ongoing Excellence",
+        "description": "Maintain quality relationships ensuring consistent service.",
+        "icon": "support",
+        "timeline": "Continuous"
+      }
+    ]
+  },
+  "expertise": {
+    "heading": "Local Expertise in Roquefort-les-Pins",
+    "qualifications": [
+      "Established French Riviera network",
+      "Multilingual concierge team",
+      "Verified service providers",
+      "Years of client experience"
+    ],
+    "yearsExperience": "10+ years serving Riviera residents",
+    "clientSatisfaction": "98% satisfaction rating"
+  },
+  "locationInsights": {
+    "heading": "Why Roquefort-les-Pins Captivates Residents",
+    "description": "Roquefort-les-Pins is distinguished by golf courses, nature, residential calm. The area's character combines pine forests, equestrian facilities, creating an authentic French Riviera lifestyle. Our concierge service helps you discover local treasures and access exclusive regional experiences.\n\nResidents appreciate the balance of accessibility and distinctive local character. Located 22km, you're perfectly positioned to enjoy both Roquefort-les-Pins's unique offerings and the broader Riviera's world-class amenities.",
+    "highlights": [
+      "golf courses, nature, residential calm",
+      "pine forests, equestrian facilities",
+      "French Riviera accessibility",
+      "World-class dining nearby",
+      "International airport access",
+      "Mediterranean lifestyle"
+    ]
+  },
+  "testimonials": [
+    {
+      "quote": "The concierge team's knowledge of Roquefort-les-Pins is exceptional. Every service arranged has exceeded expectations. Professional, discreet, reliable.",
+      "author": "Anonymous Client",
+      "location": "International",
+      "service": "Lifestyle Concierge",
+      "rating": 5
+    }
+  ],
+  "faq": {
+    "heading": "Concierge Service FAQs",
+    "questions": [
+      {
+        "question": "What services can you arrange?",
+        "answer": "Restaurant reservations, yacht charters, household staff, event access, property care, transportation, golf, spa, shopping, tours, and bespoke experiences throughout Roquefort-les-Pins and the French Riviera."
+      },
+      {
+        "question": "How do fees work?",
+        "answer": "Flexible options: annual retainers, monthly packages, or pay-per-request. Pricing based on service level. Contact us for personalized proposal."
+      },
+      {
+        "question": "How quickly do you respond?",
+        "answer": "Simple requests often within hours. Complex arrangements 24-48 hours. Time-sensitive needs prioritized."
+      },
+      {
+        "question": "Do you serve visitors or only residents?",
+        "answer": "Both. We serve Roquefort-les-Pins residents, seasonal visitors, and first-time guests. Service adapts to your needs and duration of stay."
+      }
+    ]
+  },
+  "relatedServices": [
+    {
+      "serviceName": "Property Search & Acquisition",
+      "serviceSlug": "property-search",
+      "shortDescription": "Find properties in Roquefort-les-Pins"
+    },
+    {
+      "serviceName": "Property Management",
+      "serviceSlug": "property-management",
+      "shortDescription": "Estate management for Roquefort-les-Pins"
+    }
+  ],
+  "gallery": {
+    "heading": "Roquefort-les-Pins Experiences",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1569263979104-865ab7cd8d13?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Luxury yacht",
+        "caption": "Private maritime experiences",
+        "category": "lifestyle"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Fine dining",
+        "caption": "Exclusive dining access",
+        "category": "lifestyle"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1559329007-40df8a9345d8?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Restaurant",
+        "caption": "Riviera gastronomy",
+        "category": "lifestyle"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1528154291023-a6525fabe5b4?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Yacht aerial",
+        "caption": "Curated experiences",
+        "category": "lifestyle"
+      }
+    ]
+  },
+  "callToAction": {
+    "heading": "Elevate Your Roquefort-les-Pins Experience",
+    "description": "Discover seamless luxury living in Roquefort-les-Pins. Contact our concierge specialists today.",
+    "ctaPrimary": "Contact Concierge",
+    "ctaSecondary": "Schedule Consultation",
+    "contactInfo": {
+      "phone": "+33 (0)4 93 XX XX XX",
+      "email": "concierge@azureandstone.com",
+      "officeAddress": "Roquefort-les-Pins, French Riviera",
+      "availability": "Monday - Saturday, 9:00 - 20:00 CET"
+    }
+  },
+  "metadata": {
+    "typicalTimeline": "24-48 hours for standard requests",
+    "pricingInfo": "Flexible packages available",
+    "serviceArea": "Roquefort-les-Pins and French Riviera",
+    "availability": "Monday-Saturday 9:00-20:00",
+    "emergencyAvailable": true,
+    "languagesSpoken": [
+      "English",
+      "French",
+      "Italian",
+      "German",
+      "Russian"
+    ],
+    "targetClient": "Roquefort-les-Pins residents and visitors"
+  }
+}

@@ -1,0 +1,264 @@
+{
+  "id": "lifestyle-concierge-cannes",
+  "service": "Lifestyle Concierge",
+  "serviceSlug": "lifestyle-concierge",
+  "location": "Cannes",
+  "locationSlug": "cannes",
+  "serviceNiche": "Luxury Real Estate",
+  "businessName": "Azure & Stone",
+
+  "seo": {
+    "pageTitle": "Lifestyle Concierge Cannes | Film Festival & Yacht Services",
+    "metaDescription": "Exclusive lifestyle concierge in Cannes. Film Festival access, yacht charters, La Croisette reservations, VIP services. Experience Cannes glamour effortlessly.",
+    "keywords": ["Cannes concierge", "Film Festival services", "yacht charter Cannes", "luxury concierge", "VIP services Cannes"],
+    "localKeywords": ["Cannes lifestyle concierge", "Croisette concierge", "Cannes Film Festival access", "luxury services Cannes"],
+    "ogImage": "https://images.unsplash.com/photo-1569263979104-865ab7cd8d13?ixlib=rb-4.0.3&w=1200&q=80",
+    "schema": "Service"
+  },
+
+  "hero": {
+    "headline": "VIP Lifestyle Concierge in Cannes",
+    "subheadline": "Exclusive access to the glamour, events, and experiences that define the Cannes lifestyle",
+    "backgroundImage": {
+      "url": "https://images.unsplash.com/photo-1523496922380-91d5afba98a3?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Luxury yacht in Cannes harbor",
+      "caption": "Experience Cannes at its finest"
+    },
+    "ctaPrimary": "Explore VIP Services",
+    "ctaSecondary": "Contact Cannes Concierge"
+  },
+
+  "introduction": {
+    "heading": "Your Gateway to Cannes' Exclusive World",
+    "description": "Cannes represents the pinnacle of French Riviera glamour—from the iconic La Croisette boulevard to the world-famous Film Festival, from superyacht-lined Port Canto to Michelin-starred dining. Navigating this exclusive world requires insider connections, local expertise, and the ability to secure the impossible. Our Cannes lifestyle concierge provides exactly that.\n\nWhether you're a Californie resident seeking year-round support, a Film Festival visitor needing VIP access and reservations, or a seasonal visitor wanting to maximize every Cannes moment, our dedicated team ensures seamless, sophisticated experiences. From impossible restaurant reservations at La Palme d'Or to private yacht charters exploring the Îles de Lérins, from securing festival passes to arranging helicopter transfers—we handle every detail with discretion and expertise.\n\nWith deep roots in Cannes and relationships with the city's finest establishments, we don't just book services—we curate extraordinary moments. Our multilingual team understands international expectations and delivers white-glove service that transforms good visits into unforgettable experiences.",
+    "shortDescription": "VIP lifestyle concierge in Cannes providing exclusive access to Film Festival, yacht charters, finest dining, and all services that define the Cannes luxury lifestyle."
+  },
+
+  "benefits": {
+    "heading": "The Cannes Concierge Experience",
+    "benefitsList": [
+      {
+        "title": "Film Festival VIP Access",
+        "description": "Secure passes, premiere tickets, exclusive parties, and special screenings during Cannes Film Festival. Access the world's most prestigious film event with insider privileges and VIP treatment.",
+        "icon": "film"
+      },
+      {
+        "title": "Croisette Restaurant Reservations",
+        "description": "Guaranteed tables at Cannes' most sought-after restaurants including Michelin-starred establishments, celebrity hotspots, and beachfront venues. The best tables, at the right times, every time.",
+        "icon": "restaurant"
+      },
+      {
+        "title": "Luxury Yacht Charters",
+        "description": "Private yacht experiences from day cruises to multi-day charters. Explore the Îles de Lérins, cruise to Monaco or Saint-Tropez, or simply enjoy sunset on the Mediterranean with full crew and catering.",
+        "icon": "yacht"
+      },
+      {
+        "title": "Beach Club & Private Beach Access",
+        "description": "VIP cabana reservations at Cannes' exclusive beach clubs including Baoli Beach, Plage 45, and private beaches along La Croisette. Premium locations, personalized service, guaranteed availability.",
+        "icon": "beach"
+      },
+      {
+        "title": "Event Access & Entertainment",
+        "description": "Tickets and VIP access to concerts, galas, casino events at Le Palm Beach, private parties, gallery openings, and exclusive gatherings. Experience Cannes' vibrant social calendar as an insider.",
+        "icon": "ticket"
+      },
+      {
+        "title": "Luxury Transportation",
+        "description": "Chauffeur services, helicopter transfers, luxury vehicle rentals, private jets coordination. Navigate Cannes and the Riviera in style with vetted, premium transportation providers.",
+        "icon": "car"
+      }
+    ]
+  },
+
+  "process": {
+    "heading": "How Our Cannes Concierge Works",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Personal Profile Creation",
+        "description": "We learn your preferences, priorities, and Cannes plans. Whether you're visiting for Film Festival, spending summer season, or residing year-round, we create a personalized profile that guides all our recommendations and services.",
+        "icon": "consultation",
+        "timeline": "Initial consultation"
+      },
+      {
+        "step": 2,
+        "title": "Bespoke Itinerary & Planning",
+        "description": "Based on your dates and interests, we craft suggested itineraries or simply stand ready for ad-hoc requests. From comprehensive Film Festival planning to arranging spontaneous yacht days, we adapt to your style.",
+        "icon": "planning",
+        "timeline": "Advance or real-time"
+      },
+      {
+        "step": 3,
+        "title": "Seamless Execution",
+        "description": "Contact us anytime via phone, WhatsApp, or email. We handle all bookings, confirmations, special requests, and coordination. You receive comprehensive details and can simply arrive and enjoy each experience.",
+        "icon": "execution",
+        "timeline": "Immediate response"
+      },
+      {
+        "step": 4,
+        "title": "On-Site Support",
+        "description": "During high-demand periods like Film Festival, we provide enhanced support including problem-solving, real-time adjustments, and access to our local team for any needs that arise. Your Cannes experience is our priority.",
+        "icon": "support",
+        "timeline": "Throughout your stay"
+      }
+    ]
+  },
+
+  "expertise": {
+    "heading": "Cannes Expertise & Connections",
+    "qualifications": [
+      "Established Cannes concierge since 2014",
+      "Film Festival accreditation and industry connections",
+      "Partnerships with all major hotels, restaurants, and venues",
+      "Multilingual team serving international clientele"
+    ],
+    "yearsExperience": "10+ years serving Cannes residents and distinguished visitors",
+    "clientSatisfaction": "99% satisfaction during Film Festival period"
+  },
+
+  "locationInsights": {
+    "heading": "Cannes: Where Glamour Meets Mediterranean Charm",
+    "description": "Cannes is synonymous with luxury, glamour, and the good life. The legendary La Croisette boulevard stretches along the Mediterranean, lined with Belle Époque palaces, designer boutiques, and premium beach clubs. During May's Film Festival, the city transforms into global cinema's epicenter, with red carpet premieres, exclusive parties, and celebrities at every turn.\n\nBeyond Film Festival, Cannes offers year-round sophistication. The old town (Le Suquet) provides authentic charm with artisan shops and panoramic views. The Port Canto marina showcases some of the world's most impressive superyachts. Shopping along Rue d'Antibes rivals Paris with international luxury brands. Dining ranges from simple beach bistros to multiple Michelin-starred establishments.\n\nThe neighborhoods offer distinct lifestyles—La Californie's hilltop villas provide privacy and sea views, Super Cannes offers ultimate exclusivity, while Croisette apartments deliver urban luxury and beach access. Whatever your Cannes lifestyle, our concierge ensures you experience the best this iconic city offers.",
+    "highlights": [
+      "Cannes Film Festival (May) - world's most prestigious film event",
+      "La Croisette - iconic waterfront promenade and beaches",
+      "Michelin-starred dining including La Palme d'Or",
+      "Port Canto superyacht marina and yacht charter access",
+      "Luxury shopping - Rue d'Antibes and La Croisette boutiques",
+      "Exclusive beach clubs - year-round Mediterranean lifestyle",
+      "Le Suquet - charming old town with panoramic views",
+      "Casino Barrière Le Palm Beach - gaming and entertainment"
+    ]
+  },
+
+  "testimonials": [
+    {
+      "quote": "The concierge secured us festival passes, premiere tickets, and impossible restaurant reservations during Film Festival week. Their connections and efficiency are remarkable. Cannes VIP access perfected.",
+      "author": "Marcus & Sophia L.",
+      "location": "Los Angeles, USA",
+      "service": "Lifestyle Concierge - Film Festival",
+      "rating": 5
+    },
+    {
+      "quote": "We spend summers in our Californie villa and rely entirely on the concierge team. From yacht arrangements to dinner bookings to household coordination, everything is handled flawlessly. Indispensable service.",
+      "author": "Anonymous Client",
+      "location": "London, UK",
+      "service": "Lifestyle Concierge",
+      "rating": 5
+    },
+    {
+      "quote": "Organizing a client event during Film Festival seemed impossible until we engaged Azure & Stone's concierge. They arranged venue, catering, entertainment, and VIP access seamlessly. True professionals.",
+      "author": "Philippe R.",
+      "location": "Paris, France",
+      "service": "Event Coordination",
+      "rating": 5
+    }
+  ],
+
+  "faq": {
+    "heading": "Cannes Concierge FAQs",
+    "questions": [
+      {
+        "question": "Can you really secure Film Festival passes and premiere tickets?",
+        "answer": "Yes. Through established industry relationships and accreditation, we can arrange festival access, premiere invitations, and exclusive event entry for qualified clients. The earlier you engage us (ideally 3-6 months before Festival), the better we can secure your desired experiences. We're transparent about what's possible and always deliver on our commitments."
+      },
+      {
+        "question": "How much notice do you need for yacht charters and restaurant reservations?",
+        "answer": "For standard requests outside peak season, 48-72 hours is usually sufficient. During Film Festival or summer high season, we recommend 1-2 weeks for yachts and 5-7 days for top restaurant reservations. That said, we've successfully arranged same-day requests when circumstances align—never hesitate to ask."
+      },
+      {
+        "question": "What areas does the Cannes concierge service cover?",
+        "answer": "While based in Cannes, our service extends throughout the French Riviera. We regularly arrange experiences in Monaco, Nice, Antibes, Saint-Tropez, and beyond. If you're staying in Cannes but want to explore the region, we coordinate everything seamlessly."
+      },
+      {
+        "question": "Do you work with visitors or only Cannes residents?",
+        "answer": "Both. We serve year-round Cannes residents, seasonal visitors, and first-time guests. Whether you're staying one week or own a Croisette apartment, our service adapts to your needs. Many clients start as visitors and become long-term concierge members."
+      },
+      {
+        "question": "What's included in Film Festival concierge packages?",
+        "answer": "Our Festival packages are customized but typically include festival accreditation assistance, premiere tickets for specific films, restaurant reservations throughout Festival week, transportation coordination, VIP party access where possible, and 24/7 concierge support during the 12-day event. We create packages matching your interests and budget."
+      },
+      {
+        "question": "How do your fees work?",
+        "answer": "We offer annual retainers for comprehensive year-round support, seasonal packages (particularly popular for summer), Film Festival-specific packages, and pay-per-request services. Pricing depends on service level and request complexity. Contact us for a confidential consultation and transparent pricing proposal."
+      }
+    ]
+  },
+
+  "relatedServices": [
+    {
+      "serviceName": "Luxury Rentals",
+      "serviceSlug": "luxury-rentals",
+      "shortDescription": "Exceptional rental properties in Cannes from Croisette apartments to Californie villas"
+    },
+    {
+      "serviceName": "Property Search & Acquisition",
+      "serviceSlug": "property-search",
+      "shortDescription": "Find your perfect Cannes property from La Californie to the Croisette"
+    },
+    {
+      "serviceName": "Property Management",
+      "serviceSlug": "property-management",
+      "shortDescription": "Comprehensive estate management for Cannes property owners"
+    }
+  ],
+
+  "gallery": {
+    "heading": "Cannes Lifestyle & Experiences",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1523496922380-91d5afba98a3?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Luxury yacht in Cannes",
+        "caption": "Private yacht charters on the Cannes waterfront",
+        "category": "lifestyle"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1562281302-809108fd533c?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Superyacht on the Mediterranean",
+        "caption": "Access to the finest yacht charter fleet",
+        "category": "lifestyle"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Fine dining on the French Riviera",
+        "caption": "Exclusive reservations at Michelin-starred restaurants",
+        "category": "lifestyle"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1559329007-40df8a9345d8?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Elegant restaurant setting",
+        "caption": "Experience Cannes' world-class dining scene",
+        "category": "lifestyle"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1569263979104-865ab7cd8d13?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Luxury yacht on Mediterranean waters",
+        "caption": "Curated maritime experiences and coastal exploration",
+        "category": "lifestyle"
+      }
+    ]
+  },
+
+  "callToAction": {
+    "heading": "Experience Cannes with VIP Access",
+    "description": "From Film Festival glamour to everyday luxury, our Cannes concierge team opens doors to experiences most never access. Contact us to elevate your Cannes lifestyle.",
+    "ctaPrimary": "Contact Cannes Concierge",
+    "ctaSecondary": "Plan Your Festival Visit",
+    "contactInfo": {
+      "phone": "+33 (0)4 93 XX XX XX",
+      "email": "cannes@azureandstone.com",
+      "officeAddress": "Cannes, French Riviera",
+      "availability": "Monday - Sunday, 9:00 - 20:00 CET (24/7 during Film Festival)"
+    }
+  },
+
+  "metadata": {
+    "typicalTimeline": "48-72 hours for standard requests; advance booking recommended for Film Festival",
+    "pricingInfo": "Annual retainers, seasonal packages, Film Festival packages, or pay-per-request. Customized pricing available.",
+    "serviceArea": "Cannes and entire French Riviera including Monaco, Nice, Antibes, Saint-Tropez",
+    "availability": "Monday-Sunday 9:00-20:00; 24/7 during Film Festival and for retainer clients",
+    "emergencyAvailable": true,
+    "languagesSpoken": ["English", "French", "Italian", "Russian", "German", "Spanish", "Arabic"],
+    "targetClient": "Cannes residents, seasonal visitors, Film Festival attendees, and discerning travelers seeking VIP Riviera experiences"
+  }
+}

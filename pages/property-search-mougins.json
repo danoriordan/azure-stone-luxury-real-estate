@@ -1,0 +1,270 @@
+{
+  "id": "property-search-mougins",
+  "service": "Property Search & Acquisition",
+  "serviceSlug": "property-search",
+  "location": "Mougins",
+  "locationSlug": "mougins",
+  "serviceNiche": "Luxury Real Estate",
+  "businessName": "Azure & Stone",
+
+  "seo": {
+    "pageTitle": "Luxury Property Search in Mougins | Azure & Stone",
+    "metaDescription": "Find your dream villa in Mougins, the French Riviera's gastronomic capital. Expert property search with exclusive access to golf estates and Michelin-star living.",
+    "keywords": ["luxury property search", "Mougins real estate", "golf properties Mougins", "French Riviera villas", "Mougins estates"],
+    "localKeywords": ["Mougins luxury homes", "property search Mougins", "Mougins golf villas", "real estate Mougins", "homes in Mougins"],
+    "ogImage": "https://images.unsplash.com/photo-1763226325039-59f8d0ddf7d2?ixlib=rb-4.0.3&w=1200&q=80",
+    "schema": "Service"
+  },
+
+  "hero": {
+    "headline": "Find Your Mougins Masterpiece",
+    "subheadline": "Exclusive property search in the French Riviera's artistic hilltop village",
+    "backgroundImage": {
+      "url": "https://images.unsplash.com/photo-1763226325039-59f8d0ddf7d2?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Luxury estate in Mougins with gardens and fountains",
+      "caption": "Palatial Mougins residence with Mediterranean gardens"
+    },
+    "ctaPrimary": "Schedule Private Consultation",
+    "ctaSecondary": "View Mougins Properties"
+  },
+
+  "introduction": {
+    "heading": "Exceptional Property Search Services in Mougins",
+    "description": "Mougins stands as one of the French Riviera's most prestigious addresses, where artistic heritage meets gastronomic excellence and world-class golf. At Azure & Stone, we specialize in connecting discerning buyers with Mougins' most exceptional properties, from contemporary villas in exclusive golf estates to historic residences with breathtaking panoramic views.\n\nOur deep expertise in the Mougins market provides you unparalleled access to properties that embody the pinnacle of French Riviera living. Whether you seek a modern architectural statement overlooking the Mediterranean, a classic Provençal villa near Michelin-starred restaurants, or a prestigious golf course residence, we curate opportunities that align perfectly with your vision.\n\nMougins' unique position—just minutes from Cannes' glamour yet worlds apart in tranquility—makes it irresistible to international buyers seeking the ultimate balance. Our bespoke property search service opens doors to off-market treasures and provides expert guidance through every step of acquiring your Mougins estate.",
+    "shortDescription": "Expert property search in Mougins connecting buyers with exclusive golf estates, gastronomic residences, and artistic villas through personalized service."
+  },
+
+  "benefits": {
+    "heading": "Why Choose Azure & Stone for Mougins Property Search",
+    "benefitsList": [
+      {
+        "title": "Golf Estate Specialists",
+        "description": "Mougins hosts three championship golf courses. We have exclusive relationships with properties in Royal Mougins, Golf Club de Cannes-Mougins, and surrounding estates, providing first access to these coveted addresses.",
+        "icon": "golf"
+      },
+      {
+        "title": "Artistic & Cultural Connections",
+        "description": "Following in Picasso's footsteps, Mougins attracts art collectors and creative professionals. We understand this unique market and connect buyers with properties that embody artistic sophistication and cultural prestige.",
+        "icon": "palette"
+      },
+      {
+        "title": "Gastronomic Village Expertise",
+        "description": "As the gastronomic capital of the Côte d'Azur, Mougins offers proximity to multiple Michelin-starred restaurants. We identify properties near this culinary excellence, perfect for epicurean clients.",
+        "icon": "restaurant"
+      },
+      {
+        "title": "Panoramic View Properties",
+        "description": "Mougins' elevated position provides spectacular Mediterranean to Alps vistas. Our portfolio emphasizes properties that maximize these breathtaking views, from coastal panoramas to mountain backdrops.",
+        "icon": "mountain"
+      },
+      {
+        "title": "Exclusive Gated Communities",
+        "description": "Many Mougins properties sit within secure gated estates offering privacy, security, and amenities. We provide access to these exclusive communities rarely available to the general market.",
+        "icon": "shield"
+      }
+    ]
+  },
+
+  "process": {
+    "heading": "Our Bespoke Property Search Process",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Private Consultation",
+        "description": "We begin with a comprehensive discussion of your Mougins property requirements. Whether golf proximity, gastronomic lifestyle, art galleries, or panoramic views drive your search, we create a tailored brief capturing your priorities and vision for Mougins living.",
+        "icon": "consultation",
+        "timeline": "1-2 hours"
+      },
+      {
+        "step": 2,
+        "title": "Curated Property Selection",
+        "description": "Drawing on our extensive Mougins network and off-market connections, we present a carefully selected portfolio of properties. Each option includes detailed specifications, professional imagery, neighborhood insights, and our expert valuation of its unique proposition in the Mougins market.",
+        "icon": "search",
+        "timeline": "1-4 weeks"
+      },
+      {
+        "step": 3,
+        "title": "Personalized Property Tours",
+        "description": "We arrange exclusive viewings of your shortlisted Mougins properties, sharing insights into each estate's history, the village's cultural offerings, golf course access, and Mougins' exceptional quality of life. Our local knowledge reveals opportunities and considerations you wouldn't discover independently.",
+        "icon": "tour",
+        "timeline": "1-3 days"
+      },
+      {
+        "step": 4,
+        "title": "Negotiation & Offer",
+        "description": "When you've identified your ideal Mougins property, we leverage our market expertise and seller relationships to negotiate optimal terms. The Mougins luxury market requires nuanced understanding—our experience consistently delivers superior outcomes for our clients.",
+        "icon": "handshake",
+        "timeline": "1-2 weeks"
+      },
+      {
+        "step": 5,
+        "title": "Due Diligence & Legal Process",
+        "description": "We coordinate all aspects of the French acquisition process, working with premier notaires, conducting comprehensive property surveys, and ensuring complete legal compliance. Our attention to detail protects your interests throughout the transaction.",
+        "icon": "document-check",
+        "timeline": "2-3 months"
+      },
+      {
+        "step": 6,
+        "title": "Mougins Integration & Beyond",
+        "description": "After completion, we facilitate your integration into Mougins life, from golf club memberships to restaurant reservations at Dame de Pic and L'Amandier. Our property management and concierge services ensure your Mougins experience exceeds expectations.",
+        "icon": "celebration",
+        "timeline": "Ongoing"
+      }
+    ]
+  },
+
+  "expertise": {
+    "heading": "Trusted Expertise in Mougins Real Estate",
+    "qualifications": [
+      "Registered French Real Estate Agents",
+      "Members of FNAIM (Fédération Nationale de l'Immobilier)",
+      "Golf Property Specialists",
+      "Multilingual Team (English, French, Italian, German, Russian)"
+    ],
+    "yearsExperience": "15+ years in French Riviera luxury real estate",
+    "propertiesSold": "200+ luxury properties successfully transacted",
+    "clientSatisfaction": "98% client satisfaction rating"
+  },
+
+  "locationInsights": {
+    "heading": "Why Mougins Captivates the World's Elite",
+    "description": "Mougins represents the epitome of sophisticated French Riviera living. This hilltop village attracted Picasso in his final years, and its artistic legacy continues today with numerous galleries and cultural events. The gastronomic reputation is unparalleled—multiple Michelin-starred restaurants including Dame de Pic and Le Candille make Mougins a pilgrimage destination for epicureans worldwide.\n\nThree championship golf courses within minutes—Royal Mougins, Golf Club de Cannes-Mougins, and Golf Country Club Cannes-Mougins—establish Mougins as the golf capital of the French Riviera. Properties within these estates command premium prices and offer world-class facilities from clubhouses to practice ranges.\n\nThe real estate landscape ranges from ultra-modern villas with infinity pools and home automation to restored mas provençal with original stone and century-old olive groves. Gated communities provide security and privacy, while the medieval village center offers authentic Provençal atmosphere. Just 8 kilometers from Cannes, Mougins provides tranquility without isolation, perfect for those seeking the best of both worlds.",
+    "highlights": [
+      "Three championship golf courses (Royal Mougins, Golf Club de Cannes-Mougins)",
+      "Multiple Michelin-starred restaurants (Dame de Pic, Le Candille)",
+      "Picasso connection—artist lived his final 12 years here",
+      "Art galleries and museums throughout the village",
+      "360-degree panoramic views from Mediterranean to Alps",
+      "8km from Cannes beaches and La Croisette",
+      "International community of art collectors and business leaders",
+      "Excellent security in multiple gated communities"
+    ],
+    "averagePropertyPrices": "€1,500,000 - €20,000,000+ depending on location, views, and amenities",
+    "marketTrends": "Strong appreciation particularly in golf estates; high demand from international buyers seeking golf lifestyle and gastronomic proximity"
+  },
+
+  "testimonials": [
+    {
+      "quote": "We wanted a golf property with exceptional views, and Azure & Stone delivered beyond our expectations. They found us a spectacular villa in Royal Mougins that wasn't on the market. Their knowledge of the golf estates was impressive.",
+      "author": "David & Patricia L.",
+      "location": "Edinburgh, Scotland",
+      "service": "Property Search & Acquisition",
+      "rating": 5
+    },
+    {
+      "quote": "As food lovers, Mougins' gastronomic reputation drew us to the area. Azure & Stone understood this perfectly and showed us properties near the best restaurants. Their local connections and expertise made the entire process smooth.",
+      "author": "Pierre-Henri D.",
+      "location": "Brussels, Belgium",
+      "service": "Property Search & Acquisition",
+      "rating": 5
+    },
+    {
+      "quote": "The team's professionalism and discretion were exactly what we needed. They guided us through purchasing a contemporary villa with complete transparency and provided invaluable insights into Mougins life.",
+      "author": "Anonymous Client",
+      "location": "Dubai, UAE",
+      "service": "Property Search & Acquisition",
+      "rating": 5
+    }
+  ],
+
+  "faq": {
+    "heading": "Frequently Asked Questions About Property Search in Mougins",
+    "questions": [
+      {
+        "question": "What makes Mougins properties more expensive than neighboring areas?",
+        "answer": "Mougins commands premium pricing for several reasons: exceptional panoramic views from its elevated position, proximity to three championship golf courses, world-renowned gastronomic reputation with multiple Michelin-starred restaurants, artistic heritage (Picasso's final home), and exclusive gated communities offering security and amenities. The combination of tranquility, prestige, and proximity to Cannes (8km) creates unique value. Golf estate properties particularly command premiums due to course access and facilities."
+      },
+      {
+        "question": "Can non-golfers enjoy living in Mougins?",
+        "answer": "Absolutely. While golf is a major attraction, Mougins offers much more: art galleries and museums, exceptional dining, weekly markets, cultural events, hiking trails, and proximity to beaches. Many residents never golf but appreciate the area's beauty, security, and sophisticated atmosphere. The village center provides authentic Provençal charm, while the surrounding nature offers tranquility. Non-golfers often choose properties outside golf estates, enjoying lower homeowner fees while accessing all Mougins' other amenities."
+      },
+      {
+        "question": "What are the differences between the golf estates in Mougins?",
+        "answer": "Royal Mougins is the most exclusive, offering an 18-hole championship course designed by Robert Trent Jones, luxury clubhouse, and some of Mougins' most prestigious villas. Golf Club de Cannes-Mougins provides a more traditional club atmosphere with excellent facilities and established properties. Golf Country Club Cannes-Mougins offers a different character with its own course and community. Each has distinct aesthetics, homeowner fees, and property styles. We help you understand these nuances to select the perfect fit."
+      },
+      {
+        "question": "How does the Mougins market compare to Valbonne or Cannes?",
+        "answer": "Mougins typically commands higher prices than Valbonne due to golf estates and views, but similar or slightly lower than prime Cannes waterfront. Mougins offers more space, privacy, and nature than Cannes while maintaining sophistication. Compared to Valbonne, Mougins has stronger gastronomic and artistic reputation but less technology sector presence. The choice depends on priorities: golf and gastronomy favor Mougins; tech sector and international schools favor Valbonne; beach lifestyle favors Cannes."
+      },
+      {
+        "question": "Are there rental income opportunities for Mougins properties?",
+        "answer": "Yes, Mougins properties can generate strong rental income, particularly those with pools, views, and golf course access. The area attracts affluent vacationers, business travelers, and golfers seeking seasonal rentals. Some golf estates restrict rentals or require minimum periods, so rental intentions should be discussed early in your search. We can connect you with our property management division to maximize rental income while you're not in residence. Annual rental yields typically range from 3-5% depending on property and management."
+      },
+      {
+        "question": "What should I budget beyond the purchase price?",
+        "answer": "Budget for notaire fees (7-8% for resale, 2-3% for new construction), potential agency fees, property survey, and legal advice. For golf estate properties, annual homeowner fees range from €3,000-€15,000+ depending on amenities and course access. Ongoing costs include property tax (taxe foncière), utilities, insurance, pool maintenance (€2,000-€5,000 annually), gardening, and potentially property management if not resident full-time. We provide complete cost projections during consultation to ensure transparency."
+      }
+    ]
+  },
+
+  "relatedServices": [
+    {
+      "serviceName": "Off-Market Properties",
+      "serviceSlug": "off-market-properties",
+      "shortDescription": "Exclusive access to Mougins golf estates and luxury villas before they reach the public market"
+    },
+    {
+      "serviceName": "Investment Advisory",
+      "serviceSlug": "investment-advisory",
+      "shortDescription": "Strategic guidance on Mougins property investment opportunities and rental potential"
+    },
+    {
+      "serviceName": "Property Management",
+      "serviceSlug": "property-management",
+      "shortDescription": "Comprehensive management services for your Mougins estate including golf coordination"
+    }
+  ],
+
+  "gallery": {
+    "heading": "Mougins Property Portfolio",
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1763226325039-59f8d0ddf7d2?ixlib=rb-4.0.3&w=1920&q=80",
+        "alt": "Palatial Mougins mansion with fountains and gardens",
+        "caption": "Grand Mougins estate with Mediterranean landscaping",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1757439401991-2c6c3df38349?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Luxury resort pool with cabana",
+        "caption": "Golf estate living in Mougins with resort-style amenities",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1763228354340-8b7405f6abf8?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Elegant pink mansion with fountain",
+        "caption": "Classic Mougins villa with panoramic views",
+        "category": "property"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1757439402359-aed14d39fc1b?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Modern villa with infinity pool",
+        "caption": "Contemporary Mougins architecture with Mediterranean vistas",
+        "category": "lifestyle"
+      }
+    ]
+  },
+
+  "callToAction": {
+    "heading": "Begin Your Mougins Property Search Today",
+    "description": "Discover golf estates, gastronomic residences, and artistic villas in Mougins. Schedule a private consultation with our Mougins specialists to explore exceptional properties.",
+    "ctaPrimary": "Schedule Private Consultation",
+    "ctaSecondary": "Download Mougins Market Guide",
+    "contactInfo": {
+      "phone": "+33 (0)4 93 XX XX XX",
+      "email": "mougins@azureandstone.com",
+      "officeAddress": "Mougins Village, French Riviera",
+      "availability": "Monday - Saturday, 9:00 - 18:00 CET"
+    }
+  },
+
+  "metadata": {
+    "typicalTimeline": "2-6 months from initial consultation to completion",
+    "pricingInfo": "Our property search service is complimentary when you purchase through Azure & Stone. Commission paid by the seller as per French market practice.",
+    "serviceArea": "Mougins, Royal Mougins Golf Estate, surrounding hilltop villages",
+    "availability": "Available Monday-Saturday with evening and weekend appointments by arrangement",
+    "emergencyAvailable": false,
+    "languagesSpoken": ["English", "French", "Italian", "German", "Russian", "Spanish"],
+    "targetClient": "Golf enthusiasts, gastronomy lovers, art collectors, and discerning buyers seeking prestigious French Riviera addresses"
+  }
+}
