@@ -109,12 +109,24 @@ export function getAllServices(): Service[] {
   return schema.services || []
 }
 
+// Get a single service by slug
+export function getServiceBySlug(serviceSlug: string): Service | null {
+  const services = getAllServices()
+  return services.find(service => service.slug === serviceSlug) || null
+}
+
 // Get all locations
 export function getAllLocations(): Location[] {
   const locationsPath = path.join(process.cwd(), 'locations.json')
   const locationsContent = fs.readFileSync(locationsPath, 'utf8')
   const locationsData = JSON.parse(locationsContent)
   return locationsData.locations || []
+}
+
+// Get a single location by slug
+export function getLocationBySlug(locationSlug: string): Location | null {
+  const locations = getAllLocations()
+  return locations.find(location => location.slug === locationSlug) || null
 }
 
 // Get business profile
