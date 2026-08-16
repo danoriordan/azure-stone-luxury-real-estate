@@ -1,7 +1,7 @@
 'use client'
 
 import { useState } from 'react'
-import { Metadata } from 'next'
+import { BUSINESS, formatAddress } from '@/lib/business'
 
 export default function ContactPage() {
   const [formData, setFormData] = useState({
@@ -33,7 +33,7 @@ export default function ContactPage() {
             Begin Your Journey
           </h1>
           <p className="text-xl text-stone-light max-w-3xl mx-auto">
-            Whether you're seeking your dream villa or looking to list an exceptional property, our team is ready to provide bespoke guidance.
+            Azure & Stone helps international buyers purchase luxury villas on the French Riviera. Contact our team in Roquefort-les-Pins for bespoke property guidance.
           </p>
         </div>
       </section>
@@ -48,7 +48,7 @@ export default function ContactPage() {
                 Get in Touch
               </h2>
               <p className="text-gray-600 mb-8 leading-relaxed">
-                Our team is available to discuss your French Riviera property needs. We pride ourselves on providing personalized attention and expert guidance.
+                {BUSINESS.brandName} ({BUSINESS.legalName}) is available to discuss your French Riviera property needs. We provide personalized guidance for international buyers seeking luxury villas across the Côte d&apos;Azur.
               </p>
 
               <div className="space-y-6">
@@ -57,9 +57,9 @@ export default function ContactPage() {
                     <i className="fas fa-phone text-2xl text-azure"></i>
                   </div>
                   <div>
-                    <h3 className="font-semibold mb-1">Phone</h3>
-                    <a href="tel:+33493123456" className="text-gray-600 hover:text-azure">
-                      +33 4 93 12 34 56
+                    <h3 className="font-semibold mb-1">Phone / Téléphone</h3>
+                    <a href={`tel:${BUSINESS.phoneTel}`} className="text-gray-600 hover:text-azure">
+                      {BUSINESS.phone}
                     </a>
                   </div>
                 </div>
@@ -70,8 +70,8 @@ export default function ContactPage() {
                   </div>
                   <div>
                     <h3 className="font-semibold mb-1">Email</h3>
-                    <a href="mailto:contact@azureandstone.fr" className="text-gray-600 hover:text-azure">
-                      contact@azureandstone.fr
+                    <a href={`mailto:${BUSINESS.email}`} className="text-gray-600 hover:text-azure">
+                      {BUSINESS.email}
                     </a>
                   </div>
                 </div>
@@ -81,11 +81,13 @@ export default function ContactPage() {
                     <i className="fas fa-map-marker-alt text-2xl text-azure"></i>
                   </div>
                   <div>
-                    <h3 className="font-semibold mb-1">Office</h3>
-                    <p className="text-gray-600">
-                      Valbonne Village<br />
-                      06560 Valbonne, France
-                    </p>
+                    <h3 className="font-semibold mb-1">Office / Bureau</h3>
+                    <address className="not-italic text-gray-600 whitespace-pre-line">
+                      {formatAddress('en')}
+                    </address>
+                    <address className="not-italic text-gray-600 whitespace-pre-line mt-3 pt-3 border-t border-gray-200">
+                      {formatAddress('fr')}
+                    </address>
                   </div>
                 </div>
 
@@ -94,25 +96,25 @@ export default function ContactPage() {
                     <i className="fas fa-clock text-2xl text-azure"></i>
                   </div>
                   <div>
-                    <h3 className="font-semibold mb-1">Hours</h3>
-                    <p className="text-gray-600">
-                      Monday - Friday: 9:00 - 18:00<br />
-                      Saturday: By appointment<br />
-                      Sunday: Closed
-                    </p>
+                    <h3 className="font-semibold mb-1">Hours / Horaires</h3>
+                    <p className="text-gray-600">{BUSINESS.hours.en}</p>
+                    <p className="text-gray-600 mt-2">{BUSINESS.hours.fr}</p>
                   </div>
+                </div>
+
+                <div className="text-sm text-gray-500 pt-2 border-t border-gray-200">
+                  <p>{BUSINESS.legalName}</p>
+                  <p>SIREN {BUSINESS.siren} · CPI {BUSINESS.cpi}</p>
+                  <p>Président : {BUSINESS.president}</p>
                 </div>
               </div>
 
               <div className="mt-8 flex gap-4">
-                <a href="#" className="w-10 h-10 flex items-center justify-center bg-azure text-white rounded-full hover:bg-azure-light transition-colors">
-                  <i className="fab fa-instagram"></i>
-                </a>
-                <a href="#" className="w-10 h-10 flex items-center justify-center bg-azure text-white rounded-full hover:bg-azure-light transition-colors">
+                <a href={BUSINESS.sameAs[0]} className="w-10 h-10 flex items-center justify-center bg-azure text-white rounded-full hover:bg-azure-light transition-colors">
                   <i className="fab fa-linkedin-in"></i>
                 </a>
-                <a href="#" className="w-10 h-10 flex items-center justify-center bg-azure text-white rounded-full hover:bg-azure-light transition-colors">
-                  <i className="fab fa-facebook-f"></i>
+                <a href={BUSINESS.sameAs[1]} className="w-10 h-10 flex items-center justify-center bg-azure text-white rounded-full hover:bg-azure-light transition-colors">
+                  <i className="fab fa-youtube"></i>
                 </a>
               </div>
             </div>

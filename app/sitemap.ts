@@ -2,7 +2,7 @@ import { MetadataRoute } from 'next'
 import { getAllServicePageSlugs, getAllServiceSlugs, getAllLocationSlugs } from '@/lib/data'
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://azureandstone.fr'
+  const baseUrl = 'https://azurestone.ai'
 
   // Get all slugs
   const servicePageSlugs = getAllServicePageSlugs()

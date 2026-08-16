@@ -7,6 +7,6 @@ export default function robots(): MetadataRoute.Robots {
       allow: '/',
       disallow: ['/api/', '/admin/'],
     },
-    sitemap: 'https://azureandstone.fr/sitemap.xml',
+    sitemap: 'https://azurestone.ai/sitemap.xml',
   }
 }

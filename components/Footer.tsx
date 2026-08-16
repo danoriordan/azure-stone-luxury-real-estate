@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import { BUSINESS, formatAddress } from '@/lib/business'
 
 export default function Footer() {
   const currentYear = new Date().getFullYear()
@@ -17,14 +18,25 @@ export default function Footer() {
             <p className="text-sm text-gray-400 mb-6">
               Bespoke luxury real estate on the French Riviera
             </p>
-            <div className="flex gap-2">
-              <span className="bg-gray-700 text-gray-300 px-3 py-1 rounded text-xs font-semibold uppercase">
-                FNAIM Certified
-              </span>
-              <span className="bg-gray-700 text-gray-300 px-3 py-1 rounded text-xs font-semibold uppercase">
-                LRN Member
-              </span>
-            </div>
+            <address className="not-italic text-sm text-gray-400 space-y-3 mb-6">
+              <p className="whitespace-pre-line">{formatAddress('en')}</p>
+              <p>
+                <a href={`tel:${BUSINESS.phoneTel}`} className="hover:text-gold transition-colors">
+                  {BUSINESS.phone}
+                </a>
+              </p>
+              <p>
+                <a href={`mailto:${BUSINESS.email}`} className="hover:text-gold transition-colors">
+                  {BUSINESS.email}
+                </a>
+              </p>
+              <p className="pt-2 border-t border-gray-700 whitespace-pre-line">
+                {formatAddress('fr')}
+              </p>
+            </address>
+            <p className="text-xs text-gray-500">
+              {BUSINESS.legalName} · SIREN {BUSINESS.siren} · CPI {BUSINESS.cpi}
+            </p>
           </div>
 
           {/* Properties Column */}
@@ -72,17 +84,14 @@ export default function Footer() {
         {/* Bottom Bar */}
         <div className="pt-8 border-t border-gray-700 flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-sm text-gray-400">
-            © {currentYear} Azure & Stone. All rights reserved.
+            © {currentYear} {BUSINESS.brandName}. All rights reserved.
           </p>
           <div className="flex gap-4">
-            <a href="#" aria-label="Instagram" className="w-9 h-9 flex items-center justify-center bg-gray-700 text-gray-300 rounded-full hover:bg-gold hover:text-white transition-all">
-              <i className="fab fa-instagram"></i>
-            </a>
-            <a href="#" aria-label="LinkedIn" className="w-9 h-9 flex items-center justify-center bg-gray-700 text-gray-300 rounded-full hover:bg-gold hover:text-white transition-all">
+            <a href={BUSINESS.sameAs[0]} aria-label="LinkedIn" className="w-9 h-9 flex items-center justify-center bg-gray-700 text-gray-300 rounded-full hover:bg-gold hover:text-white transition-all">
               <i className="fab fa-linkedin-in"></i>
             </a>
-            <a href="#" aria-label="Facebook" className="w-9 h-9 flex items-center justify-center bg-gray-700 text-gray-300 rounded-full hover:bg-gold hover:text-white transition-all">
-              <i className="fab fa-facebook-f"></i>
+            <a href={BUSINESS.sameAs[1]} aria-label="YouTube" className="w-9 h-9 flex items-center justify-center bg-gray-700 text-gray-300 rounded-full hover:bg-gold hover:text-white transition-all">
+              <i className="fab fa-youtube"></i>
             </a>
           </div>
         </div>
